@@ -1,16 +1,22 @@
 # RapideLoop · 数字孪生运营台演示
 
-GitHub 仓库：[LongMiki/RapideLoop](https://github.com/LongMiki/RapideLoop)
+GitHub 仓库：[LongMiki/RapideLoop](https://github.com/LongMiki/RapideLoop) · 许可证：[MIT](LICENSE)
 
 面向 GitHub 的高保真、可交互产品方案演示：从任意 PNG / 扫描件 / PDF / SVG 识别、人工校对、电梯绑定、审批发布，到 3D 多楼层、平面 / 立体切换、设备、事件、分析、权限、设置和本地持久化的完整运营台链路。
 
 当前交付到 **Phase 5（5A / 5B / 5C / 5D）**：本地持久化与重启恢复、项目级 UI/UX Skill 与设计基准、视觉/交互重构、最终视觉与性能走查，以及四级告警响应、救援流程与示意路线。这是方案演示工程，不是生产系统。
 
-![四级告警响应带、救援流程与示意路线](frontend/evidence/alert-response-2026-12-22T14-59-59-105Z/02-level1-rescue-1440.png)
+![四级告警响应带、救援流程与示意路线](docs/readme/four-level-rescue.png)
 
-![3F 通用识别结果进入主场景](frontend/evidence/phase5-2026-12-22T14-59-46-687Z/01-monitor-3f-1440-light.png)
+![3F 通用识别结果进入主场景](docs/readme/monitor-3f.png)
 
-![通用识别导入工作区](frontend/evidence/phase4-2026-12-22T14-59-14-298Z/01-worker-review.png)
+![通用识别导入工作区](docs/readme/worker-review.png)
+
+## 下载与分发
+
+- **精简运行包**：[GitHub Releases](https://github.com/LongMiki/RapideLoop/releases/latest) 中的 `RapideLoop-v1.0.0-demo.zip`。它包含预构建前端、Node 服务、worker 代码、启动脚本、文档和 MIT 许可证，适合直接发给别人运行；不包含 `frontend/evidence`、`output/S3/evidence`、`worker/evidence` 等历史验收证据。
+- **完整仓库**：`git clone https://github.com/LongMiki/RapideLoop.git`。完整仓库保留全部验收截图、测试报告、设计证据和原始测试素材；也可以在 GitHub 页面选择 **Code → Download ZIP**。
+- 精简包的启动方式与完整仓库相同，见下方“直接体验”；验收证据链接请以 GitHub 仓库为准。
 
 ## 直接体验
 
@@ -166,3 +172,7 @@ cd ..
 - [Worker 运行、接口、黄金样例说明](worker/README.md)
 - [前端开发与自动化说明](frontend/README.md)
 - [产品真相](PRODUCT.md) · [设计基准](DESIGN.md)
+
+## 许可证
+
+项目自有代码与文档采用 [MIT License](LICENSE)。第三方示例图档、图层与其他来源素材保留其原始归属和许可说明；再分发时请保留对应的来源与许可提示。
