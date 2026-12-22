@@ -1,0 +1,5385 @@
+{
+  "schemaVersion": "0.1.0",
+  "building": {
+    "id": "12",
+    "name": "云栖园区 / 12 号楼",
+    "floors": [
+      {
+        "id": "1F",
+        "name": "1F · 一层",
+        "level": 1,
+        "coordinateSystem": {
+          "normalized": {
+            "origin": "top-left",
+            "uAxis": "right",
+            "vAxis": "down",
+            "uRange": [
+              0,
+              1
+            ],
+            "vRange": [
+              0,
+              1
+            ]
+          },
+          "source": {
+            "widthPx": 1440,
+            "heightPx": 810,
+            "fileName": "figma-12-1F-plan.svg"
+          },
+          "metric": {
+            "scaleKnown": false,
+            "widthMeters": 39.6,
+            "depthMeters": 22.28,
+            "floorElevationMeters": 0.0,
+            "floorToFloorMeters": 3.2,
+            "wallHeightMeters": 2.8,
+            "slabThicknessMeters": 0.18,
+            "doorHeightMeters": 2.2,
+            "shaftHeightMeters": 3.2
+          }
+        },
+        "footprint": {
+          "polygon": [
+            {
+              "u": 0.279514,
+              "v": 0.278765
+            },
+            {
+              "u": 0.478731,
+              "v": 0.278765
+            },
+            {
+              "u": 0.486437,
+              "v": 0.255185
+            },
+            {
+              "u": 0.675169,
+              "v": 0.255185
+            },
+            {
+              "u": 0.677222,
+              "v": 0.270174
+            },
+            {
+              "u": 0.677222,
+              "v": 0.288815
+            },
+            {
+              "u": 0.682804,
+              "v": 0.297531
+            },
+            {
+              "u": 0.808626,
+              "v": 0.297531
+            },
+            {
+              "u": 0.816543,
+              "v": 0.307127
+            },
+            {
+              "u": 0.829774,
+              "v": 0.33605
+            },
+            {
+              "u": 0.835139,
+              "v": 0.351302
+            },
+            {
+              "u": 0.835139,
+              "v": 0.724105
+            },
+            {
+              "u": 0.830482,
+              "v": 0.74003
+            },
+            {
+              "u": 0.818064,
+              "v": 0.770071
+            },
+            {
+              "u": 0.80921,
+              "v": 0.775802
+            },
+            {
+              "u": 0.651934,
+              "v": 0.775802
+            },
+            {
+              "u": 0.649931,
+              "v": 0.790881
+            },
+            {
+              "u": 0.649931,
+              "v": 0.846801
+            },
+            {
+              "u": 0.645342,
+              "v": 0.857284
+            },
+            {
+              "u": 0.45661,
+              "v": 0.857284
+            },
+            {
+              "u": 0.447917,
+              "v": 0.854099
+            },
+            {
+              "u": 0.447917,
+              "v": 0.816819
+            },
+            {
+              "u": 0.443767,
+              "v": 0.805556
+            },
+            {
+              "u": 0.307461,
+              "v": 0.805556
+            },
+            {
+              "u": 0.29774,
+              "v": 0.801067
+            },
+            {
+              "u": 0.262844,
+              "v": 0.759708
+            },
+            {
+              "u": 0.256984,
+              "v": 0.74526
+            },
+            {
+              "u": 0.241626,
+              "v": 0.675878
+            },
+            {
+              "u": 0.241528,
+              "v": 0.340388
+            },
+            {
+              "u": 0.247328,
+              "v": 0.32657
+            }
+          ],
+          "confidence": 0.58,
+          "source": "figma"
+        },
+        "provenance": {
+          "source": "figma",
+          "precision": "approximate",
+          "label": "Figma 1F 室内平面图层",
+          "note": "由 Figma 1F 平面图层底板/剖切围护/客梯组提取；房间、墙体及设备点位为演示近似，不是 CAD 测绘图。"
+        },
+        "alignment": {
+          "status": "base",
+          "reference": "1F Figma plan",
+          "note": "1F 作为源基准；2F 复用 1F 的地坪、围护和井道坐标。"
+        },
+        "walls": [
+          {
+            "id": "1F:wall-exterior-1",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.279514,
+                "v": 0.278765
+              },
+              {
+                "u": 0.478731,
+                "v": 0.278765
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-2",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.478731,
+                "v": 0.278765
+              },
+              {
+                "u": 0.486437,
+                "v": 0.255185
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-3",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.486437,
+                "v": 0.255185
+              },
+              {
+                "u": 0.675169,
+                "v": 0.255185
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-4",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.675169,
+                "v": 0.255185
+              },
+              {
+                "u": 0.677222,
+                "v": 0.270174
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-5",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.677222,
+                "v": 0.270174
+              },
+              {
+                "u": 0.677222,
+                "v": 0.288815
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-6",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.677222,
+                "v": 0.288815
+              },
+              {
+                "u": 0.682804,
+                "v": 0.297531
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-7",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.682804,
+                "v": 0.297531
+              },
+              {
+                "u": 0.808626,
+                "v": 0.297531
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-8",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.808626,
+                "v": 0.297531
+              },
+              {
+                "u": 0.816543,
+                "v": 0.307127
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-9",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.816543,
+                "v": 0.307127
+              },
+              {
+                "u": 0.829774,
+                "v": 0.33605
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-10",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.829774,
+                "v": 0.33605
+              },
+              {
+                "u": 0.835139,
+                "v": 0.351302
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-11",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.835139,
+                "v": 0.351302
+              },
+              {
+                "u": 0.835139,
+                "v": 0.724105
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-12",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.835139,
+                "v": 0.724105
+              },
+              {
+                "u": 0.830482,
+                "v": 0.74003
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-13",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.830482,
+                "v": 0.74003
+              },
+              {
+                "u": 0.818064,
+                "v": 0.770071
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-14",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.818064,
+                "v": 0.770071
+              },
+              {
+                "u": 0.80921,
+                "v": 0.775802
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-15",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.80921,
+                "v": 0.775802
+              },
+              {
+                "u": 0.651934,
+                "v": 0.775802
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-16",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.651934,
+                "v": 0.775802
+              },
+              {
+                "u": 0.649931,
+                "v": 0.790881
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-17",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.649931,
+                "v": 0.790881
+              },
+              {
+                "u": 0.649931,
+                "v": 0.846801
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-18",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.649931,
+                "v": 0.846801
+              },
+              {
+                "u": 0.645342,
+                "v": 0.857284
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-19",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.45661,
+                "v": 0.857284
+              },
+              {
+                "u": 0.503472,
+                "v": 0.857284
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-20",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.640972,
+                "v": 0.857284
+              },
+              {
+                "u": 0.645342,
+                "v": 0.857284
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-21",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.45661,
+                "v": 0.857284
+              },
+              {
+                "u": 0.447917,
+                "v": 0.854099
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-22",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.447917,
+                "v": 0.854099
+              },
+              {
+                "u": 0.447917,
+                "v": 0.816819
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-23",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.447917,
+                "v": 0.816819
+              },
+              {
+                "u": 0.443767,
+                "v": 0.805556
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-24",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.443767,
+                "v": 0.805556
+              },
+              {
+                "u": 0.307461,
+                "v": 0.805556
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-25",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.307461,
+                "v": 0.805556
+              },
+              {
+                "u": 0.29774,
+                "v": 0.801067
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-26",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.29774,
+                "v": 0.801067
+              },
+              {
+                "u": 0.262844,
+                "v": 0.759708
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-27",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.262844,
+                "v": 0.759708
+              },
+              {
+                "u": 0.256984,
+                "v": 0.74526
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-28",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.256984,
+                "v": 0.74526
+              },
+              {
+                "u": 0.241626,
+                "v": 0.675878
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-29",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.241626,
+                "v": 0.675878
+              },
+              {
+                "u": 0.241528,
+                "v": 0.340388
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-30",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.241528,
+                "v": 0.340388
+              },
+              {
+                "u": 0.247328,
+                "v": 0.32657
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-exterior-31",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.247328,
+                "v": 0.32657
+              },
+              {
+                "u": 0.279514,
+                "v": 0.278765
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "1F:wall-Vector",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.267153,
+                "v": 0.298333
+              },
+              {
+                "u": 0.474375,
+                "v": 0.298333
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_2",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.479722,
+                "v": 0.285
+              },
+              {
+                "u": 0.666667,
+                "v": 0.285
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_3",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.672847,
+                "v": 0.311667
+              },
+              {
+                "u": 0.803333,
+                "v": 0.311667
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_4",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.259653,
+                "v": 0.306914
+              },
+              {
+                "u": 0.259653,
+                "v": 0.484074
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_5",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.346944,
+                "v": 0.322593
+              },
+              {
+                "u": 0.346944,
+                "v": 0.410494
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_6",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.445729,
+                "v": 0.322593
+              },
+              {
+                "u": 0.445729,
+                "v": 0.476296
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_7",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.543611,
+                "v": 0.300741
+              },
+              {
+                "u": 0.543611,
+                "v": 0.465309
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_8",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.669757,
+                "v": 0.319506
+              },
+              {
+                "u": 0.669757,
+                "v": 0.47321
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_9",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.812604,
+                "v": 0.335185
+              },
+              {
+                "u": 0.812604,
+                "v": 0.474691
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_10",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.265347,
+                "v": 0.478642
+              },
+              {
+                "u": 0.329792,
+                "v": 0.478642
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_11",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.350069,
+                "v": 0.478642
+              },
+              {
+                "u": 0.402083,
+                "v": 0.478642
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_12",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.438264,
+                "v": 0.478642
+              },
+              {
+                "u": 0.486736,
+                "v": 0.478642
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_13",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.514097,
+                "v": 0.478642
+              },
+              {
+                "u": 0.546736,
+                "v": 0.478642
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_14",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.677222,
+                "v": 0.459815
+              },
+              {
+                "u": 0.735417,
+                "v": 0.459815
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_15",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.759236,
+                "v": 0.459815
+              },
+              {
+                "u": 0.806875,
+                "v": 0.459815
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_16",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.268889,
+                "v": 0.668333
+              },
+              {
+                "u": 0.32625,
+                "v": 0.668333
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_17",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.353542,
+                "v": 0.668333
+              },
+              {
+                "u": 0.412639,
+                "v": 0.668333
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_18",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.436458,
+                "v": 0.668333
+              },
+              {
+                "u": 0.487639,
+                "v": 0.668333
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_19",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.268472,
+                "v": 0.675432
+              },
+              {
+                "u": 0.268472,
+                "v": 0.774198
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_20",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.374306,
+                "v": 0.684815
+              },
+              {
+                "u": 0.374306,
+                "v": 0.775802
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_21",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.65875,
+                "v": 0.673086
+              },
+              {
+                "u": 0.709861,
+                "v": 0.673086
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_22",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.736319,
+                "v": 0.673086
+              },
+              {
+                "u": 0.806875,
+                "v": 0.673086
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_23",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.802049,
+                "v": 0.670741
+              },
+              {
+                "u": 0.802049,
+                "v": 0.752222
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_24",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.512743,
+                "v": 0.739753
+              },
+              {
+                "u": 0.512743,
+                "v": 0.830617
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "1F:wall-Vector_25",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.629167,
+                "v": 0.747531
+              },
+              {
+                "u": 0.629167,
+                "v": 0.825926
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          }
+        ],
+        "spaces": [
+          {
+            "id": "1F:space-Vector_4",
+            "kind": "corridor",
+            "label": null,
+            "polygon": [
+              {
+                "u": 0.250417,
+                "v": 0.501358
+              },
+              {
+                "u": 0.80516,
+                "v": 0.501358
+              },
+              {
+                "u": 0.820139,
+                "v": 0.532741
+              },
+              {
+                "u": 0.820139,
+                "v": 0.648765
+              },
+              {
+                "u": 0.265396,
+                "v": 0.648765
+              },
+              {
+                "u": 0.250417,
+                "v": 0.617383
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:space-Vector_6",
+            "kind": "corridor",
+            "label": "西侧连廊",
+            "polygon": [
+              {
+                "u": 0.307708,
+                "v": 0.502963
+              },
+              {
+                "u": 0.425576,
+                "v": 0.502963
+              },
+              {
+                "u": 0.432083,
+                "v": 0.510444
+              },
+              {
+                "u": 0.432083,
+                "v": 0.66284
+              },
+              {
+                "u": 0.314215,
+                "v": 0.66284
+              },
+              {
+                "u": 0.307708,
+                "v": 0.655358
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:space-Vector_7",
+            "kind": "hall",
+            "label": "5 单元候梯厅",
+            "polygon": [
+              {
+                "u": 0.576736,
+                "v": 0.498272
+              },
+              {
+                "u": 0.720309,
+                "v": 0.498272
+              },
+              {
+                "u": 0.722222,
+                "v": 0.518074
+              },
+              {
+                "u": 0.722222,
+                "v": 0.703704
+              },
+              {
+                "u": 0.578649,
+                "v": 0.703704
+              },
+              {
+                "u": 0.576736,
+                "v": 0.683901
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:space-Vector_8",
+            "kind": "lobby",
+            "label": "入户门厅",
+            "polygon": [
+              {
+                "u": 0.524653,
+                "v": 0.733457
+              },
+              {
+                "u": 0.615653,
+                "v": 0.733457
+              },
+              {
+                "u": 0.616389,
+                "v": 0.74563
+              },
+              {
+                "u": 0.616389,
+                "v": 0.84
+              },
+              {
+                "u": 0.525389,
+                "v": 0.84
+              },
+              {
+                "u": 0.524653,
+                "v": 0.827827
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:space-Vector_9",
+            "kind": "room",
+            "label": null,
+            "polygon": [
+              {
+                "u": 0.26625,
+                "v": 0.31642
+              },
+              {
+                "u": 0.339656,
+                "v": 0.31642
+              },
+              {
+                "u": 0.342986,
+                "v": 0.325
+              },
+              {
+                "u": 0.342986,
+                "v": 0.47
+              },
+              {
+                "u": 0.26958,
+                "v": 0.47
+              },
+              {
+                "u": 0.26625,
+                "v": 0.46142
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:space-Vector_15",
+            "kind": "room",
+            "label": "值班间",
+            "polygon": [
+              {
+                "u": 0.348264,
+                "v": 0.31642
+              },
+              {
+                "u": 0.438646,
+                "v": 0.31642
+              },
+              {
+                "u": 0.442639,
+                "v": 0.325389
+              },
+              {
+                "u": 0.442639,
+                "v": 0.47
+              },
+              {
+                "u": 0.352257,
+                "v": 0.47
+              },
+              {
+                "u": 0.348264,
+                "v": 0.461031
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:space-Vector_22",
+            "kind": "room",
+            "label": "设备间",
+            "polygon": [
+              {
+                "u": 0.450556,
+                "v": 0.31642
+              },
+              {
+                "u": 0.540521,
+                "v": 0.31642
+              },
+              {
+                "u": 0.544097,
+                "v": 0.326056
+              },
+              {
+                "u": 0.544097,
+                "v": 0.47
+              },
+              {
+                "u": 0.454132,
+                "v": 0.47
+              },
+              {
+                "u": 0.450556,
+                "v": 0.460364
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:space-Vector_29",
+            "kind": "room",
+            "label": null,
+            "polygon": [
+              {
+                "u": 0.552917,
+                "v": 0.288148
+              },
+              {
+                "u": 0.658299,
+                "v": 0.288148
+              },
+              {
+                "u": 0.660486,
+                "v": 0.302994
+              },
+              {
+                "u": 0.660486,
+                "v": 0.471605
+              },
+              {
+                "u": 0.555104,
+                "v": 0.471605
+              },
+              {
+                "u": 0.552917,
+                "v": 0.456759
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:space-Vector_38",
+            "kind": "stairwell",
+            "label": "楼梯间",
+            "polygon": [
+              {
+                "u": 0.674583,
+                "v": 0.335185
+              },
+              {
+                "u": 0.803003,
+                "v": 0.335185
+              },
+              {
+                "u": 0.806875,
+                "v": 0.345864
+              },
+              {
+                "u": 0.806875,
+                "v": 0.451235
+              },
+              {
+                "u": 0.678455,
+                "v": 0.451235
+              },
+              {
+                "u": 0.674583,
+                "v": 0.440556
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:space-Vector_46",
+            "kind": "room",
+            "label": null,
+            "polygon": [
+              {
+                "u": 0.26625,
+                "v": 0.677037
+              },
+              {
+                "u": 0.363083,
+                "v": 0.677037
+              },
+              {
+                "u": 0.370347,
+                "v": 0.678469
+              },
+              {
+                "u": 0.370347,
+                "v": 0.778889
+              },
+              {
+                "u": 0.273514,
+                "v": 0.778889
+              },
+              {
+                "u": 0.26625,
+                "v": 0.777457
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:space-Vector_52",
+            "kind": "room",
+            "label": null,
+            "polygon": [
+              {
+                "u": 0.377361,
+                "v": 0.677037
+              },
+              {
+                "u": 0.486281,
+                "v": 0.677037
+              },
+              {
+                "u": 0.488542,
+                "v": 0.687914
+              },
+              {
+                "u": 0.488542,
+                "v": 0.777284
+              },
+              {
+                "u": 0.379622,
+                "v": 0.777284
+              },
+              {
+                "u": 0.377361,
+                "v": 0.766407
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:space-Vector_58",
+            "kind": "room",
+            "label": null,
+            "polygon": [
+              {
+                "u": 0.663125,
+                "v": 0.684815
+              },
+              {
+                "u": 0.795417,
+                "v": 0.684815
+              },
+              {
+                "u": 0.798056,
+                "v": 0.695802
+              },
+              {
+                "u": 0.798056,
+                "v": 0.758519
+              },
+              {
+                "u": 0.665764,
+                "v": 0.758519
+              },
+              {
+                "u": 0.663125,
+                "v": 0.747531
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:space-east-corridor",
+            "kind": "corridor",
+            "label": "东侧主廊",
+            "polygon": [
+              {
+                "u": 0.722222,
+                "v": 0.501358
+              },
+              {
+                "u": 0.820139,
+                "v": 0.501358
+              },
+              {
+                "u": 0.820139,
+                "v": 0.648765
+              },
+              {
+                "u": 0.722222,
+                "v": 0.648765
+              }
+            ],
+            "confidence": 0.5
+          }
+        ],
+        "doors": [
+          {
+            "id": "1F:door-Vector",
+            "kind": "elevator",
+            "label": "01 号客梯",
+            "center": {
+              "u": 0.349583,
+              "v": 0.48963
+            },
+            "orientationDeg": 0,
+            "widthMeters": 1.08,
+            "shaftId": "1F:shaft-Vector",
+            "spaceIds": [],
+            "confidence": 0.58,
+            "deviceId": "EL-1201"
+          },
+          {
+            "id": "1F:door-Vector_7",
+            "kind": "elevator",
+            "label": "电梯",
+            "center": {
+              "u": 0.396319,
+              "v": 0.48963
+            },
+            "orientationDeg": 0,
+            "widthMeters": 1.08,
+            "shaftId": "1F:shaft-Vector_7",
+            "spaceIds": [],
+            "confidence": 0.58
+          },
+          {
+            "id": "1F:door-Vector_13",
+            "kind": "elevator",
+            "label": "03 号客梯",
+            "center": {
+              "u": 0.614167,
+              "v": 0.48179
+            },
+            "orientationDeg": 0,
+            "widthMeters": 1.08,
+            "shaftId": "1F:shaft-Vector_13",
+            "spaceIds": [],
+            "confidence": 0.58,
+            "deviceId": "EL-1203"
+          },
+          {
+            "id": "1F:door-Vector_19",
+            "kind": "elevator",
+            "label": "电梯",
+            "center": {
+              "u": 0.656528,
+              "v": 0.48179
+            },
+            "orientationDeg": 0,
+            "widthMeters": 1.08,
+            "shaftId": "1F:shaft-Vector_19",
+            "spaceIds": [],
+            "confidence": 0.58
+          },
+          {
+            "id": "1F:door-Vector_25",
+            "kind": "elevator",
+            "label": "电梯",
+            "center": {
+              "u": 0.700625,
+              "v": 0.48179
+            },
+            "orientationDeg": 0,
+            "widthMeters": 1.08,
+            "shaftId": "1F:shaft-Vector_25",
+            "spaceIds": [],
+            "confidence": 0.58
+          }
+        ],
+        "shafts": [
+          {
+            "id": "1F:shaft-Vector",
+            "label": "01 号客梯",
+            "kind": "passenger",
+            "polygon": [
+              {
+                "u": 0.335903,
+                "v": 0.466914
+              },
+              {
+                "u": 0.362361,
+                "v": 0.466914
+              },
+              {
+                "u": 0.363264,
+                "v": 0.470012
+              },
+              {
+                "u": 0.363264,
+                "v": 0.512346
+              },
+              {
+                "u": 0.336806,
+                "v": 0.512346
+              },
+              {
+                "u": 0.335903,
+                "v": 0.509247
+              }
+            ],
+            "elevatorIds": [
+              "1F:elev-Vector"
+            ],
+            "confidence": 0.58
+          },
+          {
+            "id": "1F:shaft-Vector_7",
+            "label": "电梯",
+            "kind": "passenger",
+            "polygon": [
+              {
+                "u": 0.382639,
+                "v": 0.466914
+              },
+              {
+                "u": 0.409097,
+                "v": 0.466914
+              },
+              {
+                "u": 0.41,
+                "v": 0.470012
+              },
+              {
+                "u": 0.41,
+                "v": 0.512346
+              },
+              {
+                "u": 0.383542,
+                "v": 0.512346
+              },
+              {
+                "u": 0.382639,
+                "v": 0.509247
+              }
+            ],
+            "elevatorIds": [
+              "1F:elev-Vector_7"
+            ],
+            "confidence": 0.58
+          },
+          {
+            "id": "1F:shaft-Vector_13",
+            "label": "03 号客梯",
+            "kind": "passenger",
+            "polygon": [
+              {
+                "u": 0.600486,
+                "v": 0.459012
+              },
+              {
+                "u": 0.626979,
+                "v": 0.459012
+              },
+              {
+                "u": 0.627847,
+                "v": 0.462179
+              },
+              {
+                "u": 0.627847,
+                "v": 0.504568
+              },
+              {
+                "u": 0.601354,
+                "v": 0.504568
+              },
+              {
+                "u": 0.600486,
+                "v": 0.501401
+              }
+            ],
+            "elevatorIds": [
+              "1F:elev-Vector_13"
+            ],
+            "confidence": 0.58
+          },
+          {
+            "id": "1F:shaft-Vector_19",
+            "label": "电梯",
+            "kind": "passenger",
+            "polygon": [
+              {
+                "u": 0.642847,
+                "v": 0.459012
+              },
+              {
+                "u": 0.66934,
+                "v": 0.459012
+              },
+              {
+                "u": 0.670208,
+                "v": 0.462179
+              },
+              {
+                "u": 0.670208,
+                "v": 0.504568
+              },
+              {
+                "u": 0.643715,
+                "v": 0.504568
+              },
+              {
+                "u": 0.642847,
+                "v": 0.501401
+              }
+            ],
+            "elevatorIds": [
+              "1F:elev-Vector_19"
+            ],
+            "confidence": 0.58
+          },
+          {
+            "id": "1F:shaft-Vector_25",
+            "label": "电梯",
+            "kind": "passenger",
+            "polygon": [
+              {
+                "u": 0.686944,
+                "v": 0.459012
+              },
+              {
+                "u": 0.713437,
+                "v": 0.459012
+              },
+              {
+                "u": 0.714306,
+                "v": 0.462179
+              },
+              {
+                "u": 0.714306,
+                "v": 0.504568
+              },
+              {
+                "u": 0.687812,
+                "v": 0.504568
+              },
+              {
+                "u": 0.686944,
+                "v": 0.501401
+              }
+            ],
+            "elevatorIds": [
+              "1F:elev-Vector_25"
+            ],
+            "confidence": 0.58
+          }
+        ],
+        "elevators": [
+          {
+            "id": "1F:elev-Vector",
+            "label": "01 号客梯",
+            "shaftId": "1F:shaft-Vector",
+            "kind": "passenger",
+            "doorIds": [
+              "1F:door-Vector"
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:elev-Vector_7",
+            "label": "电梯",
+            "shaftId": "1F:shaft-Vector_7",
+            "kind": "passenger",
+            "doorIds": [
+              "1F:door-Vector_7"
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:elev-Vector_13",
+            "label": "03 号客梯",
+            "shaftId": "1F:shaft-Vector_13",
+            "kind": "passenger",
+            "doorIds": [
+              "1F:door-Vector_13"
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:elev-Vector_19",
+            "label": "电梯",
+            "shaftId": "1F:shaft-Vector_19",
+            "kind": "passenger",
+            "doorIds": [
+              "1F:door-Vector_19"
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "1F:elev-Vector_25",
+            "label": "电梯",
+            "shaftId": "1F:shaft-Vector_25",
+            "kind": "passenger",
+            "doorIds": [
+              "1F:door-Vector_25"
+            ],
+            "confidence": 0.55
+          }
+        ],
+        "staircases": [
+          {
+            "id": "1F:stair-Vector_60",
+            "label": "楼梯",
+            "polygon": [
+              {
+                "u": 0.388819,
+                "v": 0.343086
+              },
+              {
+                "u": 0.424097,
+                "v": 0.343086
+              },
+              {
+                "u": 0.424097,
+                "v": 0.419876
+              },
+              {
+                "u": 0.388819,
+                "v": 0.419876
+              }
+            ],
+            "direction": "unknown",
+            "confidence": 0.45
+          },
+          {
+            "id": "1F:stair-Vector_72",
+            "label": "楼梯",
+            "polygon": [
+              {
+                "u": 0.770694,
+                "v": 0.344568
+              },
+              {
+                "u": 0.806041,
+                "v": 0.344568
+              },
+              {
+                "u": 0.806041,
+                "v": 0.421482
+              },
+              {
+                "u": 0.770694,
+                "v": 0.421482
+              }
+            ],
+            "direction": "unknown",
+            "confidence": 0.45
+          }
+        ],
+        "labels": [
+          {
+            "id": "1F:label-1",
+            "text": "西侧连廊",
+            "kind": "room",
+            "center": {
+              "u": 0.310354,
+              "v": 0.598123
+            },
+            "bbox": {
+              "u0": 0.292299,
+              "v0": 0.584543,
+              "u1": 0.32841,
+              "v1": 0.611704
+            },
+            "confidence": 0.9,
+            "spaceId": "1F:space-Vector_6"
+          },
+          {
+            "id": "1F:label-2",
+            "text": "5 单元候梯厅",
+            "kind": "room",
+            "center": {
+              "u": 0.592576,
+              "v": 0.575556
+            },
+            "bbox": {
+              "u0": 0.574521,
+              "v0": 0.561975,
+              "u1": 0.610632,
+              "v1": 0.589136
+            },
+            "confidence": 0.9,
+            "spaceId": "1F:space-Vector_7"
+          },
+          {
+            "id": "1F:label-3",
+            "text": "入户门厅",
+            "kind": "room",
+            "center": {
+              "u": 0.528194,
+              "v": 0.783136
+            },
+            "bbox": {
+              "u0": 0.510139,
+              "v0": 0.769556,
+              "u1": 0.54625,
+              "v1": 0.796716
+            },
+            "confidence": 0.9,
+            "spaceId": "1F:space-Vector_8"
+          },
+          {
+            "id": "1F:label-4",
+            "text": "值班间",
+            "kind": "room",
+            "center": {
+              "u": 0.385319,
+              "v": 0.404938
+            },
+            "bbox": {
+              "u0": 0.367264,
+              "v0": 0.391358,
+              "u1": 0.403375,
+              "v1": 0.418519
+            },
+            "confidence": 0.9,
+            "spaceId": "1F:space-Vector_15"
+          },
+          {
+            "id": "1F:label-5",
+            "text": "设备间",
+            "kind": "room",
+            "center": {
+              "u": 0.474396,
+              "v": 0.409642
+            },
+            "bbox": {
+              "u0": 0.45634,
+              "v0": 0.396062,
+              "u1": 0.492451,
+              "v1": 0.423222
+            },
+            "confidence": 0.9,
+            "spaceId": "1F:space-Vector_22"
+          },
+          {
+            "id": "1F:label-6",
+            "text": "楼梯间",
+            "kind": "room",
+            "center": {
+              "u": 0.7575,
+              "v": 0.404938
+            },
+            "bbox": {
+              "u0": 0.739444,
+              "v0": 0.391358,
+              "u1": 0.775556,
+              "v1": 0.418519
+            },
+            "confidence": 0.9,
+            "spaceId": "1F:space-Vector_38"
+          },
+          {
+            "id": "1F:label-7",
+            "text": "东侧主廊",
+            "kind": "room",
+            "center": {
+              "u": 0.734569,
+              "v": 0.601259
+            },
+            "bbox": {
+              "u0": 0.716514,
+              "v0": 0.587679,
+              "u1": 0.752625,
+              "v1": 0.61484
+            },
+            "confidence": 0.9,
+            "spaceId": "1F:space-east-corridor"
+          }
+        ],
+        "recognition": {
+          "overallConfidence": 0.55,
+          "warnings": [
+            {
+              "code": "PARSER_FALLBACK_MANUAL",
+              "message": "该层由 Figma 平面图层近似重建，不是 CAD/测绘几何；请以界面来源标记为准。",
+              "severity": "info",
+              "confidence": 0.5
+            }
+          ]
+        },
+        "display": {
+          "spaceFills": {
+            "1F:space-Vector_4": "#F8F5EB",
+            "1F:space-Vector_6": "#E6E8E9",
+            "1F:space-Vector_7": "#DCE3FC",
+            "1F:space-Vector_8": "#F8F5EB",
+            "1F:space-Vector_9": "#E6E8E9",
+            "1F:space-Vector_15": "#F1EEE8",
+            "1F:space-Vector_22": "#E6E8E9",
+            "1F:space-Vector_29": "#F1EEE8",
+            "1F:space-Vector_38": "#E6E8E9",
+            "1F:space-Vector_46": "#F1EEE8",
+            "1F:space-Vector_52": "#E6E8E9",
+            "1F:space-Vector_58": "#F1EEE8",
+            "1F:space-east-corridor": "#F8F5EB"
+          },
+          "props": [
+            {
+              "id": "1F:prop-Vector_26",
+              "center": {
+                "u": 0.289653,
+                "v": 0.354012
+              },
+              "size": [
+                0.027361,
+                0.028272
+              ],
+              "heightMeters": 0.72,
+              "fill": "#D2C3A8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_27",
+              "center": {
+                "u": 0.28875,
+                "v": 0.332778
+              },
+              "size": [
+                0.011528,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_28",
+              "center": {
+                "u": 0.28875,
+                "v": 0.375123
+              },
+              "size": [
+                0.011528,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_29",
+              "center": {
+                "u": 0.384861,
+                "v": 0.366543
+              },
+              "size": [
+                0.027361,
+                0.028148
+              ],
+              "heightMeters": 0.72,
+              "fill": "#D2C3A8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_30",
+              "center": {
+                "u": 0.383993,
+                "v": 0.34537
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_31",
+              "center": {
+                "u": 0.383993,
+                "v": 0.387716
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_32",
+              "center": {
+                "u": 0.472639,
+                "v": 0.383827
+              },
+              "size": [
+                0.014167,
+                0.040741
+              ],
+              "heightMeters": 0.9,
+              "fill": "#C7D0DD",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_33",
+              "center": {
+                "u": 0.499097,
+                "v": 0.382222
+              },
+              "size": [
+                0.014167,
+                0.040741
+              ],
+              "heightMeters": 0.9,
+              "fill": "#C7D0DD",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_34",
+              "center": {
+                "u": 0.579792,
+                "v": 0.338333
+              },
+              "size": [
+                0.027361,
+                0.028272
+              ],
+              "heightMeters": 0.72,
+              "fill": "#D2C3A8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_35",
+              "center": {
+                "u": 0.578924,
+                "v": 0.317099
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_36",
+              "center": {
+                "u": 0.578924,
+                "v": 0.359444
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_37",
+              "center": {
+                "u": 0.705903,
+                "v": 0.377531
+              },
+              "size": [
+                0.027361,
+                0.028148
+              ],
+              "heightMeters": 0.72,
+              "fill": "#D2C3A8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_38",
+              "center": {
+                "u": 0.705035,
+                "v": 0.356358
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_39",
+              "center": {
+                "u": 0.705035,
+                "v": 0.398704
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_40",
+              "center": {
+                "u": 0.765,
+                "v": 0.379074
+              },
+              "size": [
+                0.027361,
+                0.028272
+              ],
+              "heightMeters": 0.72,
+              "fill": "#D2C3A8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_41",
+              "center": {
+                "u": 0.764132,
+                "v": 0.357963
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_42",
+              "center": {
+                "u": 0.764132,
+                "v": 0.400247
+              },
+              "size": [
+                0.011458,
+                0.010864
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_43",
+              "center": {
+                "u": 0.299306,
+                "v": 0.74358
+              },
+              "size": [
+                0.037917,
+                0.014074
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_44",
+              "center": {
+                "u": 0.299306,
+                "v": 0.749877
+              },
+              "size": [
+                0.037917,
+                0.004691
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CCD5EE",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_45",
+              "center": {
+                "u": 0.396771,
+                "v": 0.739691
+              },
+              "size": [
+                0.014097,
+                0.040864
+              ],
+              "heightMeters": 0.9,
+              "fill": "#C7D0DD",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_46",
+              "center": {
+                "u": 0.427674,
+                "v": 0.739691
+              },
+              "size": [
+                0.014097,
+                0.040864
+              ],
+              "heightMeters": 0.9,
+              "fill": "#C7D0DD",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_47",
+              "center": {
+                "u": 0.703264,
+                "v": 0.712222
+              },
+              "size": [
+                0.037917,
+                0.014074
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_48",
+              "center": {
+                "u": 0.703264,
+                "v": 0.718519
+              },
+              "size": [
+                0.037917,
+                0.004691
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CCD5EE",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_49",
+              "center": {
+                "u": 0.761458,
+                "v": 0.722469
+              },
+              "size": [
+                0.027361,
+                0.028148
+              ],
+              "heightMeters": 0.72,
+              "fill": "#D2C3A8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_50",
+              "center": {
+                "u": 0.76059,
+                "v": 0.701296
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_51",
+              "center": {
+                "u": 0.76059,
+                "v": 0.743642
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_52",
+              "center": {
+                "u": 0.343403,
+                "v": 0.547654
+              },
+              "size": [
+                0.037917,
+                0.014074
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_53",
+              "center": {
+                "u": 0.343403,
+                "v": 0.553951
+              },
+              "size": [
+                0.037917,
+                0.004691
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CCD5EE",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_54",
+              "center": {
+                "u": 0.678542,
+                "v": 0.685617
+              },
+              "size": [
+                0.037917,
+                0.014198
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_55",
+              "center": {
+                "u": 0.678542,
+                "v": 0.691852
+              },
+              "size": [
+                0.037917,
+                0.004691
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CCD5EE",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_56",
+              "center": {
+                "u": 0.690035,
+                "v": 0.574321
+              },
+              "size": [
+                0.037986,
+                0.014074
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_57",
+              "center": {
+                "u": 0.690035,
+                "v": 0.580617
+              },
+              "size": [
+                0.037986,
+                0.004691
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CCD5EE",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_58",
+              "center": {
+                "u": 0.607153,
+                "v": 0.801605
+              },
+              "size": [
+                0.037917,
+                0.014074
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "1F:prop-Vector_59",
+              "center": {
+                "u": 0.607153,
+                "v": 0.807901
+              },
+              "size": [
+                0.037917,
+                0.004691
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CCD5EE",
+              "kind": "furniture"
+            }
+          ],
+          "planFrame": {
+            "u0": 0.0,
+            "v0": 0.0,
+            "u1": 1.0,
+            "v1": 1.0
+          }
+        }
+      },
+      {
+        "id": "2F",
+        "name": "2F · 二层",
+        "level": 2,
+        "coordinateSystem": {
+          "normalized": {
+            "origin": "top-left",
+            "uAxis": "right",
+            "vAxis": "down",
+            "uRange": [
+              0,
+              1
+            ],
+            "vRange": [
+              0,
+              1
+            ]
+          },
+          "source": {
+            "widthPx": 1440,
+            "heightPx": 810,
+            "fileName": "figma-12-2F-source.svg"
+          },
+          "metric": {
+            "scaleKnown": false,
+            "widthMeters": 39.6,
+            "depthMeters": 22.28,
+            "floorElevationMeters": 3.2,
+            "floorToFloorMeters": 3.2,
+            "wallHeightMeters": 2.8,
+            "slabThicknessMeters": 0.18,
+            "doorHeightMeters": 2.2,
+            "shaftHeightMeters": 3.2
+          }
+        },
+        "footprint": {
+          "polygon": [
+            {
+              "u": 0.279514,
+              "v": 0.278765
+            },
+            {
+              "u": 0.478731,
+              "v": 0.278765
+            },
+            {
+              "u": 0.486437,
+              "v": 0.255185
+            },
+            {
+              "u": 0.675169,
+              "v": 0.255185
+            },
+            {
+              "u": 0.677222,
+              "v": 0.270174
+            },
+            {
+              "u": 0.677222,
+              "v": 0.288815
+            },
+            {
+              "u": 0.682804,
+              "v": 0.297531
+            },
+            {
+              "u": 0.808626,
+              "v": 0.297531
+            },
+            {
+              "u": 0.816543,
+              "v": 0.307127
+            },
+            {
+              "u": 0.829774,
+              "v": 0.33605
+            },
+            {
+              "u": 0.835139,
+              "v": 0.351302
+            },
+            {
+              "u": 0.835139,
+              "v": 0.724105
+            },
+            {
+              "u": 0.830482,
+              "v": 0.74003
+            },
+            {
+              "u": 0.818064,
+              "v": 0.770071
+            },
+            {
+              "u": 0.80921,
+              "v": 0.775802
+            },
+            {
+              "u": 0.651934,
+              "v": 0.775802
+            },
+            {
+              "u": 0.649931,
+              "v": 0.790881
+            },
+            {
+              "u": 0.649931,
+              "v": 0.846801
+            },
+            {
+              "u": 0.645342,
+              "v": 0.857284
+            },
+            {
+              "u": 0.45661,
+              "v": 0.857284
+            },
+            {
+              "u": 0.447917,
+              "v": 0.854099
+            },
+            {
+              "u": 0.447917,
+              "v": 0.816819
+            },
+            {
+              "u": 0.443767,
+              "v": 0.805556
+            },
+            {
+              "u": 0.307461,
+              "v": 0.805556
+            },
+            {
+              "u": 0.29774,
+              "v": 0.801067
+            },
+            {
+              "u": 0.262844,
+              "v": 0.759708
+            },
+            {
+              "u": 0.256984,
+              "v": 0.74526
+            },
+            {
+              "u": 0.241626,
+              "v": 0.675878
+            },
+            {
+              "u": 0.241528,
+              "v": 0.340388
+            },
+            {
+              "u": 0.247328,
+              "v": 0.32657
+            }
+          ],
+          "confidence": 0.58,
+          "source": "figma"
+        },
+        "provenance": {
+          "source": "figma",
+          "precision": "approximate",
+          "label": "Figma 2F 同源层 + 2F 标签",
+          "note": "Figma 2F 使用与 1F 相同的室内地坪/剖切围护几何，但没有独立平面图层；本页复用 1F 平面几何并替换 2F 标签。设备点位为演示近似。"
+        },
+        "alignment": {
+          "status": "aligned",
+          "reference": "1F footprint / shaft axes",
+          "note": "2F 复用 1F 的平面几何，不额外引入对齐误差。"
+        },
+        "walls": [
+          {
+            "id": "2F:wall-exterior-1",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.279514,
+                "v": 0.278765
+              },
+              {
+                "u": 0.478731,
+                "v": 0.278765
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-2",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.478731,
+                "v": 0.278765
+              },
+              {
+                "u": 0.486437,
+                "v": 0.255185
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-3",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.486437,
+                "v": 0.255185
+              },
+              {
+                "u": 0.675169,
+                "v": 0.255185
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-4",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.675169,
+                "v": 0.255185
+              },
+              {
+                "u": 0.677222,
+                "v": 0.270174
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-5",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.677222,
+                "v": 0.270174
+              },
+              {
+                "u": 0.677222,
+                "v": 0.288815
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-6",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.677222,
+                "v": 0.288815
+              },
+              {
+                "u": 0.682804,
+                "v": 0.297531
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-7",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.682804,
+                "v": 0.297531
+              },
+              {
+                "u": 0.808626,
+                "v": 0.297531
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-8",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.808626,
+                "v": 0.297531
+              },
+              {
+                "u": 0.816543,
+                "v": 0.307127
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-9",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.816543,
+                "v": 0.307127
+              },
+              {
+                "u": 0.829774,
+                "v": 0.33605
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-10",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.829774,
+                "v": 0.33605
+              },
+              {
+                "u": 0.835139,
+                "v": 0.351302
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-11",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.835139,
+                "v": 0.351302
+              },
+              {
+                "u": 0.835139,
+                "v": 0.724105
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-12",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.835139,
+                "v": 0.724105
+              },
+              {
+                "u": 0.830482,
+                "v": 0.74003
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-13",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.830482,
+                "v": 0.74003
+              },
+              {
+                "u": 0.818064,
+                "v": 0.770071
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-14",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.818064,
+                "v": 0.770071
+              },
+              {
+                "u": 0.80921,
+                "v": 0.775802
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-15",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.80921,
+                "v": 0.775802
+              },
+              {
+                "u": 0.651934,
+                "v": 0.775802
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-16",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.651934,
+                "v": 0.775802
+              },
+              {
+                "u": 0.649931,
+                "v": 0.790881
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-17",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.649931,
+                "v": 0.790881
+              },
+              {
+                "u": 0.649931,
+                "v": 0.846801
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-18",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.649931,
+                "v": 0.846801
+              },
+              {
+                "u": 0.645342,
+                "v": 0.857284
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-19",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.45661,
+                "v": 0.857284
+              },
+              {
+                "u": 0.503472,
+                "v": 0.857284
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-20",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.640972,
+                "v": 0.857284
+              },
+              {
+                "u": 0.645342,
+                "v": 0.857284
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-21",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.45661,
+                "v": 0.857284
+              },
+              {
+                "u": 0.447917,
+                "v": 0.854099
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-22",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.447917,
+                "v": 0.854099
+              },
+              {
+                "u": 0.447917,
+                "v": 0.816819
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-23",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.447917,
+                "v": 0.816819
+              },
+              {
+                "u": 0.443767,
+                "v": 0.805556
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-24",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.443767,
+                "v": 0.805556
+              },
+              {
+                "u": 0.307461,
+                "v": 0.805556
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-25",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.307461,
+                "v": 0.805556
+              },
+              {
+                "u": 0.29774,
+                "v": 0.801067
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-26",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.29774,
+                "v": 0.801067
+              },
+              {
+                "u": 0.262844,
+                "v": 0.759708
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-27",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.262844,
+                "v": 0.759708
+              },
+              {
+                "u": 0.256984,
+                "v": 0.74526
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-28",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.256984,
+                "v": 0.74526
+              },
+              {
+                "u": 0.241626,
+                "v": 0.675878
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-29",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.241626,
+                "v": 0.675878
+              },
+              {
+                "u": 0.241528,
+                "v": 0.340388
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-30",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.241528,
+                "v": 0.340388
+              },
+              {
+                "u": 0.247328,
+                "v": 0.32657
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-exterior-31",
+            "kind": "exterior",
+            "points": [
+              {
+                "u": 0.247328,
+                "v": 0.32657
+              },
+              {
+                "u": 0.279514,
+                "v": 0.278765
+              }
+            ],
+            "thicknessMeters": 0.18,
+            "heightMeters": 2.7,
+            "source": "figma",
+            "confidence": 0.56
+          },
+          {
+            "id": "2F:wall-Vector",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.267153,
+                "v": 0.298333
+              },
+              {
+                "u": 0.474375,
+                "v": 0.298333
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_2",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.479722,
+                "v": 0.285
+              },
+              {
+                "u": 0.666667,
+                "v": 0.285
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_3",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.672847,
+                "v": 0.311667
+              },
+              {
+                "u": 0.803333,
+                "v": 0.311667
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_4",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.259653,
+                "v": 0.306914
+              },
+              {
+                "u": 0.259653,
+                "v": 0.484074
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_5",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.346944,
+                "v": 0.322593
+              },
+              {
+                "u": 0.346944,
+                "v": 0.410494
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_6",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.445729,
+                "v": 0.322593
+              },
+              {
+                "u": 0.445729,
+                "v": 0.476296
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_7",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.543611,
+                "v": 0.300741
+              },
+              {
+                "u": 0.543611,
+                "v": 0.465309
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_8",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.669757,
+                "v": 0.319506
+              },
+              {
+                "u": 0.669757,
+                "v": 0.47321
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_9",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.812604,
+                "v": 0.335185
+              },
+              {
+                "u": 0.812604,
+                "v": 0.474691
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_10",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.265347,
+                "v": 0.478642
+              },
+              {
+                "u": 0.329792,
+                "v": 0.478642
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_11",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.350069,
+                "v": 0.478642
+              },
+              {
+                "u": 0.402083,
+                "v": 0.478642
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_12",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.438264,
+                "v": 0.478642
+              },
+              {
+                "u": 0.486736,
+                "v": 0.478642
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_13",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.514097,
+                "v": 0.478642
+              },
+              {
+                "u": 0.546736,
+                "v": 0.478642
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_14",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.677222,
+                "v": 0.459815
+              },
+              {
+                "u": 0.735417,
+                "v": 0.459815
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_15",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.759236,
+                "v": 0.459815
+              },
+              {
+                "u": 0.806875,
+                "v": 0.459815
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_16",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.268889,
+                "v": 0.668333
+              },
+              {
+                "u": 0.32625,
+                "v": 0.668333
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_17",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.353542,
+                "v": 0.668333
+              },
+              {
+                "u": 0.412639,
+                "v": 0.668333
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_18",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.436458,
+                "v": 0.668333
+              },
+              {
+                "u": 0.487639,
+                "v": 0.668333
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_19",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.268472,
+                "v": 0.675432
+              },
+              {
+                "u": 0.268472,
+                "v": 0.774198
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_20",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.374306,
+                "v": 0.684815
+              },
+              {
+                "u": 0.374306,
+                "v": 0.775802
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_21",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.65875,
+                "v": 0.673086
+              },
+              {
+                "u": 0.709861,
+                "v": 0.673086
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_22",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.736319,
+                "v": 0.673086
+              },
+              {
+                "u": 0.806875,
+                "v": 0.673086
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_23",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.802049,
+                "v": 0.670741
+              },
+              {
+                "u": 0.802049,
+                "v": 0.752222
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_24",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.512743,
+                "v": 0.739753
+              },
+              {
+                "u": 0.512743,
+                "v": 0.830617
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          },
+          {
+            "id": "2F:wall-Vector_25",
+            "kind": "interior",
+            "points": [
+              {
+                "u": 0.629167,
+                "v": 0.747531
+              },
+              {
+                "u": 0.629167,
+                "v": 0.825926
+              }
+            ],
+            "thicknessMeters": 0.16,
+            "heightMeters": 2.8,
+            "source": "figma",
+            "confidence": 0.6
+          }
+        ],
+        "spaces": [
+          {
+            "id": "2F:space-Vector_4",
+            "kind": "corridor",
+            "label": null,
+            "polygon": [
+              {
+                "u": 0.250417,
+                "v": 0.501358
+              },
+              {
+                "u": 0.80516,
+                "v": 0.501358
+              },
+              {
+                "u": 0.820139,
+                "v": 0.532741
+              },
+              {
+                "u": 0.820139,
+                "v": 0.648765
+              },
+              {
+                "u": 0.265396,
+                "v": 0.648765
+              },
+              {
+                "u": 0.250417,
+                "v": 0.617383
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:space-Vector_6",
+            "kind": "corridor",
+            "label": "西侧连廊",
+            "polygon": [
+              {
+                "u": 0.307708,
+                "v": 0.502963
+              },
+              {
+                "u": 0.425576,
+                "v": 0.502963
+              },
+              {
+                "u": 0.432083,
+                "v": 0.510444
+              },
+              {
+                "u": 0.432083,
+                "v": 0.66284
+              },
+              {
+                "u": 0.314215,
+                "v": 0.66284
+              },
+              {
+                "u": 0.307708,
+                "v": 0.655358
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:space-Vector_7",
+            "kind": "hall",
+            "label": "2F 客梯厅",
+            "polygon": [
+              {
+                "u": 0.576736,
+                "v": 0.498272
+              },
+              {
+                "u": 0.720309,
+                "v": 0.498272
+              },
+              {
+                "u": 0.722222,
+                "v": 0.518074
+              },
+              {
+                "u": 0.722222,
+                "v": 0.703704
+              },
+              {
+                "u": 0.578649,
+                "v": 0.703704
+              },
+              {
+                "u": 0.576736,
+                "v": 0.683901
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:space-Vector_8",
+            "kind": "lobby",
+            "label": "2F 门厅",
+            "polygon": [
+              {
+                "u": 0.524653,
+                "v": 0.733457
+              },
+              {
+                "u": 0.615653,
+                "v": 0.733457
+              },
+              {
+                "u": 0.616389,
+                "v": 0.74563
+              },
+              {
+                "u": 0.616389,
+                "v": 0.84
+              },
+              {
+                "u": 0.525389,
+                "v": 0.84
+              },
+              {
+                "u": 0.524653,
+                "v": 0.827827
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:space-Vector_9",
+            "kind": "room",
+            "label": null,
+            "polygon": [
+              {
+                "u": 0.26625,
+                "v": 0.31642
+              },
+              {
+                "u": 0.339656,
+                "v": 0.31642
+              },
+              {
+                "u": 0.342986,
+                "v": 0.325
+              },
+              {
+                "u": 0.342986,
+                "v": 0.47
+              },
+              {
+                "u": 0.26958,
+                "v": 0.47
+              },
+              {
+                "u": 0.26625,
+                "v": 0.46142
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:space-Vector_15",
+            "kind": "room",
+            "label": "值班间",
+            "polygon": [
+              {
+                "u": 0.348264,
+                "v": 0.31642
+              },
+              {
+                "u": 0.438646,
+                "v": 0.31642
+              },
+              {
+                "u": 0.442639,
+                "v": 0.325389
+              },
+              {
+                "u": 0.442639,
+                "v": 0.47
+              },
+              {
+                "u": 0.352257,
+                "v": 0.47
+              },
+              {
+                "u": 0.348264,
+                "v": 0.461031
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:space-Vector_22",
+            "kind": "room",
+            "label": "设备间",
+            "polygon": [
+              {
+                "u": 0.450556,
+                "v": 0.31642
+              },
+              {
+                "u": 0.540521,
+                "v": 0.31642
+              },
+              {
+                "u": 0.544097,
+                "v": 0.326056
+              },
+              {
+                "u": 0.544097,
+                "v": 0.47
+              },
+              {
+                "u": 0.454132,
+                "v": 0.47
+              },
+              {
+                "u": 0.450556,
+                "v": 0.460364
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:space-Vector_29",
+            "kind": "room",
+            "label": null,
+            "polygon": [
+              {
+                "u": 0.552917,
+                "v": 0.288148
+              },
+              {
+                "u": 0.658299,
+                "v": 0.288148
+              },
+              {
+                "u": 0.660486,
+                "v": 0.302994
+              },
+              {
+                "u": 0.660486,
+                "v": 0.471605
+              },
+              {
+                "u": 0.555104,
+                "v": 0.471605
+              },
+              {
+                "u": 0.552917,
+                "v": 0.456759
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:space-Vector_38",
+            "kind": "stairwell",
+            "label": "楼梯间",
+            "polygon": [
+              {
+                "u": 0.674583,
+                "v": 0.335185
+              },
+              {
+                "u": 0.803003,
+                "v": 0.335185
+              },
+              {
+                "u": 0.806875,
+                "v": 0.345864
+              },
+              {
+                "u": 0.806875,
+                "v": 0.451235
+              },
+              {
+                "u": 0.678455,
+                "v": 0.451235
+              },
+              {
+                "u": 0.674583,
+                "v": 0.440556
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:space-Vector_46",
+            "kind": "room",
+            "label": null,
+            "polygon": [
+              {
+                "u": 0.26625,
+                "v": 0.677037
+              },
+              {
+                "u": 0.363083,
+                "v": 0.677037
+              },
+              {
+                "u": 0.370347,
+                "v": 0.678469
+              },
+              {
+                "u": 0.370347,
+                "v": 0.778889
+              },
+              {
+                "u": 0.273514,
+                "v": 0.778889
+              },
+              {
+                "u": 0.26625,
+                "v": 0.777457
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:space-Vector_52",
+            "kind": "room",
+            "label": null,
+            "polygon": [
+              {
+                "u": 0.377361,
+                "v": 0.677037
+              },
+              {
+                "u": 0.486281,
+                "v": 0.677037
+              },
+              {
+                "u": 0.488542,
+                "v": 0.687914
+              },
+              {
+                "u": 0.488542,
+                "v": 0.777284
+              },
+              {
+                "u": 0.379622,
+                "v": 0.777284
+              },
+              {
+                "u": 0.377361,
+                "v": 0.766407
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:space-Vector_58",
+            "kind": "room",
+            "label": null,
+            "polygon": [
+              {
+                "u": 0.663125,
+                "v": 0.684815
+              },
+              {
+                "u": 0.795417,
+                "v": 0.684815
+              },
+              {
+                "u": 0.798056,
+                "v": 0.695802
+              },
+              {
+                "u": 0.798056,
+                "v": 0.758519
+              },
+              {
+                "u": 0.665764,
+                "v": 0.758519
+              },
+              {
+                "u": 0.663125,
+                "v": 0.747531
+              }
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:space-east-corridor",
+            "kind": "corridor",
+            "label": "东侧主廊",
+            "polygon": [
+              {
+                "u": 0.722222,
+                "v": 0.501358
+              },
+              {
+                "u": 0.820139,
+                "v": 0.501358
+              },
+              {
+                "u": 0.820139,
+                "v": 0.648765
+              },
+              {
+                "u": 0.722222,
+                "v": 0.648765
+              }
+            ],
+            "confidence": 0.5
+          }
+        ],
+        "doors": [
+          {
+            "id": "2F:door-Vector",
+            "kind": "elevator",
+            "label": "电梯",
+            "center": {
+              "u": 0.349583,
+              "v": 0.48963
+            },
+            "orientationDeg": 0,
+            "widthMeters": 1.08,
+            "shaftId": "2F:shaft-Vector",
+            "spaceIds": [],
+            "confidence": 0.58
+          },
+          {
+            "id": "2F:door-Vector_7",
+            "kind": "elevator",
+            "label": "电梯",
+            "center": {
+              "u": 0.396319,
+              "v": 0.48963
+            },
+            "orientationDeg": 0,
+            "widthMeters": 1.08,
+            "shaftId": "2F:shaft-Vector_7",
+            "spaceIds": [],
+            "confidence": 0.58
+          },
+          {
+            "id": "2F:door-Vector_13",
+            "kind": "elevator",
+            "label": "电梯",
+            "center": {
+              "u": 0.614167,
+              "v": 0.48179
+            },
+            "orientationDeg": 0,
+            "widthMeters": 1.08,
+            "shaftId": "2F:shaft-Vector_13",
+            "spaceIds": [],
+            "confidence": 0.58
+          },
+          {
+            "id": "2F:door-Vector_19",
+            "kind": "elevator",
+            "label": "07 号客梯",
+            "center": {
+              "u": 0.656528,
+              "v": 0.48179
+            },
+            "orientationDeg": 0,
+            "widthMeters": 1.08,
+            "shaftId": "2F:shaft-Vector_19",
+            "spaceIds": [],
+            "confidence": 0.58,
+            "deviceId": "EL-1207"
+          },
+          {
+            "id": "2F:door-Vector_25",
+            "kind": "elevator",
+            "label": "06 号客梯",
+            "center": {
+              "u": 0.700625,
+              "v": 0.48179
+            },
+            "orientationDeg": 0,
+            "widthMeters": 1.08,
+            "shaftId": "2F:shaft-Vector_25",
+            "spaceIds": [],
+            "confidence": 0.58,
+            "deviceId": "EL-1206"
+          }
+        ],
+        "shafts": [
+          {
+            "id": "2F:shaft-Vector",
+            "label": "电梯",
+            "kind": "passenger",
+            "polygon": [
+              {
+                "u": 0.335903,
+                "v": 0.466914
+              },
+              {
+                "u": 0.362361,
+                "v": 0.466914
+              },
+              {
+                "u": 0.363264,
+                "v": 0.470012
+              },
+              {
+                "u": 0.363264,
+                "v": 0.512346
+              },
+              {
+                "u": 0.336806,
+                "v": 0.512346
+              },
+              {
+                "u": 0.335903,
+                "v": 0.509247
+              }
+            ],
+            "elevatorIds": [
+              "2F:elev-Vector"
+            ],
+            "confidence": 0.58
+          },
+          {
+            "id": "2F:shaft-Vector_7",
+            "label": "电梯",
+            "kind": "passenger",
+            "polygon": [
+              {
+                "u": 0.382639,
+                "v": 0.466914
+              },
+              {
+                "u": 0.409097,
+                "v": 0.466914
+              },
+              {
+                "u": 0.41,
+                "v": 0.470012
+              },
+              {
+                "u": 0.41,
+                "v": 0.512346
+              },
+              {
+                "u": 0.383542,
+                "v": 0.512346
+              },
+              {
+                "u": 0.382639,
+                "v": 0.509247
+              }
+            ],
+            "elevatorIds": [
+              "2F:elev-Vector_7"
+            ],
+            "confidence": 0.58
+          },
+          {
+            "id": "2F:shaft-Vector_13",
+            "label": "电梯",
+            "kind": "passenger",
+            "polygon": [
+              {
+                "u": 0.600486,
+                "v": 0.459012
+              },
+              {
+                "u": 0.626979,
+                "v": 0.459012
+              },
+              {
+                "u": 0.627847,
+                "v": 0.462179
+              },
+              {
+                "u": 0.627847,
+                "v": 0.504568
+              },
+              {
+                "u": 0.601354,
+                "v": 0.504568
+              },
+              {
+                "u": 0.600486,
+                "v": 0.501401
+              }
+            ],
+            "elevatorIds": [
+              "2F:elev-Vector_13"
+            ],
+            "confidence": 0.58
+          },
+          {
+            "id": "2F:shaft-Vector_19",
+            "label": "07 号客梯",
+            "kind": "passenger",
+            "polygon": [
+              {
+                "u": 0.642847,
+                "v": 0.459012
+              },
+              {
+                "u": 0.66934,
+                "v": 0.459012
+              },
+              {
+                "u": 0.670208,
+                "v": 0.462179
+              },
+              {
+                "u": 0.670208,
+                "v": 0.504568
+              },
+              {
+                "u": 0.643715,
+                "v": 0.504568
+              },
+              {
+                "u": 0.642847,
+                "v": 0.501401
+              }
+            ],
+            "elevatorIds": [
+              "2F:elev-Vector_19"
+            ],
+            "confidence": 0.58
+          },
+          {
+            "id": "2F:shaft-Vector_25",
+            "label": "06 号客梯",
+            "kind": "passenger",
+            "polygon": [
+              {
+                "u": 0.686944,
+                "v": 0.459012
+              },
+              {
+                "u": 0.713437,
+                "v": 0.459012
+              },
+              {
+                "u": 0.714306,
+                "v": 0.462179
+              },
+              {
+                "u": 0.714306,
+                "v": 0.504568
+              },
+              {
+                "u": 0.687812,
+                "v": 0.504568
+              },
+              {
+                "u": 0.686944,
+                "v": 0.501401
+              }
+            ],
+            "elevatorIds": [
+              "2F:elev-Vector_25"
+            ],
+            "confidence": 0.58
+          }
+        ],
+        "elevators": [
+          {
+            "id": "2F:elev-Vector",
+            "label": "电梯",
+            "shaftId": "2F:shaft-Vector",
+            "kind": "passenger",
+            "doorIds": [
+              "2F:door-Vector"
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:elev-Vector_7",
+            "label": "电梯",
+            "shaftId": "2F:shaft-Vector_7",
+            "kind": "passenger",
+            "doorIds": [
+              "2F:door-Vector_7"
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:elev-Vector_13",
+            "label": "电梯",
+            "shaftId": "2F:shaft-Vector_13",
+            "kind": "passenger",
+            "doorIds": [
+              "2F:door-Vector_13"
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:elev-Vector_19",
+            "label": "07 号客梯",
+            "shaftId": "2F:shaft-Vector_19",
+            "kind": "passenger",
+            "doorIds": [
+              "2F:door-Vector_19"
+            ],
+            "confidence": 0.55
+          },
+          {
+            "id": "2F:elev-Vector_25",
+            "label": "06 号客梯",
+            "shaftId": "2F:shaft-Vector_25",
+            "kind": "passenger",
+            "doorIds": [
+              "2F:door-Vector_25"
+            ],
+            "confidence": 0.55
+          }
+        ],
+        "staircases": [
+          {
+            "id": "2F:stair-Vector_60",
+            "label": "楼梯",
+            "polygon": [
+              {
+                "u": 0.388819,
+                "v": 0.343086
+              },
+              {
+                "u": 0.424097,
+                "v": 0.343086
+              },
+              {
+                "u": 0.424097,
+                "v": 0.419876
+              },
+              {
+                "u": 0.388819,
+                "v": 0.419876
+              }
+            ],
+            "direction": "unknown",
+            "confidence": 0.45
+          },
+          {
+            "id": "2F:stair-Vector_72",
+            "label": "楼梯",
+            "polygon": [
+              {
+                "u": 0.770694,
+                "v": 0.344568
+              },
+              {
+                "u": 0.806041,
+                "v": 0.344568
+              },
+              {
+                "u": 0.806041,
+                "v": 0.421482
+              },
+              {
+                "u": 0.770694,
+                "v": 0.421482
+              }
+            ],
+            "direction": "unknown",
+            "confidence": 0.45
+          }
+        ],
+        "labels": [
+          {
+            "id": "2F:label-1",
+            "text": "西侧连廊",
+            "kind": "room",
+            "center": {
+              "u": 0.310354,
+              "v": 0.598123
+            },
+            "bbox": {
+              "u0": 0.292299,
+              "v0": 0.584543,
+              "u1": 0.32841,
+              "v1": 0.611704
+            },
+            "confidence": 0.9,
+            "spaceId": "2F:space-Vector_6"
+          },
+          {
+            "id": "2F:label-2",
+            "text": "2F 客梯厅",
+            "kind": "room",
+            "center": {
+              "u": 0.592576,
+              "v": 0.575556
+            },
+            "bbox": {
+              "u0": 0.574521,
+              "v0": 0.561975,
+              "u1": 0.610632,
+              "v1": 0.589136
+            },
+            "confidence": 0.9,
+            "spaceId": "2F:space-Vector_7"
+          },
+          {
+            "id": "2F:label-3",
+            "text": "2F 门厅",
+            "kind": "room",
+            "center": {
+              "u": 0.528194,
+              "v": 0.783136
+            },
+            "bbox": {
+              "u0": 0.510139,
+              "v0": 0.769556,
+              "u1": 0.54625,
+              "v1": 0.796716
+            },
+            "confidence": 0.9,
+            "spaceId": "2F:space-Vector_8"
+          },
+          {
+            "id": "2F:label-4",
+            "text": "值班间",
+            "kind": "room",
+            "center": {
+              "u": 0.385319,
+              "v": 0.404938
+            },
+            "bbox": {
+              "u0": 0.367264,
+              "v0": 0.391358,
+              "u1": 0.403375,
+              "v1": 0.418519
+            },
+            "confidence": 0.9,
+            "spaceId": "2F:space-Vector_15"
+          },
+          {
+            "id": "2F:label-5",
+            "text": "设备间",
+            "kind": "room",
+            "center": {
+              "u": 0.474396,
+              "v": 0.409642
+            },
+            "bbox": {
+              "u0": 0.45634,
+              "v0": 0.396062,
+              "u1": 0.492451,
+              "v1": 0.423222
+            },
+            "confidence": 0.9,
+            "spaceId": "2F:space-Vector_22"
+          },
+          {
+            "id": "2F:label-6",
+            "text": "楼梯间",
+            "kind": "room",
+            "center": {
+              "u": 0.7575,
+              "v": 0.404938
+            },
+            "bbox": {
+              "u0": 0.739444,
+              "v0": 0.391358,
+              "u1": 0.775556,
+              "v1": 0.418519
+            },
+            "confidence": 0.9,
+            "spaceId": "2F:space-Vector_38"
+          },
+          {
+            "id": "2F:label-7",
+            "text": "东侧主廊",
+            "kind": "room",
+            "center": {
+              "u": 0.734569,
+              "v": 0.601259
+            },
+            "bbox": {
+              "u0": 0.716514,
+              "v0": 0.587679,
+              "u1": 0.752625,
+              "v1": 0.61484
+            },
+            "confidence": 0.9,
+            "spaceId": "2F:space-east-corridor"
+          }
+        ],
+        "recognition": {
+          "overallConfidence": 0.45,
+          "warnings": [
+            {
+              "code": "PARSER_FALLBACK_MANUAL",
+              "message": "该层由 Figma 平面图层近似重建，不是 CAD/测绘几何；请以界面来源标记为准。",
+              "severity": "info",
+              "confidence": 0.5
+            }
+          ]
+        },
+        "display": {
+          "spaceFills": {
+            "2F:space-Vector_4": "#F8F5EB",
+            "2F:space-Vector_6": "#E6E8E9",
+            "2F:space-Vector_7": "#DCE3FC",
+            "2F:space-Vector_8": "#F8F5EB",
+            "2F:space-Vector_9": "#E6E8E9",
+            "2F:space-Vector_15": "#F1EEE8",
+            "2F:space-Vector_22": "#E6E8E9",
+            "2F:space-Vector_29": "#F1EEE8",
+            "2F:space-Vector_38": "#E6E8E9",
+            "2F:space-Vector_46": "#F1EEE8",
+            "2F:space-Vector_52": "#E6E8E9",
+            "2F:space-Vector_58": "#F1EEE8",
+            "2F:space-east-corridor": "#F8F5EB"
+          },
+          "props": [
+            {
+              "id": "2F:prop-Vector_26",
+              "center": {
+                "u": 0.289653,
+                "v": 0.354012
+              },
+              "size": [
+                0.027361,
+                0.028272
+              ],
+              "heightMeters": 0.72,
+              "fill": "#D2C3A8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_27",
+              "center": {
+                "u": 0.28875,
+                "v": 0.332778
+              },
+              "size": [
+                0.011528,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_28",
+              "center": {
+                "u": 0.28875,
+                "v": 0.375123
+              },
+              "size": [
+                0.011528,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_29",
+              "center": {
+                "u": 0.384861,
+                "v": 0.366543
+              },
+              "size": [
+                0.027361,
+                0.028148
+              ],
+              "heightMeters": 0.72,
+              "fill": "#D2C3A8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_30",
+              "center": {
+                "u": 0.383993,
+                "v": 0.34537
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_31",
+              "center": {
+                "u": 0.383993,
+                "v": 0.387716
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_32",
+              "center": {
+                "u": 0.472639,
+                "v": 0.383827
+              },
+              "size": [
+                0.014167,
+                0.040741
+              ],
+              "heightMeters": 0.9,
+              "fill": "#C7D0DD",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_33",
+              "center": {
+                "u": 0.499097,
+                "v": 0.382222
+              },
+              "size": [
+                0.014167,
+                0.040741
+              ],
+              "heightMeters": 0.9,
+              "fill": "#C7D0DD",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_34",
+              "center": {
+                "u": 0.579792,
+                "v": 0.338333
+              },
+              "size": [
+                0.027361,
+                0.028272
+              ],
+              "heightMeters": 0.72,
+              "fill": "#D2C3A8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_35",
+              "center": {
+                "u": 0.578924,
+                "v": 0.317099
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_36",
+              "center": {
+                "u": 0.578924,
+                "v": 0.359444
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_37",
+              "center": {
+                "u": 0.705903,
+                "v": 0.377531
+              },
+              "size": [
+                0.027361,
+                0.028148
+              ],
+              "heightMeters": 0.72,
+              "fill": "#D2C3A8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_38",
+              "center": {
+                "u": 0.705035,
+                "v": 0.356358
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_39",
+              "center": {
+                "u": 0.705035,
+                "v": 0.398704
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_40",
+              "center": {
+                "u": 0.765,
+                "v": 0.379074
+              },
+              "size": [
+                0.027361,
+                0.028272
+              ],
+              "heightMeters": 0.72,
+              "fill": "#D2C3A8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_41",
+              "center": {
+                "u": 0.764132,
+                "v": 0.357963
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_42",
+              "center": {
+                "u": 0.764132,
+                "v": 0.400247
+              },
+              "size": [
+                0.011458,
+                0.010864
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_43",
+              "center": {
+                "u": 0.299306,
+                "v": 0.74358
+              },
+              "size": [
+                0.037917,
+                0.014074
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_44",
+              "center": {
+                "u": 0.299306,
+                "v": 0.749877
+              },
+              "size": [
+                0.037917,
+                0.004691
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CCD5EE",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_45",
+              "center": {
+                "u": 0.396771,
+                "v": 0.739691
+              },
+              "size": [
+                0.014097,
+                0.040864
+              ],
+              "heightMeters": 0.9,
+              "fill": "#C7D0DD",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_46",
+              "center": {
+                "u": 0.427674,
+                "v": 0.739691
+              },
+              "size": [
+                0.014097,
+                0.040864
+              ],
+              "heightMeters": 0.9,
+              "fill": "#C7D0DD",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_47",
+              "center": {
+                "u": 0.703264,
+                "v": 0.712222
+              },
+              "size": [
+                0.037917,
+                0.014074
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_48",
+              "center": {
+                "u": 0.703264,
+                "v": 0.718519
+              },
+              "size": [
+                0.037917,
+                0.004691
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CCD5EE",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_49",
+              "center": {
+                "u": 0.761458,
+                "v": 0.722469
+              },
+              "size": [
+                0.027361,
+                0.028148
+              ],
+              "heightMeters": 0.72,
+              "fill": "#D2C3A8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_50",
+              "center": {
+                "u": 0.76059,
+                "v": 0.701296
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_51",
+              "center": {
+                "u": 0.76059,
+                "v": 0.743642
+              },
+              "size": [
+                0.011458,
+                0.010988
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_52",
+              "center": {
+                "u": 0.343403,
+                "v": 0.547654
+              },
+              "size": [
+                0.037917,
+                0.014074
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_53",
+              "center": {
+                "u": 0.343403,
+                "v": 0.553951
+              },
+              "size": [
+                0.037917,
+                0.004691
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CCD5EE",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_54",
+              "center": {
+                "u": 0.678542,
+                "v": 0.685617
+              },
+              "size": [
+                0.037917,
+                0.014198
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_55",
+              "center": {
+                "u": 0.678542,
+                "v": 0.691852
+              },
+              "size": [
+                0.037917,
+                0.004691
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CCD5EE",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_56",
+              "center": {
+                "u": 0.690035,
+                "v": 0.574321
+              },
+              "size": [
+                0.037986,
+                0.014074
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_57",
+              "center": {
+                "u": 0.690035,
+                "v": 0.580617
+              },
+              "size": [
+                0.037986,
+                0.004691
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CCD5EE",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_58",
+              "center": {
+                "u": 0.607153,
+                "v": 0.801605
+              },
+              "size": [
+                0.037917,
+                0.014074
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CBD3E8",
+              "kind": "furniture"
+            },
+            {
+              "id": "2F:prop-Vector_59",
+              "center": {
+                "u": 0.607153,
+                "v": 0.807901
+              },
+              "size": [
+                0.037917,
+                0.004691
+              ],
+              "heightMeters": 0.46,
+              "fill": "#CCD5EE",
+              "kind": "furniture"
+            }
+          ],
+          "planFrame": {
+            "u0": 0.0,
+            "v0": 0.0,
+            "u1": 1.0,
+            "v1": 1.0
+          }
+        }
+      }
+    ],
+    "entities": [
+      {
+        "id": "EL-1203",
+        "kind": "device",
+        "floorId": "1F",
+        "metadata": {
+          "label": "03 号客梯",
+          "location": "5 单元候梯厅",
+          "placement": "figma-ring",
+          "mapPublished": true
+        },
+        "geometry": {
+          "u": 0.613743,
+          "v": 0.504519
+        }
+      },
+      {
+        "id": "EL-1207",
+        "kind": "device",
+        "floorId": "2F",
+        "metadata": {
+          "label": "07 号客梯",
+          "location": "东侧客梯厅",
+          "placement": "figma-ring",
+          "mapPublished": true
+        },
+        "geometry": {
+          "u": 0.674576,
+          "v": 0.533457
+        }
+      },
+      {
+        "id": "EL-1201",
+        "kind": "device",
+        "floorId": "1F",
+        "metadata": {
+          "label": "01 号客梯",
+          "location": "西侧连廊",
+          "placement": "figma-ring",
+          "mapPublished": true
+        },
+        "geometry": {
+          "u": 0.34916,
+          "v": 0.512358
+        }
+      },
+      {
+        "id": "EL-1206",
+        "kind": "device",
+        "floorId": "2F",
+        "metadata": {
+          "label": "06 号客梯",
+          "location": "东侧客梯厅",
+          "placement": "figma-ring",
+          "mapPublished": true
+        },
+        "geometry": {
+          "u": 0.719854,
+          "v": 0.546185
+        }
+      },
+      {
+        "id": "EL-1204",
+        "kind": "device",
+        "floorId": "1F",
+        "metadata": {
+          "label": "04 号客梯",
+          "location": "值班间旁",
+          "placement": "approximate",
+          "mapPublished": true
+        },
+        "geometry": {
+          "u": 0.396319,
+          "v": 0.48963
+        }
+      },
+      {
+        "id": "EL-1202",
+        "kind": "device",
+        "floorId": "2F",
+        "metadata": {
+          "label": "02 号客梯",
+          "location": "西侧连廊",
+          "placement": "approximate",
+          "mapPublished": true
+        },
+        "geometry": {
+          "u": 0.310354,
+          "v": 0.598123
+        }
+      },
+      {
+        "id": "EL-1205",
+        "kind": "device",
+        "floorId": "1F",
+        "metadata": {
+          "label": "05 号客梯",
+          "location": "中央客梯区",
+          "placement": "approximate",
+          "mapPublished": true
+        },
+        "geometry": {
+          "u": 0.50625,
+          "v": 0.57037
+        }
+      },
+      {
+        "id": "EL-1208",
+        "kind": "device",
+        "floorId": "2F",
+        "metadata": {
+          "label": "08 号客梯",
+          "location": "楼梯间旁",
+          "placement": "approximate",
+          "mapPublished": true
+        },
+        "geometry": {
+          "u": 0.7575,
+          "v": 0.479012
+        }
+      },
+      {
+        "id": "EL-1209",
+        "kind": "device",
+        "floorId": "3F",
+        "metadata": {
+          "label": "09 号客梯",
+          "location": "北侧候梯厅",
+          "placement": "unmapped",
+          "mapPublished": false
+        }
+      },
+      {
+        "id": "EL-1210",
+        "kind": "device",
+        "floorId": "3F",
+        "metadata": {
+          "label": "10 号客梯",
+          "location": "北侧候梯厅",
+          "placement": "unmapped",
+          "mapPublished": false
+        }
+      },
+      {
+        "id": "EL-1211",
+        "kind": "device",
+        "floorId": "3F",
+        "metadata": {
+          "label": "11 号客梯",
+          "location": "南侧候梯厅",
+          "placement": "unmapped",
+          "mapPublished": false
+        }
+      },
+      {
+        "id": "EL-1212",
+        "kind": "device",
+        "floorId": "3F",
+        "metadata": {
+          "label": "12 号客梯",
+          "location": "南侧候梯厅",
+          "placement": "unmapped",
+          "mapPublished": false
+        }
+      },
+      {
+        "id": "EL-1213",
+        "kind": "device",
+        "floorId": "4F",
+        "metadata": {
+          "label": "13 号客梯",
+          "location": "东侧候梯厅",
+          "placement": "unmapped",
+          "mapPublished": false
+        }
+      },
+      {
+        "id": "EL-1214",
+        "kind": "device",
+        "floorId": "4F",
+        "metadata": {
+          "label": "14 号客梯",
+          "location": "东侧候梯厅",
+          "placement": "unmapped",
+          "mapPublished": false
+        }
+      },
+      {
+        "id": "EL-1215",
+        "kind": "device",
+        "floorId": "4F",
+        "metadata": {
+          "label": "15 号客梯",
+          "location": "西侧候梯厅",
+          "placement": "unmapped",
+          "mapPublished": false
+        }
+      },
+      {
+        "id": "EL-1216",
+        "kind": "device",
+        "floorId": "4F",
+        "metadata": {
+          "label": "16 号客梯",
+          "location": "西侧候梯厅",
+          "placement": "unmapped",
+          "mapPublished": false
+        }
+      }
+    ],
+    "relationships": []
+  },
+  "generatedFrom": {
+    "floorLayer": "output/S3/product/assets/b54d75a69a61840f.svg",
+    "wallLayer": "output/S3/product/assets/b3c675f12ff3728f.svg",
+    "elevatorLayer": "output/S3/product/assets/c969a7b48684484a.svg",
+    "labels": "output/S3/product/cartography.js (plan/second ring and label positions)",
+    "note": "1F flat plan is the base geometry; 2F reuses the same interior geometry with 2F labels because Figma has no separate flat 2F plan."
+  }
+}

@@ -1,4 +1,4 @@
 node_modules/
-dist/
+# dist/ is committed on purpose so a GitHub checkout can run without Node deps.
 .tmp/
 *.log
