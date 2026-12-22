@@ -1,0 +1,30 @@
+{
+  "browser": "160.0.4443.27",
+  "unit": [
+    "16 台资产与 16 条日志；selector 计算 13 在线、3 离线、81%；离线清除方向与载重；安装楼层不等于轿厢楼层；仅 1F/2F 发布地图；3F/4F 可查询",
+    "设备与日志每页 8 项，两页合计 16；交接筛选定位 WX-104；RL-031 查询命中 4 条",
+    "两周独立样本：本周 75、上周 59，构成合计与趋势合计一致，空周期为 0",
+    "本地适配器逐类注入读取失败后可再次读取恢复"
+  ],
+  "passed": [
+    "监控首页只提供已发布的概览/1F/2F；3F/4F 不挂地图",
+    "设备首屏 16 / 13 / 3、81%；两页各 8，16 台设备全部可访问",
+    "设备离线筛选、3F/4F 查询与待发布状态、空结果、清除查询恢复",
+    "设备详情保留空遥测：轿厢楼层、方向和载重显示未回传",
+    "日志两页各 8 条，16 条记录全部可访问",
+    "交接筛选 WX-104、编号查询 RL-031、空结果与清除恢复",
+    "日志加载、读取失败、重试恢复"
+  ],
+  "shots": [
+    "devices-offline.png",
+    "devices-query-3f.png",
+    "devices-empty.png",
+    "logs-handover.png",
+    "logs-empty.png",
+    "logs-loading.png",
+    "logs-error.png"
+  ],
+  "errors": [
+    "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n0 !== 75\n\n    at D:\\Documents\\2026春\\RadiLoop\\output\\S3\\check-data.cjs:235:12"
+  ]
+}

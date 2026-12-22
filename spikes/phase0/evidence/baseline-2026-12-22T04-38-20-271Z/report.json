@@ -1,0 +1,117 @@
+{
+  "generatedAt": "2026-12-22T04:38:20.271Z",
+  "browser": "160.0.4443.27",
+  "viewport": {
+    "width": 1440,
+    "height": 810
+  },
+  "environment": {
+    "url": "http://127.0.0.1:10081/output/S3/",
+    "note": "local ephemeral map server, seeded fixtures, no CPU throttle"
+  },
+  "load": {
+    "monitorReadyMs": 108,
+    "navigation": {
+      "domContentLoadedMs": 18.7,
+      "loadEventMs": 38.1,
+      "transferSize": 753,
+      "encodedBodySize": 453
+    }
+  },
+  "routeSwitch": [
+    {
+      "route": "devices",
+      "from": "previous route",
+      "durationMs": 268.7
+    },
+    {
+      "route": "logs",
+      "from": "previous route",
+      "durationMs": 215.1
+    },
+    {
+      "route": "analysis",
+      "from": "previous route",
+      "durationMs": 205.2
+    },
+    {
+      "route": "permissions",
+      "from": "previous route",
+      "durationMs": 38.2
+    },
+    {
+      "route": "settings",
+      "from": "previous route",
+      "durationMs": 27.7
+    },
+    {
+      "route": "monitor",
+      "from": "settings",
+      "durationMs": 23
+    }
+  ],
+  "interactions": [
+    {
+      "id": "switch-floor-to-2F",
+      "durationMs": 20.8,
+      "fullPageRootReplaced": true,
+      "mutationNodes": {
+        "added": 1,
+        "removed": 1,
+        "records": 1
+      },
+      "note": "global render() rebuilds #app, including every map layer and pin"
+    },
+    {
+      "id": "plan-stereo-toggle",
+      "durationMs": 22.8,
+      "fullPageRootReplaced": true,
+      "mutationNodes": {
+        "added": 1,
+        "removed": 1,
+        "records": 1
+      },
+      "note": "surface-level shortcut; no geometric 3D rotate/pan/zoom exists"
+    },
+    {
+      "id": "queue-select-EL-1207",
+      "durationMs": 130.6,
+      "fullPageRootReplaced": true,
+      "mutationNodes": {
+        "added": 1,
+        "removed": 1,
+        "records": 1
+      },
+      "note": "locateDevice switches floor and selected, but there is no camera focus animation"
+    },
+    {
+      "id": "search-EL-1207-result",
+      "result": {
+        "floor": "概览",
+        "selected": null,
+        "mapPinPressed": 0,
+        "panelTitle": "07 号客梯",
+        "panelOpen": true
+      },
+      "searchResultFocusesMap": false,
+      "note": "search result opens a summary panel only; queue entry and search have different behavior"
+    }
+  ],
+  "fullRenderOperations": [
+    "theme switch (shell.changeTheme -> render)",
+    "floor switch (start.handlers.floor -> render)",
+    "plan/stereo toggle (start.handlers.plan -> render)",
+    "queue/alarm selection (locateDevice -> render)",
+    "clear detail card (start.handlers.clear -> render)",
+    "demo role switch and map-import role switch (render/window.render)",
+    "config save/cancel/retry (Governance.refreshApp -> render)",
+    "route entry (presentRoute -> render/loadRoute)",
+    "search result click: panel only, does not call locateDevice/render"
+  ],
+  "longTasks": [],
+  "pageErrors": [],
+  "screenshots": [
+    "monitor-initial.png",
+    "search-result-panel.png"
+  ]
+}

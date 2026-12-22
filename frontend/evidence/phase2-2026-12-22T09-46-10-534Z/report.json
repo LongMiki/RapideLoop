@@ -1,0 +1,350 @@
+{
+  "startedAt": "2026-12-22T09:46:10.534Z",
+  "base": "http://127.0.0.1:4173/app/",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "checks": [
+    {
+      "name": "TwinStore 实体索引已归一化",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "初始演示身份为只读访客",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "当班队列保持 4 条地标告警",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "新增导入导航项",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "未接入主场景楼层有明确空态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "搜索设备保留来源并打开设备检查器",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "搜索楼层聚焦并打开楼层检查器",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "搜索告警选择事件并保留设备聚焦",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "事件聚焦仍在地图高亮对应设备",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "返回上一聚焦上下文",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "连续返回聚焦历史",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "循环队列下一步仍按当班序列聚焦",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "循环巡检可启动",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "循环巡检自动轮转到下一条告警",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "循环巡检可暂停",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "地图点击设备保留 map 来源",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "地图选中反查日志自动收窄",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "事件流包含时间轴轨道",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "清除反查筛选恢复完整事件流",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "日志点击选中事件并定位设备",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "等级筛选写入共享状态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "楼层筛选写入共享状态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "刷选图表写入共享时间窗",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "共享筛选摘要可见",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "刷选图表出现选区覆盖",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "设备筛选进入同一筛选集",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "分析联动设备列表显示 2 台匹配设备",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "设备列表读取同一筛选",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "事件流读取同一筛选",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "地图显示共享筛选提示",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "地图可清除共享筛选",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "设备索引维持 16 台紧凑列表",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "密集表格显示全部 16 台设备",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "表格行选择回到地图检查器",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "权限页三角色矩阵保持",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "只读访客发布守卫被服务端拒绝",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "地图管理员发布守卫通过",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "值班保存配置守卫通过且无数据变更",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "设置页四行分组配置可见",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "配置修改出现前后差异",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "配置保存写入服务端并更新审计",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "告警演练可切换状态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "告警演练可恢复状态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "设置页无权限只读状态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "只读访客导入样例被禁用",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "导入工作区同屏显示原图与候选",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "导入工作区显示三维预览与检查器",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "值班提交后被待审批锁定",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "导入链路完成保存/提交/审批/发布",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不支持文件保留上传失败状态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "点位缺失进入人工校对并显示标记层",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "人工标记梯门加入候选",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "结构识别失败保留原图并提示",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "本地 PNG 文件进入通用识别管线并完成解析",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "深浅主题可切换",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "深色主题刷新后保留",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "设置读取期间显示加载骨架",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "设置读取失败显示错误与重试",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "设置读取失败后可重试恢复",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "measurements": {
+    "entityIndexSize": 62,
+    "queueCount": 4,
+    "filtersAfterBrush": {
+      "severities": [
+        2
+      ],
+      "floors": [
+        "2F"
+      ],
+      "deviceIds": [],
+      "timeWindow": {
+        "from": 585,
+        "to": 610
+      }
+    },
+    "importVersion": {
+      "before": 0,
+      "after": 1
+    }
+  },
+  "screenshots": [
+    "01-monitor-light.png",
+    "02-logs-map-link.png",
+    "03-analysis-filters.png",
+    "04-device-dense-table.png",
+    "05-permissions-denied.png",
+    "06-permissions-allowed.png",
+    "07-settings.png",
+    "08-import-permission.png",
+    "09-import-candidates.png",
+    "10-import-published.png",
+    "11-import-manual-mark.png",
+    "12-import-recognition-failed.png",
+    "13-monitor-dark.png"
+  ],
+  "errors": [],
+  "expectedNetworkStatuses": [
+    403,
+    415,
+    422
+  ],
+  "finishedAt": "2026-12-22T09:46:56.480Z",
+  "passed": true,
+  "checkCount": 59
+}

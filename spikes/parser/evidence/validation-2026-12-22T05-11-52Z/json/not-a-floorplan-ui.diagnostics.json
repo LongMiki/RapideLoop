@@ -1,0 +1,89 @@
+{
+  "fileName": "not-a-floorplan-ui.png",
+  "durationSeconds": 1.75,
+  "dimensions": [
+    960,
+    540
+  ],
+  "sourceKind": "raster",
+  "ocrCount": 44,
+  "wallCount": 367,
+  "spaceCount": 3,
+  "spaceMethod": "color_fill",
+  "labelsKeptAsRoomSeeds": [
+    "用户XYZ",
+    "预览路线",
+    "设备管理",
+    "日志管理",
+    "数据分析",
+    "权限管理",
+    "系统设置",
+    "派单救援",
+    "语音安抚",
+    "设备管理 电码编号",
+    "遂行方向",
+    "运行保障",
+    "已安全运行",
+    "本月放陷：0 本月维修：5 股售微线：2 收售宽线：22",
+    "上行",
+    "安全系效",
+    "平面",
+    "IF",
+    "入口"
+  ],
+  "elevatorCandidates": [
+    {
+      "id": "elev-1",
+      "type": "label_only",
+      "centerPx": [
+        158.7,
+        23.7
+      ],
+      "boxPx": [
+        139.5,
+        14.2,
+        38.4,
+        18.9
+      ],
+      "label": "RapideLoop电梯告警系统",
+      "labelScore": 0.89,
+      "confidence": 0.44
+    },
+    {
+      "id": "elev-2",
+      "type": "label_only",
+      "centerPx": [
+        88.5,
+        89.4
+      ],
+      "boxPx": [
+        69.3,
+        80.0,
+        38.4,
+        18.9
+      ],
+      "label": "电梯首页",
+      "labelScore": 0.799,
+      "confidence": 0.44
+    },
+    {
+      "id": "elev-3",
+      "type": "label_only",
+      "centerPx": [
+        45.3,
+        347.4
+      ],
+      "boxPx": [
+        26.1,
+        337.9,
+        38.4,
+        18.9
+      ],
+      "label": "电梯总览",
+      "labelScore": 0.717,
+      "confidence": 0.44
+    }
+  ],
+  "status": "needs_review",
+  "overallConfidence": 0.77
+}

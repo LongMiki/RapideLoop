@@ -1,0 +1,6 @@
+# Optional pretrained U-Net evaluation only. The Phase 0 parser does not use torch.
+# See spikes/parser/evidence/model-preview/ and models/README.md.
+torch==2.16.0
+torchvision==0.29.2
+segmentation-models-pytorch==0.6.0
+safetensors==0.8.0

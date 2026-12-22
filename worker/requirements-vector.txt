@@ -1,0 +1,7 @@
+# Optional vector support (SVG path parsing + PDF vector/raster pages).
+# Install alongside requirements.txt:
+#   python -m pip install -r worker/requirements.txt -r worker/requirements-vector.txt
+# Without PyMuPDF, PDF input fails cleanly as unsupported/dependency-missing.
+# Without svgpathtools, SVG rect/polygon/line/text still parse; <path> is reported as UNSUPPORTED_OBJECT.
+svgpathtools==1.8.0
+PyMuPDF==1.28.2

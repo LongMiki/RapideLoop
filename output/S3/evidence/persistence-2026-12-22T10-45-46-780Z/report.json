@@ -1,0 +1,139 @@
+{
+  "startedAt": "2026-12-22T10:45:46.780Z",
+  "workerUrl": "http://127.0.0.1:8790",
+  "stateFile": "C:\\Users\\七海千秋\\AppData\\Local\\Temp\\rapideloop-persistence-eE2Npw\\governance.json",
+  "checks": [
+    {
+      "name": "通用识别 worker 在线（持久化脚本需要）",
+      "passed": true,
+      "detail": "{\"status\":\"ok\",\"service\":\"rapidloop-floorplan-worker\",\"apiVersion\":\"0.1.0\",\"parser\":{\"id\":\"rl-floorplan-worker\",\"version\":\"0.2.0\"},\"python\":{\"version\":\"3.13.5\",\"implementation\":\"CPython\",\"executable\":\"D:\\\\anaconda3\\\\python.exe\"},\"features\":{\"raster\":true,\"ocr\":true,\"svg\":true,\"svg_paths\":true,\"pdf\":true,\"pdf_vector\":true,\"dxf\":false,\"dxf_dependency_present\":false,\"ifc\":false,\"ifc_dependency_present\":false,\"staircases\":true,\"preprocessing\":true,\"perspective_correction\":true,\"skew_correction\":true},\"optionalDependencies\":{\"rapidocr_onnxruntime\":{\"available\":true,\"distribution\":\"rapidocr-onnxruntime\",\"version\":\"1.2.3\",\"purpose\":\"OCR\",\"required\":true},\"onnxruntime\":{\"available\":true,\"distribution\":\"onnxruntime\",\"version\":\"1.32.0\",\"purpose\":\"OCR runtime\",\"required\":true},\"cv2\":{\"available\":true,\"distribution\":\"opencv-python\",\"version\":\"5.1.0.95\",\"purpose\":\"computer vision\",\"required\":true},\"numpy\":{\"available\":true,\"distribution\":\"numpy\",\"version\":\"2.1.3\",\"purpose\":\"numeric\",\"required\":true},\"skimage\":{\"available\":true,\"distribution\":\"scikit-image\",\"version\":\"0.25.0\",\"purpose\":\"segmentation\",\"required\":true},\"scipy\":{\"available\":true,\"distribution\":\"scipy\",\"version\":\"1.15.3\",\"purpose\":\"scientific\",\"required\":true},\"fastapi\":{\"available\":true,\"distribution\":\"fastapi\",\"version\":\"0.136.3\",\"purpose\":\"HTTP\",\"required\":true},\"uvicorn\":{\"available\":true,\"distribution\":\"uvicorn\",\"version\":\"0.48.0\",\"purpose\":\"HTTP\",\"required\":true},\"pydantic\":{\"available\":true,\"distribution\":\"pydantic\",\"version\":\"2.10.3\",\"purpose\":\"HTTP\",\"required\":true},\"multipart\":{\"available\":true,\"distribution\":\"python-multipart\",\"version\":\"0.0.37\",\"purpose\":\"HTTP form uploads\",\"required\":true},\"pymupdf\":{\"available\":true,\"distribution\":\"pymupdf\",\"version\":\"1.28.2\",\"purpose\":\"PDF\",\"required\":false},\"svgpathtools\":{\"available\":true,\"distribution\":\"svgpathtools\",\"version\":\"1.8.0\",\"purpose\":\"SVG path parsing\",\"required\":false},\"ezdxf\":{\"available\":false,\"distribution\":\"ezdxf\",\"version\":null,\"purpose\":\"DXF (optional)\",\"required\":false},\"ifcopenshell\":{\"available\":false,\"distribution\":\"ifcopenshell\",\"version\":null,\"purpose\":\"IFC (optional)\",\"required\":false},\"PIL\":{\"available\":true,\"distribution\":\"Pillow\",\"version\":\"12.1.1\",\"purpose\":\"raster decode\",\"required\":true}},\"supportedFormats\":{\"raster\":[\"png\",\"jpeg\",\"webp\",\"bmp\",\"tiff\"],\"vector\":[\"svg\",\"pdf\"],\"dependency_gated\":[\"dxf\",\"ifc\"]},\"defaultPort\":8790}"
+    },
+    {
+      "name": "导入上传成功",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "worker 自动识别成功",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "人工完成两个电梯绑定",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "保存草稿成功",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "提交审批成功",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "地图管理员审批成功",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "发布 3F 成功并写入 twinFloor",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "发布后可导出完整版本",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "保存配置成功",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "演练开始时处于激活状态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "状态文件为 schema 2 且明确演练不持久化",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "状态文件包含地图、草稿、导入、发布、幂等与配置审计",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "状态文件不直接内嵌二进制，但包含导入 sidecar 路径",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "重启后配置与审计恢复",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "重启后演练未激活（明确不持久化）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "重启后 3F 发布版本、来源和 twinFloor 恢复",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "重启后 4F 仍未发布",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "重启后导入原图 sidecar 恢复",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "重启后导出仍为 v1 且坐标/绑定不变",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "重启后上传幂等键重放返回同一 importId",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "重启后发布幂等键重放返回同一 v1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "重启后新前端主场景读取到已发布 3F",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "重启后 3F 设备与小地图楼层可见",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "持久化验收期间无页面异常",
+      "passed": true,
+      "detail": "[]"
+    }
+  ],
+  "api": [
+    "服务重启"
+  ],
+  "screenshots": [
+    "01-after-restart-3f.png"
+  ],
+  "errors": []
+}

@@ -1,0 +1,4 @@
+# Only needed to regenerate frontend/public/data/twin-building.json
+# from the existing Figma SVG layers.
+shapely>=2.0
+svgpathtools>=1.6

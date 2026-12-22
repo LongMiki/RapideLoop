@@ -1,0 +1,168 @@
+{
+  "startedAt": "2026-12-22T10:31:30.680Z",
+  "base": "http://127.0.0.1:4173/app/",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "checks": [
+    {
+      "name": "测试前重置地图注册表",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "几何源文件可读取",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1F 拆分：墙 56 / 空间 13 / 门 5 / 井道 5 / 电梯 5 / 楼梯 2",
+      "passed": true,
+      "detail": "{\"walls\":56,\"spaces\":13,\"doors\":5,\"shafts\":5,\"elevators\":5,\"staircases\":2}"
+    },
+    {
+      "name": "1F 来源为 figma，精度近似",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1F 有多层对齐元数据",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "2F 拆分：墙 56 / 空间 13 / 门 5 / 井道 5 / 电梯 5 / 楼梯 2",
+      "passed": true,
+      "detail": "{\"walls\":56,\"spaces\":13,\"doors\":5,\"shafts\":5,\"elevators\":5,\"staircases\":2}"
+    },
+    {
+      "name": "2F 来源为 figma，精度近似",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "2F 有多层对齐元数据",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "楼梯/电梯/井道使用归一化 Point2 坐标",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "搜索定位 1F 电梯并打开检查器",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "聚焦来源为搜索",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1F 真实拖拽旋转镜头",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1F 滚轮缩放镜头",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1F 右键拖拽平移镜头",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "检查器备注写入共享状态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "平面模式使用窄视场近正俯视",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "平面切换保留选中和设备备注",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "平面切换保持同一场景且约 620ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "平面模式保留标签与设备点",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "切回立体模式并恢复透视/墙体拉伸",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "平面/立体切换保留备注",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "楼层切换到 2F 且保留选中/备注",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "全楼视图为 3D 堆叠并保留选中/备注",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "全楼来源标注列出 1F/2F",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1F/2F 基线没有坐标需确认提示",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "刷新后选中与备注仍恢复",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "2F 设备检查器显示来源与共用基准",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "全楼相机照常工作（多层示例）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "无页面异常",
+      "passed": true,
+      "detail": "[]"
+    }
+  ],
+  "measurements": {
+    "plan": {
+      "fov": 12,
+      "elevationT": 0.015
+    },
+    "initial": {}
+  },
+  "screenshots": [
+    "01-plan-1f.png",
+    "02-all-floors.png",
+    "03-2f-source.png"
+  ],
+  "errors": []
+}

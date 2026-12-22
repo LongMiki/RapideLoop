@@ -1,0 +1,47 @@
+{
+  "name": "rapideloop-operations",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "node scripts/build.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4174",
+    "check:phase1": "node check-phase1.cjs",
+    "check:phase2": "node check-phase2.cjs",
+    "check:phase3": "node check-phase3.cjs",
+    "check:phase4": "node check-phase4.cjs",
+    "check:phase5": "node check-phase5.cjs",
+    "check:alert": "node check-alert-response.cjs",
+    "check:persistence": "node ../output/S3/check-persistence.cjs",
+    "check:api": "node ../output/S3/check-map.cjs && node ../output/S3/check-governance.cjs && node ../output/S3/check-data.cjs && node ../output/S3/check-product.cjs",
+    "check:worker": "python ../worker/check_worker.py",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check:all": "node check-phase1.cjs && node check-phase2.cjs && node check-phase3.cjs && node check-phase4.cjs && node check-phase5.cjs && node check-alert-response.cjs && npm test"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
+    "@radix-ui/react-dialog": "^1.1.15",
+    "@radix-ui/react-popover": "^1.1.15",
+    "@radix-ui/react-tooltip": "^1.2.8",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@tanstack/react-query": "^5.108.9",
+    "motion": "^15.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "three": "^0.181.0",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.6",
+    "vitest": "^5.1.2"
+  }
+}

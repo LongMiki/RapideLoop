@@ -1,0 +1,20 @@
+{
+  "fileName": "floor-plan-5-no-legend.png",
+  "durationSeconds": 1.154,
+  "dimensions": [
+    840,
+    534
+  ],
+  "sourceKind": "scan",
+  "ocrCount": 4,
+  "wallCount": 301,
+  "spaceCount": 2,
+  "spaceMethod": "marker_watershed",
+  "labelsKeptAsRoomSeeds": [
+    "an",
+    "EF"
+  ],
+  "elevatorCandidates": [],
+  "status": "points_missing",
+  "overallConfidence": 0.59
+}

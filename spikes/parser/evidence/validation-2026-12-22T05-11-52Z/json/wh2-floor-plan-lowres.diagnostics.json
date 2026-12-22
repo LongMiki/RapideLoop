@@ -1,0 +1,37 @@
+{
+  "fileName": "wh2-floor-plan-lowres.png",
+  "durationSeconds": 1.473,
+  "dimensions": [
+    536,
+    350
+  ],
+  "sourceKind": "raster",
+  "ocrCount": 38,
+  "wallCount": 164,
+  "spaceCount": 19,
+  "spaceMethod": "marker_watershed",
+  "labelsKeptAsRoomSeeds": [
+    "COSMETOLOGY ROOM",
+    "QUEEN'S BEDROOM",
+    "QUEEN'S SITTING",
+    "PRESIDENTS DINING ROOM",
+    "KITCHEI",
+    "BEDROOM",
+    "BEDROOM",
+    "CENTER HALL",
+    "SITTING HALL",
+    "SITTING HALL",
+    "LANDING",
+    "PRESIDENTS BEDROOM",
+    "PRIVATE SITTING ROOM",
+    "TREATY ROOM",
+    "MOTTEX OVAL ROOM",
+    "LINCOLN SITTING",
+    "DRESSING ROOM",
+    "BEDROOM",
+    "TRUMA"
+  ],
+  "elevatorCandidates": [],
+  "status": "points_missing",
+  "overallConfidence": 0.59
+}

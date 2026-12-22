@@ -1,0 +1,458 @@
+const {chromium}=require(process.env.PLAYWRIGHT_PATH || require('node:path').join(require('node:os').homedir(),'.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright'));
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const {createMapServer}=require('./product/map-server.cjs');
+const contract=require('../rapide-handoff/RapideLoop-contract.json');
+const normalPng=fs.readFileSync(path.join(__dirname,'product/samples/12-3F-normal.png'));
+const normalPdf=fs.readFileSync(path.join(__dirname,'product/samples/12-3F-normal.pdf'));
+const missingPng=fs.readFileSync(path.join(__dirname,'product/samples/12-3F-missing-points.png'));
+const failedPng=fs.readFileSync(path.join(__dirname,'product/samples/12-3F-recognition-failed.png'));
+const evidence=path.join(__dirname,'evidence','map-import-'+new Date().toISOString().replace(/[:.]/g,'-'));
+const report={browser:'',api:[],passed:[],shots:[],errors:[]};
+
+function devicesFor(floorId) {
+  return contract.fixtures.devices.filter(device=>String(device.building)==='12' && device.floor===floorId).map(device=>device.id);
+}
+
+(async()=>{
+  let server=null, browser=null;
+  try {
+    fs.mkdirSync(evidence,{recursive:true});
+    server=createMapServer();
+    await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+    const port=server.address().port;
+    const base='http://127.0.0.1:'+port+'/output/S3/';
+    const apiBase='http://127.0.0.1:'+port+'/api/maps';
+    const call=async(apiPath,{method='GET',role='duty',body,raw,headers={}}={})=>{
+      const finalHeaders={...headers,'X-Demo-Role':role};
+      let payload;
+      if (raw!==undefined) payload=raw;
+      else if (body!==undefined) { finalHeaders['Content-Type']='application/json'; payload=JSON.stringify(body); }
+      const response=await fetch(apiBase+apiPath,{method,headers:finalHeaders,body:payload});
+      let data=null;
+      try{data=await response.json();}catch{}
+      return {status:response.status,data};
+    };
+    const upload=async(floorId,{bytes=normalPng,fileName='12-3F-normal.png',mime='image/png',key='up-'+Math.random(),role='duty'}={})=>{
+      const response=await call('/12/'+floorId+'/imports',{method:'POST',role,raw:bytes,headers:{'Content-Type':mime,'X-File-Name':encodeURIComponent(fileName),'Idempotency-Key':key}});
+      return response;
+    };
+    const analyze=async(importId,role='duty')=>call('/imports/'+importId+'/analyze',{method:'POST',role});
+    const boundDoors=(analysis,floorId)=>analysis.points.map((point,index)=>({...point,deviceId:devicesFor(floorId)[index]}));
+    const saveDraft=async(floorId,draft,{baseVersion=0,importId,imageVersion,role='duty'}={})=>{
+      return call('/12/'+floorId+'/draft',{method:'PUT',role,body:{baseVersion,importId,imageVersion,coordinateSystem:draft.coordinateSystem,shapes:draft.shapes,doors:draft.doors}});
+    };
+
+    const registry=await call('/registry');
+    assert.equal(registry.status,200);
+    assert.equal(registry.data.buildings.length,1);
+    const floors=registry.data.buildings[0].floors;
+    assert.deepEqual(floors.map(floor=>floor.id),['1F','2F','3F','4F']);
+    assert.deepEqual(floors.map(floor=>floor.publishedVersion),[1,1,0,0]);
+    assert.ok(floors.every(floor=>floor.draft===null));
+    report.api.push('注册表按 buildingId + floorId 返回 4 层，1F/2F 已发布 v1，3F/4F 待发布');
+
+    const bad=await upload('3F',{bytes:Buffer.from('not an image'),fileName:'bad.png',mime:'image/png'});
+    assert.equal(bad.status,415);
+    assert.equal(bad.data.error.code,'UNSUPPORTED_FILE');
+    const badExt=await upload('3F',{bytes:normalPng,fileName:'bad.txt',mime:'text/plain'});
+    assert.equal(badExt.status,415);
+    report.api.push('服务端按扩展名、内容类型和文件签名拒绝不支持的文件');
+
+    const uploadKey='upload-idempotent';
+    const uploaded=await upload('3F',{key:uploadKey});
+    assert.equal(uploaded.status,201);
+    assert.match(uploaded.data.imageVersion,/^img-[0-9a-f]{12}$/);
+    const uploadReplay=await upload('3F',{key:uploadKey});
+    assert.equal(uploadReplay.status,201);
+    assert.equal(uploadReplay.data.importId,uploaded.data.importId);
+    assert.equal(uploadReplay.data.replayed,true);
+    report.api.push('上传使用幂等键重放，返回同一 importId 与原图版本');
+
+    const analyzed=await analyze(uploaded.data.importId);
+    assert.equal(analyzed.status,200);
+    assert.equal(analyzed.data.analysis.points.length,2);
+    assert.equal(analyzed.data.analysis.coordinateSystem.type,'normalized');
+    const analysis=analyzed.data.analysis;
+    const doors=boundDoors(analysis,'3F');
+
+    const emptyDraft=await saveDraft('3F',{...analysis,doors:[]},{importId:uploaded.data.importId,imageVersion:uploaded.data.imageVersion});
+    assert.equal(emptyDraft.status,422);
+    assert.equal(emptyDraft.data.error.code,'POINTS_MISSING');
+    const wrongFloor=await saveDraft('3F',{...analysis,doors:doors.map((door,index)=>({...door,deviceId:devicesFor('1F')[index]}))},{importId:uploaded.data.importId,imageVersion:uploaded.data.imageVersion});
+    assert.equal(wrongFloor.status,422);
+    assert.equal(wrongFloor.data.error.code,'BINDING_MISSING');
+    const saved=await saveDraft('3F',{...analysis,doors},{importId:uploaded.data.importId,imageVersion:uploaded.data.imageVersion});
+    assert.equal(saved.status,200);
+    assert.equal(saved.data.draft.approvalStatus,'draft');
+    assert.equal(saved.data.draft.navigation.status,'pending_verification');
+    assert.equal(saved.data.draft.navigation.etaMinutes,null);
+    report.api.push('草稿要求归一化坐标、有效点位与同楼层设备绑定；路线状态固定待核验、ETA 为 null');
+
+    const submitted=await call('/12/3F/draft/submit',{method:'POST',role:'duty',body:{}});
+    assert.equal(submitted.status,200);
+    assert.equal(submitted.data.draft.approvalStatus,'pending');
+    const approveDuty=await call('/12/3F/draft/approve',{method:'POST',role:'duty',body:{}});
+    assert.equal(approveDuty.status,403);
+    assert.equal(approveDuty.data.error.code,'FORBIDDEN');
+    const approved=await call('/12/3F/draft/approve',{method:'POST',role:'map-admin',body:{}});
+    assert.equal(approved.status,200);
+    assert.equal(approved.data.draft.approvalStatus,'approved');
+    report.api.push('提交审批与审批分步；值班账号审批被服务端拒绝，地图管理员审批通过');
+
+    const publishDuty=await call('/12/3F/publish',{method:'POST',role:'duty',body:{baseVersion:0},headers:{'Idempotency-Key':'publish-duty'}});
+    assert.equal(publishDuty.status,403);
+    const publishNoKey=await call('/12/3F/publish',{method:'POST',role:'map-admin',body:{baseVersion:0}});
+    assert.equal(publishNoKey.status,400);
+    assert.equal(publishNoKey.data.error.code,'IDEMPOTENCY_KEY_REQUIRED');
+    const publishKey='publish-3f-1';
+    const published=await call('/12/3F/publish',{method:'POST',role:'map-admin',body:{baseVersion:0},headers:{'Idempotency-Key':publishKey}});
+    assert.equal(published.status,200);
+    assert.equal(published.data.publishedVersion,1);
+    assert.equal(published.data.published.imageVersion,uploaded.data.imageVersion);
+    const publishReplay=await call('/12/3F/publish',{method:'POST',role:'map-admin',body:{baseVersion:0},headers:{'Idempotency-Key':publishKey}});
+    assert.equal(publishReplay.status,200);
+    assert.equal(publishReplay.data.replayed,true);
+    const publishKeyConflict=await call('/12/3F/publish',{method:'POST',role:'map-admin',body:{baseVersion:1},headers:{'Idempotency-Key':publishKey}});
+    assert.equal(publishKeyConflict.status,409);
+    assert.equal(publishKeyConflict.data.error.code,'IDEMPOTENCY_CONFLICT');
+    const afterPublish=await call('/registry');
+    assert.equal(afterPublish.data.buildings[0].floors.find(floor=>floor.id==='3F').publishedVersion,1);
+    assert.equal(afterPublish.data.buildings[0].floors.find(floor=>floor.id==='3F').draft,null);
+    report.api.push('发布前校验 baseVersion 与管理员身份；相同幂等键重放不重复升版，不同请求内容被拒绝');
+
+    const exported=await call('/12/3F/export');
+    assert.equal(exported.status,200);
+    assert.equal(exported.data.version,1);
+    assert.equal(exported.data.imageVersion,uploaded.data.imageVersion);
+    assert.equal(exported.data.doors.length,2);
+    assert.equal(exported.data.navigation.status,'pending_verification');
+    assert.equal(exported.data.navigation.validRoute,false);
+    assert.equal(exported.data.navigation.etaMinutes,null);
+    assert.equal((JSON.stringify(exported.data).match(/分钟/g)||[]).length,0);
+    report.api.push('导出包含 buildingId、floorId、版本、原图版本、归一化坐标与设备绑定，不产生有效路线或 ETA');
+
+    const recognition=await upload('3F',{bytes:failedPng,fileName:'12-3F-recognition-failed.png',key:'recognition'});
+    const recognitionResult=await analyze(recognition.data.importId);
+    assert.equal(recognitionResult.status,422);
+    assert.equal(recognitionResult.data.error.code,'RECOGNITION_FAILED');
+    assert.equal(recognitionResult.data.error.details.manualEntry,true);
+    const missing=await upload('3F',{bytes:missingPng,fileName:'12-3F-missing-points.png',key:'missing'});
+    const missingResult=await analyze(missing.data.importId);
+    assert.equal(missingResult.status,422);
+    assert.equal(missingResult.data.error.code,'POINTS_MISSING');
+    assert.equal(missingResult.data.error.details.manualEntry,true);
+    assert.equal(missingResult.data.error.details.analysis.points.length,0);
+    report.api.push('识别失败与点位缺失分别返回 RECOGNITION_FAILED / POINTS_MISSING，并保留手工校对入口');
+
+    const pdfUpload=await upload('4F',{bytes:normalPdf,fileName:'12-3F-normal.pdf',mime:'application/pdf',key:'pdf-4f'});
+    assert.equal(pdfUpload.status,201);
+    const pdfAnalysis=await analyze(pdfUpload.data.importId);
+    assert.equal(pdfAnalysis.status,200);
+    assert.match(pdfAnalysis.data.previewUrl,/12-3F-normal\.png$/);
+    assert.equal(pdfAnalysis.data.analysis.points.length,2);
+    const pdfDoors=boundDoors(pdfAnalysis.data.analysis,'4F');
+    const pdfDraft=await saveDraft('4F',{...pdfAnalysis.data.analysis,doors:pdfDoors},{importId:pdfUpload.data.importId,imageVersion:pdfUpload.data.imageVersion});
+    assert.equal(pdfDraft.status,200);
+    await call('/12/4F/draft/submit',{method:'POST',role:'duty',body:{}});
+    await call('/12/4F/draft/approve',{method:'POST',role:'map-admin',body:{}});
+    const simulated=await call('/12/4F/simulate-publish',{method:'POST',role:'map-admin',body:{}});
+    assert.equal(simulated.status,200);
+    assert.equal(simulated.data.publishedVersion,1);
+    const conflict=await call('/12/4F/publish',{method:'POST',role:'map-admin',body:{baseVersion:0},headers:{'Idempotency-Key':'conflict-4f'}});
+    assert.equal(conflict.status,409);
+    assert.equal(conflict.data.error.code,'VERSION_CONFLICT');
+    assert.equal(conflict.data.error.details.currentVersion,1);
+    assert.equal(conflict.data.error.details.draftPreserved,true);
+    const afterConflict=await call('/registry');
+    const floor4=afterConflict.data.buildings[0].floors.find(floor=>floor.id==='4F');
+    assert.equal(floor4.publishedVersion,1);
+    assert.equal(floor4.draft.baseVersion,0);
+    assert.equal(floor4.draft.approvalStatus,'approved');
+    const conflictExport=await call('/12/4F/export');
+    assert.equal(conflictExport.data.version,1);
+    report.api.push('非法版本冲突拒绝发布；已发布 v1 与基于 v0 的草稿均保留；PDF 校验与固定预览可用');
+
+    const rebased=await saveDraft('4F',{...pdfAnalysis.data.analysis,doors:pdfDoors},{baseVersion:1,importId:pdfUpload.data.importId,imageVersion:pdfUpload.data.imageVersion});
+    assert.equal(rebased.status,200);
+    assert.equal(rebased.data.draft.approvalStatus,'draft');
+    await call('/12/4F/draft/submit',{method:'POST',role:'duty',body:{}});
+    const rebasedApproval=await call('/12/4F/draft/approve',{method:'POST',role:'map-admin',body:{}});
+    assert.equal(rebasedApproval.status,200);
+    const rebasedPublish=await call('/12/4F/publish',{method:'POST',role:'map-admin',body:{baseVersion:1},headers:{'Idempotency-Key':'conflict-4f-retry'}});
+    assert.equal(rebasedPublish.status,200);
+    assert.equal(rebasedPublish.data.publishedVersion,2);
+    report.api.push('冲突后管理员复核并重新保存、审批，基于最新版本发布成功');
+    assert.equal(contract.fixtures.devices.length,16);
+    report.api.push('地图服务未修改 16 台设备与日志契约数据');
+
+    const reset=await call('/reset',{method:'POST',role:'map-admin',body:{}});
+    assert.equal(reset.status,200);
+
+    browser=await chromium.launch({executablePath:process.env.BROWSER_PATH || 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});
+    report.browser=browser.version();
+    const context=await browser.newContext({viewport:{width:1440,height:810},acceptDownloads:true});
+    const page=await context.newPage();
+    page.setDefaultTimeout(30000);
+    const errors=[];
+    page.on('pageerror',error=>errors.push(error.message));
+    const shot=async name=>{await page.screenshot({path:path.join(evidence,name+'.png')});report.shots.push(name+'.png');};
+    const waitStage=value=>page.locator('[data-import-stage="'+value+'"]').waitFor();
+    const openImport=async(floor='3F')=>{
+      await page.reload();
+      await page.locator('.scene').waitFor();
+      await page.getByRole('button',{name:'导入楼宇地图'}).click();
+      await page.getByText('选择楼宇与楼层').waitFor();
+      if (floor) {
+        await page.locator('#import-floor').selectOption(floor);
+        await page.getByText('选择楼宇与楼层').waitFor();
+      }
+    };
+    const startFile=async()=>{
+      const next=page.getByRole('button',{name:'下一步：选择图档'});
+      if (await next.count()) await next.click();
+      else await page.getByRole('button',{name:'新建导入'}).click();
+    };
+    const markerState=()=>page.locator('.import-point').evaluateAll(items=>items.map(item=>({id:item.dataset.id,u:item.dataset.u,v:item.dataset.v,left:item.style.left,top:item.style.top})));
+
+    await page.goto(base+'#/monitor');
+    await page.locator('.scene').waitFor();
+    assert.equal(await page.locator('.queue .alarm').count(),4);
+    assert.deepEqual(await page.locator('.floor button').allInnerTexts(),['概览','1F','2F']);
+    await page.getByRole('button',{name:'导入楼宇地图'}).click();
+    await page.getByText('选择楼宇与楼层').waitFor();
+    const dialogWidth=await page.locator('#panel').evaluate(element=>element.getBoundingClientRect().width);
+    assert.equal(dialogWidth,596);
+    assert.equal(await page.locator('#import-role').inputValue(),'duty');
+    assert.equal(await page.locator('#import-floor').inputValue(),'3F');
+    assert.equal(await page.locator('#import-building').inputValue(),'12');
+    assert.match(await page.locator('.import-card').filter({hasText:'主监控仍只挂真实'}).innerText(),/尚未发布图档/);
+    report.passed.push('楼宇地图入口可打开 596px 面板；默认目标为 12 号楼 3F；当班告警仍为 4 条');
+    await shot('scope');
+
+    await page.getByRole('button',{name:'下一步：选择图档'}).click();
+    await page.locator('.import-sample').filter({hasText:'正常 PNG'}).click();
+    await page.getByRole('button',{name:'开始上传'}).click();
+    await waitStage('uploading');
+    await shot('upload-progress');
+    await waitStage('review');
+    assert.equal(await page.locator('.import-point').count(),2);
+    assert.match(await page.locator('.import-meta-line').innerText(),/归一化坐标 1600×900/);
+    assert.match(await page.locator('.import-meta-line').innerText(),/基础发布版本 v0/);
+    report.passed.push('PDF/PNG 固定样例完成模拟上传进度、分析和坐标配置，进入人工校对');
+
+    const planMarkers=await markerState();
+    await shot('review-plan');
+    await page.locator('#panel [data-act="import-mode"][data-value="stereo"]').click();
+    assert.deepEqual(await markerState(),planMarkers);
+    await shot('review-stereo');
+    await page.locator('#panel [data-act="import-mode"][data-value="mark"]').click();
+    assert.deepEqual(await markerState(),planMarkers);
+    await shot('review-mark');
+    const stageBox=await page.locator('.import-stage').boundingBox();
+    await page.locator('.import-stage').click({position:{x:Math.round(stageBox.width*0.2),y:Math.round(stageBox.height*0.82)}});
+    assert.equal(await page.locator('.import-point').count(),3);
+    const addedRow=page.locator('.import-door-row').filter({hasText:'梯门 C'});
+    await addedRow.getByRole('button',{name:'删除'}).click();
+    assert.equal(await page.locator('.import-point').count(),2);
+    await page.locator('#panel [data-act="import-mode"][data-value="plan"]').click();
+    report.passed.push('平面、示意立体与标记共用同一组归一化点位坐标；标记模式可新增并删除手工点位');
+
+    await page.locator('select[data-bind-door]').nth(0).selectOption('EL-1209');
+    await page.locator('select[data-bind-door]').nth(1).selectOption('EL-1211');
+    await page.getByRole('button',{name:'保存草稿',exact:true}).click();
+    await waitStage('draft');
+    assert.match(await page.locator('.import-editor-card').innerText(),/审批状态\s*草稿/);
+    await shot('draft');
+    await page.getByRole('button',{name:'提交审批'}).click();
+    await page.locator('.import-editor-card .import-tag').filter({hasText:'待审批'}).waitFor();
+    await page.locator('#import-role').selectOption('map-admin');
+    await page.getByRole('button',{name:'审批通过'}).click();
+    await page.locator('.import-editor-card .import-tag').filter({hasText:'已批准'}).waitFor();
+    await page.locator('#import-role').selectOption('duty');
+    await page.getByRole('button',{name:'发布',exact:true}).click();
+    await waitStage('publish_permission_required');
+    await shot('permission-required');
+    assert.match(await page.locator('.import-alert').innerText(),/无权发布地图/);
+    await page.locator('#import-role').selectOption('map-admin');
+    await page.getByRole('button',{name:'返回草稿'}).click();
+    await waitStage('draft');
+    await page.getByRole('button',{name:'演示：模拟他人发布新版本'}).click();
+    await page.locator('.import-notice').filter({hasText:'已模拟另一管理员发布 v1'}).waitFor();
+    await page.getByRole('button',{name:'发布',exact:true}).click();
+    await waitStage('publish_confirm');
+    await page.getByRole('button',{name:'确认发布',exact:true}).click();
+    await waitStage('publish_conflict');
+    await shot('version-conflict');
+    assert.match(await page.locator('.import-alert').innerText(),/当前已发布版本为 v1，草稿基于 v0/);
+    await page.getByRole('button',{name:'复核草稿'}).click();
+    await waitStage('review');
+    assert.match(await page.locator('.import-notice').innerText(),/最新发布版本 v1/);
+    await page.getByRole('button',{name:'保存草稿',exact:true}).click();
+    await waitStage('draft');
+    await page.getByRole('button',{name:'提交审批'}).click();
+    await page.locator('.import-editor-card .import-tag').filter({hasText:'待审批'}).waitFor();
+    await page.getByRole('button',{name:'审批通过'}).click();
+    await page.locator('.import-editor-card .import-tag').filter({hasText:'已批准'}).waitFor();
+    await page.getByRole('button',{name:'发布',exact:true}).click();
+    await waitStage('publish_confirm');
+    await page.getByRole('button',{name:'确认发布',exact:true}).click();
+    await waitStage('published');
+    await page.locator('.import-published-card header b').filter({hasText:'已发布 v2'}).waitFor();
+    await shot('published');
+    report.passed.push('保存草稿、提交审批、管理员审批、无权限拒绝、版本冲突、复核后重新审批并发布 v2');
+
+    await page.getByRole('button',{name:'导出预览'}).click();
+    await waitStage('export_preview');
+    assert.match(await page.locator('.import-export-json').innerText(),/"etaMinutes": null/);
+    assert.match(await page.locator('.import-export-json').innerText(),/"validRoute": false/);
+    await shot('export-preview');
+    const downloadPromise=page.waitForEvent('download');
+    await page.getByRole('button',{name:'下载地图包'}).click();
+    const download=await downloadPromise;
+    const downloadPath=await download.path();
+    assert.equal(download.suggestedFilename(),'rapideloop-12-3F-v2.json');
+    const exportedJson=JSON.parse(fs.readFileSync(downloadPath,'utf8'));
+    assert.equal(exportedJson.buildingId,'12');
+    assert.equal(exportedJson.floorId,'3F');
+    assert.equal(exportedJson.version,2);
+    assert.equal(exportedJson.navigation.validRoute,false);
+    assert.equal(exportedJson.navigation.etaMinutes,null);
+    assert.equal(exportedJson.doors.length,2);
+    assert.equal(exportedJson.coordinateSystem.type,'normalized');
+    report.passed.push('发布后可预览并下载导出包：含原图版本、坐标、梯门绑定，路线与 ETA 为待核验空值');
+
+    await page.getByRole('button',{name:'完成',exact:true}).click();
+    await page.waitForFunction(()=>!document.querySelector('#panel').open);
+    await page.locator('.scene').waitFor();
+    assert.deepEqual(await page.locator('.floor button').allInnerTexts(),['概览','1F','2F']);
+    assert.equal(await page.locator('.queue .alarm').count(),4);
+    await page.getByRole('button',{name:'12 号楼 / 楼宇地图'}).click();
+    await page.getByText('选择楼宇与楼层').waitFor();
+    await page.locator('#import-floor').selectOption('3F');
+    await page.locator('.import-published-mini').filter({hasText:'已发布 v2'}).waitFor();
+    await shot('building-published');
+    await page.keyboard.press('Escape');
+    await page.waitForFunction(()=>!document.querySelector('#panel').open);
+    report.passed.push('发布后主监控仍只挂真实 1F/2F 演示图；楼宇入口可回看已发布 v2');
+
+    await openImport('3F');
+    await startFile();
+    await page.locator('.import-sample').filter({hasText:'不支持文件'}).click();
+    await waitStage('invalid_file');
+    assert.match(await page.locator('.import-alert').innerText(),/不支持的文件/);
+    await shot('error-unsupported');
+    report.passed.push('浏览器端拦截不支持的文件并保留范围、允许重新选择');
+
+    await openImport('3F'); await startFile();
+    await page.locator('.import-sample').filter({hasText:'正常 PNG'}).click();
+    await page.getByRole('button',{name:'开始上传'}).click();
+    await waitStage('uploading');
+    await page.getByRole('button',{name:'中断上传'}).click();
+    await waitStage('upload_failed');
+    assert.match(await page.locator('.import-alert').innerText(),/上传已中断/);
+    await shot('error-upload-interrupted');
+    const afterInterrupt=await call('/registry');
+    assert.equal(afterInterrupt.data.buildings[0].floors.find(floor=>floor.id==='3F').publishedVersion,2);
+    await page.getByRole('button',{name:'重试上传'}).click();
+    await waitStage('uploading');
+    await waitStage('review');
+    assert.equal(await page.locator('.import-point').count(),2);
+    report.passed.push('上传中断后保留旧发布 v2，可重试同一样例并恢复分析');
+
+    await openImport('3F'); await startFile();
+    await page.locator('.import-sample').filter({hasText:'识别失败'}).click();
+    await page.getByRole('button',{name:'开始上传'}).click();
+    await waitStage('recognition_failed');
+    assert.match(await page.locator('.import-alert').innerText(),/结构识别失败/);
+    await shot('error-recognition');
+    await page.getByRole('button',{name:'手工校对'}).click();
+    await waitStage('review');
+    assert.equal(await page.locator('.import-point').count(),0);
+    assert.match(await page.locator('.import-stage').getAttribute('class'),/mode-mark/);
+    report.passed.push('结构识别失败保留图档与手工校对入口，可进入标记模式补点');
+
+    await openImport('3F'); await startFile();
+    await page.locator('.import-sample').filter({hasText:'点位缺失'}).click();
+    await page.getByRole('button',{name:'开始上传'}).click();
+    await waitStage('points_missing');
+    assert.match(await page.locator('.import-alert').innerText(),/未识别到梯门点位/);
+    await shot('error-points-missing');
+    await page.getByRole('button',{name:'手工校对'}).click();
+    await waitStage('review');
+    await page.getByRole('button',{name:'保存草稿',exact:true}).click();
+    await page.locator('.import-inline-error').filter({hasText:'缺少梯门点位'}).waitFor();
+    const missingBox=await page.locator('.import-stage').boundingBox();
+    await page.locator('.import-stage').click({position:{x:Math.round(missingBox.width*0.48),y:Math.round(missingBox.height*0.57)}});
+    assert.equal(await page.locator('.import-point').count(),1);
+    await page.getByRole('button',{name:'保存草稿',exact:true}).click();
+    await page.locator('.import-inline-error').filter({hasText:'仍有梯门未绑定设备'}).waitFor();
+    report.passed.push('点位缺失进入手工标记；无点位与未绑定设备均阻止保存草稿');
+
+    await openImport('3F'); await startFile();
+    await page.locator('.import-sample').filter({hasText:'正常 PNG'}).click();
+    await page.getByRole('button',{name:'开始上传'}).click();
+    await waitStage('review');
+    await page.locator('select[data-bind-door]').nth(0).selectOption('EL-1209');
+    await page.locator('select[data-bind-door]').nth(1).selectOption('EL-1211');
+    await page.getByRole('button',{name:'保存草稿',exact:true}).click();
+    await waitStage('draft');
+    await page.reload();
+    await page.locator('.scene').waitFor();
+    await page.getByRole('button',{name:'导入楼宇地图'}).click();
+    await page.getByText('选择楼宇与楼层').waitFor();
+    assert.equal(await page.locator('#import-floor').inputValue(),'3F');
+    await page.getByRole('button',{name:'继续已有草稿'}).click();
+    await waitStage('draft');
+    assert.match(await page.locator('.import-editor-card').innerText(),/基于版本 v2/);
+    assert.equal(await page.locator('.import-point').count(),2);
+    await shot('draft-resumed');
+    await openImport('3F'); await startFile();
+    await page.locator('.import-sample').filter({hasText:'识别失败'}).click();
+    await page.getByRole('button',{name:'开始上传'}).click();
+    await waitStage('recognition_failed');
+    assert.match(await page.locator('.import-note').filter({hasText:'已有草稿已保留'}).innerText(),/基于 v2/);
+    await page.getByRole('button',{name:'打开已保存草稿'}).click();
+    await waitStage('draft');
+    assert.equal(await page.locator('.import-point').count(),2);
+    report.passed.push('刷新与服务恢复后可从「继续已有草稿」进入 v2 草稿；新上传失败后旧草稿仍可打开');
+
+    await page.reload();
+    await page.locator('.scene').waitFor();
+    await page.locator('.floor button').filter({hasText:'2F'}).click();
+    await page.locator('.queue .alarm[data-id="EL-1207"]').click();
+    await page.locator('#note').fill('等待现场核实');
+    await page.locator('.floor button').filter({hasText:'1F'}).click();
+    assert.equal(await page.locator('#note').inputValue(),'等待现场核实');
+    await page.locator('.floor button').filter({hasText:'2F'}).click();
+    assert.equal(await page.locator('.pin[aria-pressed="true"]').getAttribute('data-id'),'EL-1207');
+    await page.getByRole('button',{name:'导入楼宇地图'}).click();
+    await page.getByText('选择楼宇与楼层').waitFor();
+    await page.keyboard.press('Escape');
+    await page.getByRole('button',{name:'导航菜单'}).click();
+    await page.locator('dialog a[href="#/devices"]').click();
+    await page.getByRole('heading',{name:'设备管理',level:1}).waitFor();
+    await page.locator('article[data-state="ready"]').waitFor();
+    await page.getByRole('link',{name:'返回室内监控'}).click();
+    assert.equal(await page.locator('.floor [aria-pressed=true]').innerText(),'2F');
+    assert.equal(await page.locator('.pin[aria-pressed=true]').getAttribute('data-id'),'EL-1207');
+    assert.equal(await page.locator('#note').inputValue(),'等待现场核实');
+    await page.locator('.pin[aria-pressed="true"]').click();
+    await shot('context-restored');
+    report.passed.push('切楼、打开导入面板再关闭、进入后台并返回后，恢复 2F、EL-1207 与值守备注');
+
+    assert.deepEqual(errors,[]);
+    report.errors=errors;
+    report.passed.push('地图服务 API 与浏览器断言期间未捕获页面异常');
+    console.log(JSON.stringify({api:report.api,passed:report.passed,screenshots:report.shots.length,errors},null,2));
+  } catch(error) {
+    report.errors.push(error.stack||String(error));
+    throw error;
+  } finally {
+    if(browser) await browser.close();
+    if(server) await new Promise(resolve=>server.close(resolve));
+    fs.mkdirSync(evidence,{recursive:true});
+    fs.writeFileSync(path.join(evidence,'report.json'),JSON.stringify(report,null,2));
+  }
+})().catch(error=>{console.error(error);process.exitCode=1});

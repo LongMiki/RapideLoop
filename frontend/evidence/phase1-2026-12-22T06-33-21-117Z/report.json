@@ -1,0 +1,678 @@
+{
+  "startedAt": "2026-12-22T06:33:21.117Z",
+  "base": "http://127.0.0.1:4173/app/",
+  "viewport": {
+    "width": 1440,
+    "height": 810
+  },
+  "checks": [
+    {
+      "name": "初始楼层为 1F",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "初始模式为 3D",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "初始范围单层",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "初始无选中",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "初始 URL 含范围",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "检查器初始概览",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "旧前端入口保留",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "地图来源标注可见",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "画布唯一",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "首屏无横向溢出",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "首屏无纵向溢出",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "初始严重度标签可见",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1280×720 无横向溢出",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1280×720 壳层仍加载",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：响应式缩放后",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "顶栏命令入口打开搜索",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "顶栏范围弹层显示园区与楼栋",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "顶栏范围切换楼层",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：顶栏范围切换",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "3D 设备标记可拾取",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "标记拾取打开对应检查器",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "安全区避让：标记拾取 EL-1205",
+      "passed": true,
+      "detail": "{\"ok\":true,\"x\":698.7,\"y\":356.7,\"canvas\":{\"left\":64,\"top\":64,\"right\":1080,\"bottom\":662},\"blockers\":[]}"
+    },
+    {
+      "name": "不整页重绘：标记拾取",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Ctrl+K 打开搜索",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "搜索命中设备 EL-1207",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "搜索切层到 2F",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "搜索选中并聚焦 EL-1207",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "搜索打开检查器",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "搜索关闭对话",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "搜索聚焦 URL 深链",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：搜索聚焦",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "安全区避让：搜索聚焦 EL-1207",
+      "passed": true,
+      "detail": "{\"ok\":true,\"x\":698.7,\"y\":356.7,\"canvas\":{\"left\":64,\"top\":64,\"right\":1080,\"bottom\":662},\"blockers\":[]}"
+    },
+    {
+      "name": "聚焦由 rAF 过渡完成",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "聚焦性能在目标内",
+      "passed": true,
+      "detail": "{\"durationMs\":563,\"fps\":181}"
+    },
+    {
+      "name": "不整页重绘：队列聚焦",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "安全区避让：队列聚焦 EL-1201",
+      "passed": true,
+      "detail": "{\"ok\":true,\"x\":698.7,\"y\":356.7,\"canvas\":{\"left\":64,\"top\":64,\"right\":1080,\"bottom\":662},\"blockers\":[]}"
+    },
+    {
+      "name": "队列聚焦打开设备检查器",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "切换到平面模式",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "平面模式保留选中",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "平面模式保留检查器",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "平面相机靠近俯视",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：平面模式",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "平面切换使用共享场景 620ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "切回立体模式",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "楼层切换",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "楼层切换保留选中",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "楼层切换保留检查器",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：楼层切换",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "全部楼层为 3D 堆叠",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "全部楼层保留选中",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "全部楼层 URL 无 focus 但保留 inspect",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：全部楼层",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "3F 保持单层",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "未发布楼层有明确空态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "设备路由保留同一壳层",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：进入设备索引",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "设备索引包含 16 台设备",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "设备本地筛选生效",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "设备列表聚焦并打开检查器",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：设备列表聚焦",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "日志聚焦设备",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：日志聚焦",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "分析页把 7 日范围写入 URL",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：分析页",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "权限页显示三角色矩阵",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "设置页读取服务端配置",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：设置页",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "左键拖拽旋转镜头",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "旋转时目标点保持",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "右键拖拽平移镜头",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "滚轮缩放镜头",
+      "passed": true,
+      "detail": "43.41566767215725 → 41.6274531389195"
+    },
+    {
+      "name": "键盘平移和缩放镜头",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "键盘“+”缩短距离",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "复位视角",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "俯视按钮进入平面",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "适应楼层清理聚焦",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "房间平面可拾取",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：房间拾取",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "复位保留房间选中",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "双击设备标签聚焦",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：双击设备标签聚焦",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "两次显式聚焦形成历史",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "后退恢复上一个聚焦",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "前进恢复最新聚焦",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不整页重绘：浏览器前进后退",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "深链恢复楼层/模式/实体/时间",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "深链恢复图层",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "深链直接进入检查器",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "深链相机已是平面",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "深链标签图层关闭",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "深链 URL 使用可读图层列表",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "刷新后深链状态保持",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "图层开关写入 URL",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "交互可中断镜头过渡",
+      "passed": true,
+      "detail": "{\"id\":3,\"kind\":\"focus\",\"requestedDurationMs\":560,\"startedAt\":2634.300000000745,\"frameCount\":22,\"modeFrom\":\"3d\",\"modeTo\":\"3d\",\"focusPoint\":[6.913209599999998,3.54,0.7454219599999992],\"wallScaleFrom\":1,\"wallScaleTo\":1,\"endedAt\":2754.7000000011176,\"durationMs\":120,\"avgFrameIntervalMs\":5.46,\"maxFrameIntervalMs\":8.9,\"fps\":183,\"interrupted\":true,\"focusScreen\":{\"ndcX\":0.2494,\"ndcY\":0.021,\"x\":634.7,\"y\":292.7}}"
+    },
+    {
+      "name": "减少动态时聚焦直接落位",
+      "passed": true,
+      "detail": "{\"id\":2,\"kind\":\"focus\",\"requestedDurationMs\":0,\"startedAt\":1447.7999999988824,\"frameCount\":1,\"modeFrom\":\"3d\",\"modeTo\":\"3d\",\"focusPoint\":[6.913209599999998,3.54,0.7454219599999992],\"wallScaleFrom\":1,\"wallScaleTo\":1,\"endedAt\":1447.7999999988824,\"durationMs\":0,\"avgFrameIntervalMs\":0,\"maxFrameIntervalMs\":0,\"interrupted\":false,\"focusScreen\":{\"ndcX\":0.2494,\"ndcY\":0.021,\"x\":634.7,\"y\":292.7}}"
+    },
+    {
+      "name": "减少动态页面无异常",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "触屏 3D 旋转",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "触屏平面平移",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "触屏页面无异常",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "旧版独立路径可访问",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "旧版重定向存在",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "旧版页面仍渲染",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "主流程无页面错误",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "measurements": {
+    "initial": {
+      "state": {
+        "mode": "3d",
+        "floorId": "1F",
+        "floorView": "single",
+        "focusedId": null,
+        "selectedId": null,
+        "layers": {
+          "structure": true,
+          "spaces": true,
+          "doors": true,
+          "elevators": true,
+          "devices": true,
+          "alarms": true,
+          "labels": true,
+          "events": false
+        },
+        "timePreset": "now",
+        "historyMode": "replace"
+      },
+      "fps": 180,
+      "camera": {
+        "mode": "3d",
+        "floorId": "1F",
+        "floorView": "single",
+        "position": [
+          22.044199255020118,
+          26.937791933658453,
+          30.522761654536872
+        ],
+        "target": [
+          -2.2624987262871086,
+          0.026804882925449913,
+          6.650111851467273
+        ],
+        "fov": 38,
+        "elevationT": 1
+      }
+    },
+    "searchFocus": {
+      "telemetry": {
+        "id": 7,
+        "kind": "focus",
+        "requestedDurationMs": 560,
+        "startedAt": 7428.0999999996275,
+        "frameCount": 103,
+        "modeFrom": "3d",
+        "modeTo": "3d",
+        "focusPoint": [
+          6.913209599999998,
+          3.54,
+          0.7454219599999992
+        ],
+        "wallScaleFrom": 1,
+        "wallScaleTo": 1,
+        "endedAt": 7990.5999999996275,
+        "durationMs": 563,
+        "avgFrameIntervalMs": 5.51,
+        "maxFrameIntervalMs": 7.5,
+        "fps": 181,
+        "interrupted": false,
+        "focusScreen": {
+          "ndcX": 0.2494,
+          "ndcY": 0.021,
+          "x": 634.7,
+          "y": 292.7
+        }
+      },
+      "clickToStateMs": 33,
+      "fpsAfter": 180
+    },
+    "plan3dSwitch": {
+      "telemetry": {
+        "id": 9,
+        "kind": "mode",
+        "requestedDurationMs": 620,
+        "startedAt": 9625.400000000373,
+        "frameCount": 113,
+        "modeFrom": "3d",
+        "modeTo": "plan",
+        "focusPoint": [
+          -5.9732639999999995,
+          0.34,
+          0.27533623999999957
+        ],
+        "wallScaleFrom": 1,
+        "wallScaleTo": 0.015,
+        "endedAt": 10246.199999999255,
+        "durationMs": 621,
+        "avgFrameIntervalMs": 5.54,
+        "maxFrameIntervalMs": 12.1,
+        "fps": 180,
+        "interrupted": false,
+        "focusScreen": {
+          "ndcX": 0.26,
+          "ndcY": 0.1189,
+          "x": 640.1,
+          "y": 263.4
+        }
+      }
+    },
+    "interruption": {
+      "before": 2,
+      "interrupted": {
+        "id": 3,
+        "kind": "focus",
+        "requestedDurationMs": 560,
+        "startedAt": 2634.300000000745,
+        "frameCount": 22,
+        "modeFrom": "3d",
+        "modeTo": "3d",
+        "focusPoint": [
+          6.913209599999998,
+          3.54,
+          0.7454219599999992
+        ],
+        "wallScaleFrom": 1,
+        "wallScaleTo": 1,
+        "endedAt": 2754.7000000011176,
+        "durationMs": 120,
+        "avgFrameIntervalMs": 5.46,
+        "maxFrameIntervalMs": 8.9,
+        "fps": 183,
+        "interrupted": true,
+        "focusScreen": {
+          "ndcX": 0.2494,
+          "ndcY": 0.021,
+          "x": 634.7,
+          "y": 292.7
+        }
+      }
+    }
+  },
+  "screenshots": [
+    "01-initial-1440.png",
+    "02-initial-1280.png",
+    "03-search-dialog.png",
+    "04-search-focus-1207.png",
+    "05-plan-mode.png",
+    "06-all-floors.png",
+    "07-3f-empty.png",
+    "08-devices-route.png",
+    "09-analysis-7d.png",
+    "10-settings-route.png",
+    "11-top-view.png",
+    "12-deep-link.png",
+    "13-legacy-page.png"
+  ],
+  "errors": [],
+  "notes": [],
+  "passed": true,
+  "finishedAt": "2026-12-22T06:34:03.736Z"
+}

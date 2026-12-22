@@ -1,0 +1,993 @@
+{
+  "id": "3F",
+  "name": "3F 演示楼层",
+  "level": 3,
+  "coordinateSystem": {
+    "normalized": {
+      "origin": "top-left",
+      "uAxis": "right",
+      "vAxis": "down",
+      "uRange": [
+        0,
+        1
+      ],
+      "vRange": [
+        0,
+        1
+      ]
+    },
+    "source": {
+      "widthPx": 1600,
+      "heightPx": 900,
+      "fileName": "12-3F-normal.png"
+    },
+    "metric": {
+      "scaleKnown": true,
+      "widthMeters": 39.6,
+      "depthMeters": 22.28,
+      "floorElevationMeters": 7.0,
+      "floorToFloorMeters": 3.2,
+      "wallHeightMeters": 3.0,
+      "slabThicknessMeters": 0.18,
+      "doorHeightMeters": 2.2,
+      "shaftHeightMeters": 3.2
+    }
+  },
+  "footprint": {
+    "polygon": [
+      [
+        0.06,
+        0.08
+      ],
+      [
+        0.94,
+        0.08
+      ],
+      [
+        0.94,
+        0.9
+      ],
+      [
+        0.06,
+        0.9
+      ]
+    ],
+    "confidence": 0.85,
+    "source": "manual"
+  },
+  "walls": [
+    {
+      "id": "wall-1",
+      "kind": "exterior",
+      "points": [
+        [
+          0.06,
+          0.08
+        ],
+        [
+          0.94,
+          0.08
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-2",
+      "kind": "exterior",
+      "points": [
+        [
+          0.06,
+          0.08
+        ],
+        [
+          0.06,
+          0.9
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-3",
+      "kind": "exterior",
+      "points": [
+        [
+          0.94,
+          0.08
+        ],
+        [
+          0.94,
+          0.9
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-4",
+      "kind": "exterior",
+      "points": [
+        [
+          0.06,
+          0.9
+        ],
+        [
+          0.46,
+          0.9
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-5",
+      "kind": "exterior",
+      "points": [
+        [
+          0.54,
+          0.9
+        ],
+        [
+          0.94,
+          0.9
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-6",
+      "kind": "interior",
+      "points": [
+        [
+          0.11,
+          0.155
+        ],
+        [
+          0.11,
+          0.35
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-7",
+      "kind": "interior",
+      "points": [
+        [
+          0.312,
+          0.155
+        ],
+        [
+          0.312,
+          0.35
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-8",
+      "kind": "interior",
+      "points": [
+        [
+          0.11,
+          0.155
+        ],
+        [
+          0.312,
+          0.155
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-9",
+      "kind": "interior",
+      "points": [
+        [
+          0.11,
+          0.35
+        ],
+        [
+          0.18,
+          0.35
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-10",
+      "kind": "interior",
+      "points": [
+        [
+          0.24,
+          0.35
+        ],
+        [
+          0.312,
+          0.35
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-11",
+      "kind": "interior",
+      "points": [
+        [
+          0.35,
+          0.155
+        ],
+        [
+          0.35,
+          0.35
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-12",
+      "kind": "interior",
+      "points": [
+        [
+          0.595,
+          0.155
+        ],
+        [
+          0.595,
+          0.35
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-13",
+      "kind": "interior",
+      "points": [
+        [
+          0.35,
+          0.155
+        ],
+        [
+          0.595,
+          0.155
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-14",
+      "kind": "interior",
+      "points": [
+        [
+          0.35,
+          0.35
+        ],
+        [
+          0.43,
+          0.35
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-15",
+      "kind": "interior",
+      "points": [
+        [
+          0.5,
+          0.35
+        ],
+        [
+          0.595,
+          0.35
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-16",
+      "kind": "interior",
+      "points": [
+        [
+          0.632,
+          0.155
+        ],
+        [
+          0.632,
+          0.35
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-17",
+      "kind": "interior",
+      "points": [
+        [
+          0.89,
+          0.155
+        ],
+        [
+          0.89,
+          0.35
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-18",
+      "kind": "interior",
+      "points": [
+        [
+          0.632,
+          0.155
+        ],
+        [
+          0.89,
+          0.155
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-19",
+      "kind": "interior",
+      "points": [
+        [
+          0.632,
+          0.35
+        ],
+        [
+          0.72,
+          0.35
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-20",
+      "kind": "interior",
+      "points": [
+        [
+          0.79,
+          0.35
+        ],
+        [
+          0.89,
+          0.35
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-21",
+      "kind": "interior",
+      "points": [
+        [
+          0.11,
+          0.635
+        ],
+        [
+          0.11,
+          0.843
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-22",
+      "kind": "interior",
+      "points": [
+        [
+          0.323,
+          0.635
+        ],
+        [
+          0.323,
+          0.843
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-23",
+      "kind": "interior",
+      "points": [
+        [
+          0.11,
+          0.635
+        ],
+        [
+          0.18,
+          0.635
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-24",
+      "kind": "interior",
+      "points": [
+        [
+          0.24,
+          0.635
+        ],
+        [
+          0.323,
+          0.635
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-25",
+      "kind": "interior",
+      "points": [
+        [
+          0.11,
+          0.843
+        ],
+        [
+          0.323,
+          0.843
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-26",
+      "kind": "interior",
+      "points": [
+        [
+          0.632,
+          0.635
+        ],
+        [
+          0.632,
+          0.843
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-27",
+      "kind": "interior",
+      "points": [
+        [
+          0.89,
+          0.635
+        ],
+        [
+          0.89,
+          0.843
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-28",
+      "kind": "interior",
+      "points": [
+        [
+          0.632,
+          0.635
+        ],
+        [
+          0.7,
+          0.635
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-29",
+      "kind": "interior",
+      "points": [
+        [
+          0.77,
+          0.635
+        ],
+        [
+          0.89,
+          0.635
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    },
+    {
+      "id": "wall-30",
+      "kind": "interior",
+      "points": [
+        [
+          0.632,
+          0.843
+        ],
+        [
+          0.89,
+          0.843
+        ]
+      ],
+      "thicknessMeters": 0.16,
+      "heightMeters": 3.0,
+      "source": "manual",
+      "confidence": 1
+    }
+  ],
+  "spaces": [
+    {
+      "id": "space-office-a",
+      "kind": "room",
+      "label": "办公区 A",
+      "polygon": [
+        [
+          0.11,
+          0.155
+        ],
+        [
+          0.312,
+          0.155
+        ],
+        [
+          0.312,
+          0.35
+        ],
+        [
+          0.11,
+          0.35
+        ]
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "space-equipment",
+      "kind": "room",
+      "label": "设备间",
+      "polygon": [
+        [
+          0.35,
+          0.155
+        ],
+        [
+          0.595,
+          0.155
+        ],
+        [
+          0.595,
+          0.35
+        ],
+        [
+          0.35,
+          0.35
+        ]
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "space-waiting-north",
+      "kind": "hall",
+      "label": "候梯厅北",
+      "polygon": [
+        [
+          0.632,
+          0.155
+        ],
+        [
+          0.89,
+          0.155
+        ],
+        [
+          0.89,
+          0.35
+        ],
+        [
+          0.632,
+          0.35
+        ]
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "space-office-b",
+      "kind": "room",
+      "label": "办公区 B",
+      "polygon": [
+        [
+          0.11,
+          0.635
+        ],
+        [
+          0.323,
+          0.635
+        ],
+        [
+          0.323,
+          0.843
+        ],
+        [
+          0.11,
+          0.843
+        ]
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "space-meeting",
+      "kind": "room",
+      "label": "会议区",
+      "polygon": [
+        [
+          0.632,
+          0.635
+        ],
+        [
+          0.89,
+          0.635
+        ],
+        [
+          0.89,
+          0.843
+        ],
+        [
+          0.632,
+          0.843
+        ]
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "space-corridor",
+      "kind": "corridor",
+      "label": "3F 公共连廊 / 候梯厅",
+      "polygon": [
+        [
+          0.09,
+          0.35
+        ],
+        [
+          0.91,
+          0.35
+        ],
+        [
+          0.91,
+          0.635
+        ],
+        [
+          0.09,
+          0.635
+        ]
+      ],
+      "confidence": 1
+    }
+  ],
+  "doors": [
+    {
+      "id": "door-a",
+      "kind": "elevator",
+      "label": "梯门 A",
+      "center": {
+        "u": 0.350313,
+        "v": 0.478333
+      },
+      "orientationDeg": 0,
+      "widthMeters": 1.1,
+      "shaftId": "shaft-a",
+      "spaceIds": [
+        "space-corridor"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "door-b",
+      "kind": "elevator",
+      "label": "梯门 B",
+      "center": {
+        "u": 0.650313,
+        "v": 0.478333
+      },
+      "orientationDeg": 0,
+      "widthMeters": 1.1,
+      "shaftId": "shaft-b",
+      "spaceIds": [
+        "space-corridor"
+      ],
+      "confidence": 1
+    }
+  ],
+  "shafts": [
+    {
+      "id": "shaft-a",
+      "label": "梯门 A",
+      "kind": "passenger",
+      "polygon": [
+        [
+          0.305,
+          0.4
+        ],
+        [
+          0.395625,
+          0.4
+        ],
+        [
+          0.395625,
+          0.556667
+        ],
+        [
+          0.305,
+          0.556667
+        ]
+      ],
+      "elevatorIds": [
+        "elev-a"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "shaft-b",
+      "label": "梯门 B",
+      "kind": "passenger",
+      "polygon": [
+        [
+          0.605,
+          0.4
+        ],
+        [
+          0.695625,
+          0.4
+        ],
+        [
+          0.695625,
+          0.556667
+        ],
+        [
+          0.605,
+          0.556667
+        ]
+      ],
+      "elevatorIds": [
+        "elev-b"
+      ],
+      "confidence": 1
+    }
+  ],
+  "elevators": [
+    {
+      "id": "elev-a",
+      "label": "梯门 A",
+      "shaftId": "shaft-a",
+      "kind": "passenger",
+      "doorIds": [
+        "door-a"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "elev-b",
+      "label": "梯门 B",
+      "shaftId": "shaft-b",
+      "kind": "passenger",
+      "doorIds": [
+        "door-b"
+      ],
+      "confidence": 1
+    }
+  ],
+  "staircases": [],
+  "labels": [
+    {
+      "id": "label-space-office-a",
+      "text": "办公区 A",
+      "kind": "room",
+      "center": [
+        0.211,
+        0.2525
+      ],
+      "bbox": {
+        "u0": 0.11,
+        "v0": 0.155,
+        "u1": 0.312,
+        "v1": 0.35
+      },
+      "confidence": 1
+    },
+    {
+      "id": "label-space-equipment",
+      "text": "设备间",
+      "kind": "room",
+      "center": [
+        0.4725,
+        0.2525
+      ],
+      "bbox": {
+        "u0": 0.35,
+        "v0": 0.155,
+        "u1": 0.595,
+        "v1": 0.35
+      },
+      "confidence": 1
+    },
+    {
+      "id": "label-space-waiting-north",
+      "text": "候梯厅北",
+      "kind": "room",
+      "center": [
+        0.761,
+        0.2525
+      ],
+      "bbox": {
+        "u0": 0.632,
+        "v0": 0.155,
+        "u1": 0.89,
+        "v1": 0.35
+      },
+      "confidence": 1
+    },
+    {
+      "id": "label-space-office-b",
+      "text": "办公区 B",
+      "kind": "room",
+      "center": [
+        0.2165,
+        0.739
+      ],
+      "bbox": {
+        "u0": 0.11,
+        "v0": 0.635,
+        "u1": 0.323,
+        "v1": 0.843
+      },
+      "confidence": 1
+    },
+    {
+      "id": "label-space-meeting",
+      "text": "会议区",
+      "kind": "room",
+      "center": [
+        0.761,
+        0.739
+      ],
+      "bbox": {
+        "u0": 0.632,
+        "v0": 0.635,
+        "u1": 0.89,
+        "v1": 0.843
+      },
+      "confidence": 1
+    },
+    {
+      "id": "label-space-corridor",
+      "text": "3F 公共连廊 / 候梯厅",
+      "kind": "room",
+      "center": [
+        0.5,
+        0.4925
+      ],
+      "bbox": {
+        "u0": 0.09,
+        "v0": 0.35,
+        "u1": 0.91,
+        "v1": 0.635
+      },
+      "confidence": 1
+    },
+    {
+      "id": "label-door-a",
+      "text": "梯门 A",
+      "kind": "elevator",
+      "center": [
+        0.350313,
+        0.478333
+      ],
+      "bbox": {
+        "u0": 0.32031299999999996,
+        "v0": 0.458333,
+        "u1": 0.380313,
+        "v1": 0.498333
+      },
+      "confidence": 1
+    },
+    {
+      "id": "label-door-b",
+      "text": "梯门 B",
+      "kind": "elevator",
+      "center": [
+        0.650313,
+        0.478333
+      ],
+      "bbox": {
+        "u0": 0.620313,
+        "v0": 0.458333,
+        "u1": 0.6803130000000001,
+        "v1": 0.498333
+      },
+      "confidence": 1
+    }
+  ],
+  "recognition": {
+    "overallConfidence": 1,
+    "warnings": []
+  }
+}

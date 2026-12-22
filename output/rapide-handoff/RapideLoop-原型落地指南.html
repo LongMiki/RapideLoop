@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>RapideLoop 原型落地指南</title>
+<style>
+@page {size:A4; margin:0}
+* {box-sizing:border-box}
+body {margin:0; background:#e9e7ed; color:#242b40; font:10pt/1.54 "Microsoft YaHei","Noto Sans SC",sans-serif}
+.sheet {width:210mm; height:297mm; margin:0 auto; padding:15mm 17mm 13mm; position:relative; background:#fbfaf7; break-after:page; overflow:hidden}
+.sheet:last-child {break-after:auto}
+header {display:flex; justify-content:space-between; color:#4b55bf; font-weight:700; font-size:9pt; letter-spacing:.045em; padding-bottom:3mm; border-bottom:1px solid #d9dcee}
+.foot {position:absolute; bottom:9mm; left:17mm; right:17mm; display:flex; justify-content:space-between; color:#5d6478; border-top:1px solid #dfe0eb; padding-top:2mm; font-size:8pt}
+h1 {font-size:26pt; line-height:1.21; margin:9mm 0 3mm}
+h2 {font-size:16pt; margin:6mm 0 2.5mm; color:#242b40}
+h3 {font-size:11pt; margin:0 0 1.6mm}
+p {margin:2mm 0 3.5mm}
+.lede {font-size:11.5pt; line-height:1.54; margin:3mm 0 6mm; color:#3d4760}
+.hero {border-left:3px solid #4b55bf; padding:4mm 5mm; background:#eef0ff; margin:5mm 0; border-radius:3mm}
+.grid {display:grid; grid-template-columns:1fr 1fr; gap:3mm; margin:3mm 0 5mm}
+.card {border:1px solid #dedfec; background:#fff; padding:3.3mm 4mm; border-radius:3mm}
+.card p {margin:0; font-size:9.25pt}
+table {border-collapse:collapse; width:100%; margin:3mm 0 5mm; font-size:9pt; table-layout:fixed; background:#fff}
+td,th {padding:2.8mm 3mm; vertical-align:top; border-bottom:1px solid #dde0e9}
+th {text-align:left; background:#eeeffb; color:#333c72}
+td:first-child {font-weight:700}
+ul,ol {margin:2mm 0 4mm; padding-left:5mm}
+li {margin:1.3mm 0}
+a {color:#414bb6; text-underline-offset:2px}
+.small {font-size:8.5pt;color:#515d74}
+.inline {display:flex; gap:1.8mm; white-space:nowrap; flex-wrap:wrap}
+.tag {padding:1mm 2.5mm; border-radius:10mm; font-weight:700; background:#eeeefc; color:#4b55bf}
+.red {background:#f8e1e9;color:#a63252}.amber {background:#f6ead8;color:#865616}.blue {background:#e1edf9;color:#275995}.green {background:#dfefe9;color:#215f50}
+pre {white-space:pre-wrap; word-break:break-word; font:8.8pt/1.45 Consolas,"Microsoft YaHei",monospace; margin:2mm 0 4mm; padding:3mm 4mm; background:#eeeffb; border-radius:2.5mm}
+@media print {body {background:#fff}.sheet {margin:0}* {-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<section class="sheet">
+ <header><span>RAPIDELOOP</span><span>设计交付 / 原型转产品</span></header>
+ <h1>室内电梯监控<br>原型落地指南</h1>
+ <p class="lede">给接手 Figma 的设计师、前端、后端和 AI Coding 助手。用同一份规则把监控、救援处置、楼层图档和独立后台页做成可运行演示。</p>
+ <div class="hero"><strong>演示起点</strong><p>打开浅色监控首页。通过一级告警定位到 12 号楼 1F 的 03 号梯，再走认领、联络、派单、明确接单、到场、核验、接管和归档。切到后台体验设备和日志，再用系统设置启动四级告警演练。</p><a href="https://www.figma.com/proto/2ppBinu5rzad0MHYzMNaPr/RapideLoop?page-id=1530%3A865&amp;node-id=1530-2298&amp;starting-point-node-id=1530%3A2298">打开交互原型</a></div>
+ <h2>本轮修改与设计口径</h2>
+ <div class="grid">
+  <div class="card"><h3>监控首页</h3><p>全幅室内剖切地图，定位时看到梯门、候梯厅与走廊。左侧浮层展示告警及设备快照，处置卡贴近选中设备。</p></div>
+  <div class="card"><h3>后台数据</h3><p>设备和日志采用紧凑工具栏与分页表。16 台设备、16 条记录分两页呈现。分析图提供独立两周样本和无数据状态。</p></div>
+  <div class="card"><h3>颜色职责</h3><p>品牌紫负责产品操作与选中。四级告警各用既定语义色。连接状态用中性色、标签和比例，与告警等级并列展示。</p></div>
+  <div class="card"><h3>关键状态</h3><p>四级告警关闭逻辑区分；导入加入文件确认、校验、上传中断与重试；发布加入确认与版本冲突；权限和设置加入反馈。</p></div>
+ </div>
+ <h2>如何配合使用交付文件</h2>
+ <table><colgroup><col style="width:31%"><col></colgroup><tr><th>文件</th><th>用于</th></tr>
+ <tr><td>本指南</td><td>视觉、交互与验收口径。以最新 Figma 验证画面，以契约核对数据和状态。</td></tr>
+ <tr><td>RapideLoop-contract.json</td><td>主题值、样本和状态序列。用单一数据源计算表格和图表。</td></tr>
+ <tr><td>AI Coding 提示词</td><td>总任务与实施阶段。每轮交可运行产物和回归证据。</td></tr>
+ <tr><td>项目差异记录</td><td>对照说明书、旧图与实现边界，追踪仍需接入的能力。</td></tr></table>
+ <p class="small">依据为原说明书第 5 页分级交互表、第 6 页功能图、第 7 页主界面与楼宇图档说明。当前图档、设备、路线、通知和通话是演示样本。</p>
+ <div class="foot"><span>范围与入口</span><span>01 / 05</span></div>
+</section>
+<section class="sheet">
+ <header><span>RAPIDELOOP</span><span>设计与交互 / 四级告警</span></header>
+ <h1>颜色与告警分级</h1>
+ <p class="lede">所有等级同时使用等级文字、事件名、位置和可识别的容器；连接状态、筛选和权限使用独立的视觉编码。</p>
+ <table><colgroup><col style="width:22%"><col style="width:20%"><col style="width:20%"><col></colgroup><tr><th>用途</th><th>浅色前景</th><th>深色前景</th><th>使用范围</th></tr>
+ <tr><td>品牌紫</td><td>#4B55BF</td><td>#A8B2FF</td><td>导航、选中、焦点、主操作</td></tr>
+ <tr><td><span class="tag red">Ⅰ级 · 红</span></td><td>#A63252</td><td>#FF9FB4</td><td>一级告警相关状态</td></tr>
+ <tr><td><span class="tag amber">Ⅱ级 · 琥珀</span></td><td>#865616</td><td>#F5C77E</td><td>二级告警相关状态</td></tr>
+ <tr><td><span class="tag blue">Ⅲ级 · 蓝</span></td><td>#275995</td><td>#9BC7FC</td><td>三级告警相关状态</td></tr>
+ <tr><td><span class="tag green">Ⅳ级 · 绿</span></td><td>#215F50</td><td>#8DE0C3</td><td>四级告警相关状态</td></tr></table>
+ <h2>交互强度按说明书分开</h2>
+ <table><colgroup><col style="width:10%"><col style="width:36%"><col style="width:27%"><col></colgroup><tr><th>等级</th><th>桌面提示和确认</th><th>声音与动态</th><th>移动端目标</th></tr>
+ <tr><td>Ⅰ级</td><td>强制弹出；需二次确认关闭。确认和认领分别记。可明确选择定位。</td><td>急促蜂鸣。原文全屏闪烁，实施采用持续边框和短入场强调。</td><td>阻断式确认；强烈持续震动。</td></tr>
+ <tr><td>Ⅱ级</td><td>强制弹出；可直接收起。队列继续保留事件。</td><td>中速蜂鸣。原文弹窗闪烁，实施采用克制的单次强调。</td><td>顶部提示；中等间歇震动。</td></tr>
+ <tr><td>Ⅲ级</td><td>仅小提示；主动进入详情后确认，保持当前输入。</td><td>缓速蜂鸣；无动态。</td><td>顶部提示；轻微持续震动。</td></tr>
+ <tr><td>Ⅳ级</td><td>仅小提示；主动进入详情后确认，保持当前输入。</td><td>静音；无动态。</td><td>顶部提示；无震动。</td></tr></table>
+ <div class="hero"><strong>Figma 与运行时的边界</strong><p>Figma 可从设置演练四种提示与确认路径。真实自动到达、三级／四级保持输入焦点、声音、触觉与减弱动态效果在代码实现时验证。告警确认不改变原处置进度。</p></div>
+ <p class="small"><a href="https://www.figma.com/design/2ppBinu5rzad0MHYzMNaPr/RapideLoop?node-id=1568-17037">四级演练入口</a> · <a href="https://www.figma.com/design/2ppBinu5rzad0MHYzMNaPr/RapideLoop?node-id=1568-17077">一级关闭确认</a></p>
+ <div class="foot"><span>语义与分级</span><span>02 / 05</span></div>
+</section>
+<section class="sheet">
+ <header><span>RAPIDELOOP</span><span>核心流程 / 状态与恢复</span></header>
+ <h1>路线、救援与导入</h1>
+ <h2>统一事件主线</h2>
+ <pre>未认领 → 协调 → 待接单 → 已明确接单 → 到场 → 核验 → 归档
+                 └ 无回执 / 拒接 → 保留待处理 / 重新派单
+                                             └ 缺核实或接管 → 保留未结</pre>
+ <ul>
+  <li>语音安抚独立于派单，有连接中、已接、无人接听、重试、挂断和回执。未核实人员情况时保持待核实。</li>
+  <li>路线画面标门厅起点与实际梯门终点。缺通行状态、楼层、设备定位或人员位置时显示待核验，不计算实时到达时间。</li>
+  <li>事件归档与设备状态独立。设备停用待检时继续保留标记与接管记录。</li>
+ </ul>
+ <h2>楼宇地图状态与恢复</h2>
+ <table><colgroup><col style="width:22%"><col style="width:38%"><col></colgroup><tr><th>环节</th><th>正常状态</th><th>失败与恢复</th></tr>
+ <tr><td>选择与校验</td><td>先确认楼宇 / 楼层，再确认图档。示例支持 PDF 或 PNG。</td><td>格式错误在上传前拦截，保留目标范围并允许换图。</td></tr>
+ <tr><td>上传与分析</td><td>展示进度，随后分析轮廓、连廊与梯门。</td><td>上传中断可重试或换图。辨识失败保留原图，进入手工校对。</td></tr>
+ <tr><td>校对与标注</td><td>在同一楼层坐标系校对通行区域、绑定梯门点位，并保存草稿。</td><td>未选点不能保存示例绑定。未发布楼层显示地图缺失，设备仍可查。</td></tr>
+ <tr><td>审批与发布</td><td>发布前明确范围、版本及绑定。地图管理员复核后发布。</td><td>值班角色无法发布。版本冲突保留草稿和现行发布版，可返回复核。</td></tr>
+ <tr><td>回看与导出</td><td>回到值班地图，访问楼层预览与已发布点。</td><td>保留原地图及事件上下文。生产导出需要独立服务和权限检查。</td></tr></table>
+ <div class="hero"><strong>版本与权限</strong><p>楼宇、楼层、图档版本、坐标、设备绑定分别持久化。发布请求携带基础版本并校验授权。演示中的图档分析和楼宇发布使用预设状态。</p></div>
+ <p class="small"><a href="https://www.figma.com/design/2ppBinu5rzad0MHYzMNaPr/RapideLoop?node-id=1568-17169">上传进度</a> · <a href="https://www.figma.com/design/2ppBinu5rzad0MHYzMNaPr/RapideLoop?node-id=1568-17214">发布冲突</a></p>
+ <div class="foot"><span>闭环与恢复</span><span>03 / 05</span></div>
+</section>
+<section class="sheet">
+ <header><span>RAPIDELOOP</span><span>后台布局 / 数据契约</span></header>
+ <h1>后台页面与数据</h1>
+ <p class="lede">后台采用紧凑导航、过滤条、关键摘要和主体区。监控地图不复用后台的分栏排版。</p>
+ <table><colgroup><col style="width:19%"><col style="width:41%"><col></colgroup><tr><th>页面</th><th>主数据和操作</th><th>关键状态</th></tr>
+ <tr><td><a href="https://www.figma.com/design/2ppBinu5rzad0MHYzMNaPr/RapideLoop?node-id=1561-15048">设备管理</a></td><td>16 台设备，13 台在线，3 台离线，在线率四舍五入为 81%。每页 8 台。查看设备、位置、告警、连接和载重。</td><td>离线、未知遥测、待发布楼层。暂无遥测保留空值。</td></tr>
+ <tr><td><a href="https://www.figma.com/design/2ppBinu5rzad0MHYzMNaPr/RapideLoop?node-id=1561-15347">日志管理</a></td><td>16 条演示日志，倒序分页。事件时间轴按发生顺序。可筛交接和按编号查找。</td><td>编号检索、空结果、回执、归档与待核验。真实查询留待接入。</td></tr>
+ <tr><td><a href="https://www.figma.com/design/2ppBinu5rzad0MHYzMNaPr/RapideLoop?node-id=1561-15604">数据分析</a></td><td>两套按天及等级聚合的模拟样本，可切换周期、对照数量与构成。</td><td>无数据、加载、失败与重试。周趋势和实时资产快照独立统计。</td></tr>
+ <tr><td><a href="https://www.figma.com/design/2ppBinu5rzad0MHYzMNaPr/RapideLoop?node-id=1561-15891">权限管理</a></td><td>只读访客、值班调度、地图管理员。</td><td>越权发布有明确反馈。运行时由服务器授权，记录审计。</td></tr>
+ <tr><td><a href="https://www.figma.com/design/2ppBinu5rzad0MHYzMNaPr/RapideLoop?node-id=1561-16041">系统设置</a></td><td>浅暗主题、通知演练、楼层图档入口、配置保存示例。</td><td>配置可演示保存、取消、失败与重试。代码实现偏好持久化。</td></tr></table>
+ <h2>组件与布局验收</h2>
+ <div class="grid">
+  <div class="card"><h3>监控</h3><p>1440 × 810 参考画板。楼层切换、告警确认和图层点位避免互相遮挡。返回地图后恢复原楼层与选择。</p></div>
+  <div class="card"><h3>后台</h3><p>侧栏 222 px，正文内边距约 32 px，设备行 38 px，日志行 42 px。聚焦态、表头和页码保持可见。</p></div>
+  <div class="card"><h3>小尺寸入口</h3><p>消息、地图导入、搜索和账户使用图标。可访问名称、工具提示、焦点顺序和键盘操作由代码实现。</p></div>
+  <div class="card"><h3>图表</h3><p>每张图注明来源和统计口径。设备总数与在线比例来自资产快照，告警颜色对应单一等级。</p></div>
+ </div>
+ <p class="small">Figma 用代表性状态与预设样本演示流程。运行时跨路由的状态还原、异步边界和权限校验需通过实际交互测试。</p>
+ <div class="foot"><span>数据和布局</span><span>04 / 05</span></div>
+</section>
+<section class="sheet">
+ <header><span>RAPIDELOOP</span><span>实现 / 验收移交</span></header>
+ <h1>AI Coding 交付顺序</h1>
+ <table><colgroup><col style="width:26%"><col></colgroup><tr><th>阶段</th><th>每轮验收证据</th></tr>
+ <tr><td>0 · 接管仓库</td><td>入口/依赖/现有用例清单、同样命令的基线结果、缺项与影响范围。</td></tr>
+ <tr><td>1 · 页面壳与主题</td><td>监控及五个后台入口可达。1440×810、1280×720 双主题截图。键盘焦点与图标名称。</td></tr>
+ <tr><td>2 · 数据与后台</td><td>两页合计 16 台设备、16 条日志。13/3 在线校验。0 条、加载、失败及重试可触发。图表与列表使用同一周期口径。</td></tr>
+ <tr><td>3 · 告警与救援</td><td>分别复现四级触发及确认。未接听、无回执、拒接与缺接管不推进越级。新告警到达保留原输入。</td></tr>
+ <tr><td>4 · 楼宇地图</td><td>正确图档能标注，非法格式拦截，上传可重试，版本冲突保留原图及草稿。跨楼坐标和标记验证。</td></tr>
+ <tr><td>5 · 权限与交付</td><td>服务端拒绝越权发布；配置审计可查。脚本、运行说明、验收截图、仍未接入的服务和限制。</td></tr></table>
+ <h2>交付验收重点</h2>
+ <ol>
+  <li>一级确认、认领、派单、回执、到场、人员核验和接管状态独立。三级和四级在工作中到达时不抢焦点。</li>
+  <li>地图导入、编辑及发布均受楼宇和楼层范围约束。版本冲突不会覆盖现行成果，失败后的输入可恢复。</li>
+  <li>从后台回到监控恢复原工作。演示里所有数值可追踪到契约，缺证据的字段显示缺失。</li>
+  <li>交付包含启动命令、关键流程测试结果、浅暗截图、可复现的种子数据，以及真实 API 尚未接入的范围。</li>
+ </ol>
+ <div class="hero"><strong>每轮提示词的固定结构</strong><p>目标 → 依据与已有代码 → 本轮边界 → 成功与失败路径 → 验收证据。若有视觉偏差，用同样的尺寸、主题和数据重现，再修复共用组件或数据规则。</p></div>
+ <p class="small">提示词和机读契约与本指南放在同一目录。原型只提供流程证据，未来产品需实现真实检索、实时状态、角色权限、对讲和地图版本管理。</p>
+ <div class="foot"><span>验收和交接</span><span>05 / 05</span></div>
+</section>
+</body>
+</html>

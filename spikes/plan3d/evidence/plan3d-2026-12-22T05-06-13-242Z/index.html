@@ -1,0 +1,232 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>RapideLoop plan/3D validation</title>
+<style>body{margin:24px;background:#f3f0ea;color:#1d2438;font:14px/1.5 system-ui,'Microsoft YaHei',sans-serif}article{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;background:#fffefc;border:1px solid #dce1e7;border-radius:14px;padding:16px;margin:16px 0}img{width:100%;border:1px solid #dce1e7;border-radius:8px}h1{font-size:26px}code{font:12px Consolas,monospace}li{font-size:12px}</style>
+<h1>RapideLoop Phase 0 · Three.js 同一几何平面 / 立体切换</h1>
+<p>30/30 checks passed · 596 ms load · 623 ms first switch · 114 frames · 181 fps (headless rAF)</p>
+<ul><li>PASS — initial mode is plan</li><li>PASS — initial scene has one floors geometry set</li><li>PASS — initial plan walls are compressed</li><li>PASS — initial selection is door-a</li><li>PASS — map click selects lift B</li><li>PASS — HUD selector selects lift A</li><li>PASS — first plan→3d switch completes</li><li>PASS — first plan→3d controls enabled</li><li>PASS — first plan→3d lasts about 620 ms</li><li>PASS — first plan→3d has no dropped-frame spike</li><li>PASS — selection survives plan→3d</li><li>PASS — geometry survives plan→3d</li><li>PASS — same scene graph after 3D switch</li><li>PASS — 3D→plan returns to compressed walls</li><li>PASS — warm plan→3d remains smooth</li><li>PASS — 3D left-drag orbits the camera</li><li>PASS — HUD selector selects lift B while in 3D</li><li>PASS — selection survives 3D→plan</li><li>PASS — body mode and aria state follow switch</li><li>PASS — plan drag pans the camera</li><li>PASS — plan wheel zooms the camera</li><li>PASS — reset returns plan camera home</li><li>PASS — user pointer interrupts the transition</li><li>PASS — interrupted target reaches 3D</li><li>PASS — prefers-reduced-motion is detected</li><li>PASS — reduced-motion switch is immediate</li><li>PASS — reduced-motion still enables 3D controls</li><li>PASS — geometry hash never changes during the session</li><li>PASS — no page errors</li><li>PASS — no browser console errors</li></ul>
+<article><div><img src="01-plan.png" alt="01-plan.png"></div><div><h2>01-plan.png</h2><pre>[
+  {
+    "name": "plan→3d (first)",
+    "mode": "3d",
+    "durationMs": 623,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.51,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  },
+  {
+    "name": "plan→3d (warm)",
+    "mode": "3d",
+    "durationMs": 625,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.53,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  }
+]</pre></div></article><article><div><img src="02-plan-selected-b.png" alt="02-plan-selected-b.png"></div><div><h2>02-plan-selected-b.png</h2><pre>[
+  {
+    "name": "plan→3d (first)",
+    "mode": "3d",
+    "durationMs": 623,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.51,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  },
+  {
+    "name": "plan→3d (warm)",
+    "mode": "3d",
+    "durationMs": 625,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.53,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  }
+]</pre></div></article><article><div><img src="03-3d.png" alt="03-3d.png"></div><div><h2>03-3d.png</h2><pre>[
+  {
+    "name": "plan→3d (first)",
+    "mode": "3d",
+    "durationMs": 623,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.51,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  },
+  {
+    "name": "plan→3d (warm)",
+    "mode": "3d",
+    "durationMs": 625,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.53,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  }
+]</pre></div></article><article><div><img src="04-3d-orbit.png" alt="04-3d-orbit.png"></div><div><h2>04-3d-orbit.png</h2><pre>[
+  {
+    "name": "plan→3d (first)",
+    "mode": "3d",
+    "durationMs": 623,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.51,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  },
+  {
+    "name": "plan→3d (warm)",
+    "mode": "3d",
+    "durationMs": 625,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.53,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  }
+]</pre></div></article><article><div><img src="05-3d-selected-b.png" alt="05-3d-selected-b.png"></div><div><h2>05-3d-selected-b.png</h2><pre>[
+  {
+    "name": "plan→3d (first)",
+    "mode": "3d",
+    "durationMs": 623,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.51,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  },
+  {
+    "name": "plan→3d (warm)",
+    "mode": "3d",
+    "durationMs": 625,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.53,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  }
+]</pre></div></article><article><div><img src="06-plan-selected-b.png" alt="06-plan-selected-b.png"></div><div><h2>06-plan-selected-b.png</h2><pre>[
+  {
+    "name": "plan→3d (first)",
+    "mode": "3d",
+    "durationMs": 623,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.51,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  },
+  {
+    "name": "plan→3d (warm)",
+    "mode": "3d",
+    "durationMs": 625,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.53,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  }
+]</pre></div></article><article><div><img src="07-plan-pan-zoom.png" alt="07-plan-pan-zoom.png"></div><div><h2>07-plan-pan-zoom.png</h2><pre>[
+  {
+    "name": "plan→3d (first)",
+    "mode": "3d",
+    "durationMs": 623,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.51,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  },
+  {
+    "name": "plan→3d (warm)",
+    "mode": "3d",
+    "durationMs": 625,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.53,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  }
+]</pre></div></article><article><div><img src="08-reduced-motion-3d.png" alt="08-reduced-motion-3d.png"></div><div><h2>08-reduced-motion-3d.png</h2><pre>[
+  {
+    "name": "plan→3d (first)",
+    "mode": "3d",
+    "durationMs": 623,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.51,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  },
+  {
+    "name": "plan→3d (warm)",
+    "mode": "3d",
+    "durationMs": 625,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.53,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  }
+]</pre></div></article><article><div><img src="09-transition-mid.png" alt="09-transition-mid.png"></div><div><h2>09-transition-mid.png</h2><pre>[
+  {
+    "name": "plan→3d (first)",
+    "mode": "3d",
+    "durationMs": 623,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.51,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  },
+  {
+    "name": "plan→3d (warm)",
+    "mode": "3d",
+    "durationMs": 625,
+    "requestedDurationMs": 620,
+    "frameCount": 114,
+    "avgFrameIntervalMs": 5.53,
+    "maxFrameIntervalMs": 5.7,
+    "fps": 181,
+    "interrupted": false,
+    "fromMode": "plan"
+  }
+]</pre></div></article>
+</html>

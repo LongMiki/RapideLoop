@@ -1,0 +1,23 @@
+services:
+  worker:
+    build:
+      context: ./worker
+      dockerfile: Dockerfile
+    ports:
+      - "8790:8790"
+    restart: unless-stopped
+
+  web:
+    image: node:24-bookworm
+    working_dir: /workspace
+    volumes:
+      - ./:/workspace
+    environment:
+      RAPIDELOOP_WORKER_URL: http://worker:8790
+      RAPIDELOOP_HOST: 0.0.0.0
+    command: ["node", "output/S3/product/map-server.cjs", "--port", "4173"]
+    ports:
+      - "4173:4173"
+    depends_on:
+      - worker
+    restart: unless-stopped

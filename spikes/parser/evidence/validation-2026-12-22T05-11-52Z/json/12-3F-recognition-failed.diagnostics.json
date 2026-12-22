@@ -1,0 +1,60 @@
+{
+  "fileName": "12-3F-recognition-failed.png",
+  "durationSeconds": 0.855,
+  "dimensions": [
+    1600,
+    900
+  ],
+  "sourceKind": "raster",
+  "ocrCount": 12,
+  "wallCount": 162,
+  "spaceCount": 6,
+  "spaceMethod": "color_fill",
+  "labelsKeptAsRoomSeeds": [
+    "设备间",
+    "候梯厅北",
+    "办公区A",
+    "候梯厅",
+    "3F公共连廊",
+    "办公区B",
+    "会议区"
+  ],
+  "elevatorCandidates": [
+    {
+      "id": "elev-1",
+      "type": "dark_symbol",
+      "centerPx": [
+        560.5,
+        430.5
+      ],
+      "boxPx": [
+        488,
+        360,
+        145,
+        141
+      ],
+      "label": "梯门A",
+      "labelScore": 0.726,
+      "confidence": 0.82
+    },
+    {
+      "id": "elev-2",
+      "type": "dark_symbol",
+      "centerPx": [
+        1040.5,
+        430.5
+      ],
+      "boxPx": [
+        968,
+        360,
+        145,
+        141
+      ],
+      "label": "梯门B",
+      "labelScore": 0.749,
+      "confidence": 0.82
+    }
+  ],
+  "status": "ok",
+  "overallConfidence": 0.85
+}

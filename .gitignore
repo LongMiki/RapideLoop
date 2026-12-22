@@ -1,0 +1,33 @@
+# Dependencies and local build caches
+node_modules/
+frontend/node_modules/
+.venv/
+# frontend/dist is committed on purpose: GitHub users can run the demo
+# without installing Node dependencies or building the React app.
+frontend/.vite/
+spikes/plan3d/node_modules/
+frontend/tmp/
+
+# Runtime / local inference caches
+__pycache__/
+*.pyc
+.pytest_cache/
+worker/out/
+.tmp/
+tmp/
+pip-*/
+
+# Local-only state and logs
+output/S3/.runtime/
+*.log
+.DS_Store
+
+# Large original reference material / tools not required to run the demo
+.video_tools/
+视频 - 智慧生产-工厂数字化SaaS产品解决方案 (2026-10-30_17-50-19)/
+高保真/
+高保真.rar
+RaridLoop.pdf
+Frame 1940699211.svg
+image 19616.svg
+spikes/parser/models/best.safetensors

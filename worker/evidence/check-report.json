@@ -1,0 +1,926 @@
+{
+  "generatedAt": "2026-12-22T09:33:30Z",
+  "parser": {
+    "id": "rl-floorplan-worker",
+    "version": "0.2.0"
+  },
+  "transport": "http",
+  "elapsedSeconds": 45.26,
+  "totalChecks": 37899,
+  "passed": 37899,
+  "failed": 0,
+  "ok": true,
+  "checksIncluded": "failures-only",
+  "checks": [],
+  "cases": [
+    {
+      "id": "3f-normal-duplicate",
+      "fixture": "spikes/parser/samples/12-3F-normal.png",
+      "sha256": "6782c8eae03874d0641711b900c47194c86b2ef02aa7e9bd31ab4f6a7c4e02bb",
+      "status": "ok",
+      "failureType": null,
+      "failureTypes": [
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "2af09bd478225b6b233d0727d57b360c61807da91775857e688425a7db303e68",
+      "sourceKind": "raster",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "3F",
+          "name": "3F",
+          "level": 3,
+          "status": "ok",
+          "failureType": null,
+          "failureTypes": [
+            "scale_unconfirmed"
+          ],
+          "walls": 162,
+          "spaces": 6,
+          "doors": 2,
+          "shafts": 2,
+          "elevators": 2,
+          "staircases": 0,
+          "labels": 12,
+          "overallConfidence": 0.85,
+          "preprocessingApplied": [],
+          "spaceMethod": "color_fill",
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "3f-normal-duplicate",
+      "fixture": "spikes/parser/samples/12-3F-recognition-failed.png",
+      "sha256": "6782c8eae03874d0641711b900c47194c86b2ef02aa7e9bd31ab4f6a7c4e02bb",
+      "status": "ok",
+      "failureType": null,
+      "failureTypes": [
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "2af09bd478225b6b233d0727d57b360c61807da91775857e688425a7db303e68",
+      "sourceKind": "raster",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "3F",
+          "name": "3F",
+          "level": 3,
+          "status": "ok",
+          "failureType": null,
+          "failureTypes": [
+            "scale_unconfirmed"
+          ],
+          "walls": 162,
+          "spaces": 6,
+          "doors": 2,
+          "shafts": 2,
+          "elevators": 2,
+          "staircases": 0,
+          "labels": 12,
+          "overallConfidence": 0.85,
+          "preprocessingApplied": [],
+          "spaceMethod": "color_fill",
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "3f-missing-points",
+      "fixture": "spikes/parser/samples/12-3F-missing-points.png",
+      "sha256": "30cd6ae9d44ed76b63c246b7d9c399afda7c63b6a79685c4c93f6048f3c7a4d1",
+      "status": "points_missing",
+      "failureType": "points_missing",
+      "failureTypes": [
+        "points_missing",
+        "elevator_candidate_missing",
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "e7813b1e3f14aa16b3c36896c0023a301c358b3cd3d1b60a7106b68039ae472b",
+      "sourceKind": "raster",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "3F",
+          "name": "3F",
+          "level": 3,
+          "status": "points_missing",
+          "failureType": "points_missing",
+          "failureTypes": [
+            "points_missing",
+            "elevator_candidate_missing",
+            "scale_unconfirmed"
+          ],
+          "walls": 132,
+          "spaces": 6,
+          "doors": 0,
+          "shafts": 0,
+          "elevators": 0,
+          "staircases": 0,
+          "labels": 11,
+          "overallConfidence": 0.67,
+          "preprocessingApplied": [],
+          "spaceMethod": "color_fill",
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "liwan-house",
+      "fixture": "spikes/parser/samples/liwan-house.png",
+      "sha256": "faafa8ca05269a856b01baac04186a67d5ec4c843a6b3c5dc010aba222b452d0",
+      "status": "points_missing",
+      "failureType": "points_missing",
+      "failureTypes": [
+        "points_missing",
+        "elevator_candidate_missing",
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "731ddb16157bb85edcc19cfa9919317361d151c33dddef3812c4480ddae875b5",
+      "sourceKind": "scan",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "1F",
+          "name": "1F",
+          "level": 1,
+          "status": "points_missing",
+          "failureType": "points_missing",
+          "failureTypes": [
+            "points_missing",
+            "elevator_candidate_missing",
+            "scale_unconfirmed"
+          ],
+          "walls": 168,
+          "spaces": 8,
+          "doors": 0,
+          "shafts": 0,
+          "elevators": 0,
+          "staircases": 0,
+          "labels": 14,
+          "overallConfidence": 0.67,
+          "preprocessingApplied": [
+            "resolution_scaling"
+          ],
+          "spaceMethod": "marker_watershed",
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "liwan-house-skew-lowres",
+      "fixture": "spikes/parser/samples/liwan-house-skew-lowres.png",
+      "sha256": "3443c18aec1287850339c5e995933c429f12a9a0fb909d2bc917bbbc3a529bec",
+      "status": "points_missing",
+      "failureType": "points_missing",
+      "failureTypes": [
+        "points_missing",
+        "elevator_candidate_missing",
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "80776fda13cf3a6e8455ec4cb7ff295e7232429299024e2b7ad34b18ab06d151",
+      "sourceKind": "scan",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "1F",
+          "name": "1F",
+          "level": 1,
+          "status": "points_missing",
+          "failureType": "points_missing",
+          "failureTypes": [
+            "points_missing",
+            "elevator_candidate_missing",
+            "scale_unconfirmed"
+          ],
+          "walls": 154,
+          "spaces": 8,
+          "doors": 0,
+          "shafts": 0,
+          "elevators": 0,
+          "staircases": 0,
+          "labels": 14,
+          "overallConfidence": 0.59,
+          "preprocessingApplied": [
+            "resolution_scaling",
+            "skew_deskew"
+          ],
+          "spaceMethod": "marker_watershed",
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "wh2-floor-plan",
+      "fixture": "spikes/parser/samples/wh2-floor-plan.png",
+      "sha256": "536cdac8143c0bc6da854a6583383ce67e414067da08f38d896c0883589c17c4",
+      "status": "points_missing",
+      "failureType": "points_missing",
+      "failureTypes": [
+        "points_missing",
+        "elevator_candidate_missing",
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "24d45979f031644ae2b838aba596011c7125284bbaf9a28592c14f767a06cc4c",
+      "sourceKind": "raster",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "2F",
+          "name": "2F",
+          "level": 2,
+          "status": "points_missing",
+          "failureType": "points_missing",
+          "failureTypes": [
+            "points_missing",
+            "elevator_candidate_missing",
+            "scale_unconfirmed"
+          ],
+          "walls": 493,
+          "spaces": 19,
+          "doors": 0,
+          "shafts": 0,
+          "elevators": 0,
+          "staircases": 1,
+          "labels": 40,
+          "overallConfidence": 0.67,
+          "preprocessingApplied": [
+            "resolution_scaling"
+          ],
+          "spaceMethod": "marker_watershed",
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "wh2-floor-plan-lowres",
+      "fixture": "spikes/parser/samples/wh2-floor-plan-lowres.png",
+      "sha256": "894b1f95f4eaf807d355b546a7de9dda102c5cea5a8129527c236b13b17c1f7c",
+      "status": "points_missing",
+      "failureType": "points_missing",
+      "failureTypes": [
+        "points_missing",
+        "elevator_candidate_missing",
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "ed7ae6de025b95c6ce371c3c9887fe94c918816df6ee3c32ea3364988dd3889f",
+      "sourceKind": "raster",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "2F",
+          "name": "2F",
+          "level": 2,
+          "status": "points_missing",
+          "failureType": "points_missing",
+          "failureTypes": [
+            "points_missing",
+            "elevator_candidate_missing",
+            "scale_unconfirmed"
+          ],
+          "walls": 164,
+          "spaces": 19,
+          "doors": 0,
+          "shafts": 0,
+          "elevators": 0,
+          "staircases": 1,
+          "labels": 38,
+          "overallConfidence": 0.59,
+          "preprocessingApplied": [
+            "resolution_scaling"
+          ],
+          "spaceMethod": "marker_watershed",
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "jewelers-building",
+      "fixture": "spikes/parser/samples/jewelers-building.png",
+      "sha256": "e6cf77fe32a0a1000254cc376a1e43afb2b415f2d5fee1fbb717e4492d1ee17c",
+      "status": "needs_review",
+      "failureType": "scale_unconfirmed",
+      "failureTypes": [
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "bab2751620c502435d51215fe72c2f5a75a8dc21eb95f49d2555bf2bbd76c684",
+      "sourceKind": "scan",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "1F",
+          "name": "1F",
+          "level": 1,
+          "status": "needs_review",
+          "failureType": "scale_unconfirmed",
+          "failureTypes": [
+            "scale_unconfirmed"
+          ],
+          "walls": 500,
+          "spaces": 3,
+          "doors": 4,
+          "shafts": 4,
+          "elevators": 4,
+          "staircases": 0,
+          "labels": 12,
+          "overallConfidence": 0.77,
+          "preprocessingApplied": [
+            "resolution_scaling"
+          ],
+          "spaceMethod": "marker_watershed",
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "jewelers-building-lowcontrast",
+      "fixture": "spikes/parser/samples/jewelers-building-lowcontrast.png",
+      "sha256": "29f27d5a947a5323e33af41b7a16554f72b76c28b22548588dd62c53b3a8be7d",
+      "status": "needs_review",
+      "failureType": "scale_unconfirmed",
+      "failureTypes": [
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "b5015c8d30fb0d671a3beca90c773233eb29978ce030d4179d12ecee8db4fa5b",
+      "sourceKind": "scan",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "1F",
+          "name": "1F",
+          "level": 1,
+          "status": "needs_review",
+          "failureType": "scale_unconfirmed",
+          "failureTypes": [
+            "scale_unconfirmed"
+          ],
+          "walls": 499,
+          "spaces": 3,
+          "doors": 4,
+          "shafts": 4,
+          "elevators": 4,
+          "staircases": 0,
+          "labels": 9,
+          "overallConfidence": 0.77,
+          "preprocessingApplied": [
+            "contrast_clahe",
+            "resolution_scaling"
+          ],
+          "spaceMethod": "marker_watershed",
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "floor-plan-5",
+      "fixture": "spikes/parser/samples/floor-plan-5.png",
+      "sha256": "1f4b230816826ce6b4da2492e21cced8148a214b9af8085f168d2ae26814f2d0",
+      "status": "points_missing",
+      "failureType": "points_missing",
+      "failureTypes": [
+        "points_missing",
+        "elevator_candidate_missing",
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "77b504e2db51c2cd2337258f39fff4822b3f202f55ea8020cbbb4245b7f1958e",
+      "sourceKind": "scan",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "3F",
+          "name": "3F",
+          "level": 3,
+          "status": "points_missing",
+          "failureType": "points_missing",
+          "failureTypes": [
+            "points_missing",
+            "elevator_candidate_missing",
+            "scale_unconfirmed"
+          ],
+          "walls": 468,
+          "spaces": 0,
+          "doors": 0,
+          "shafts": 0,
+          "elevators": 0,
+          "staircases": 0,
+          "labels": 14,
+          "overallConfidence": 0.37,
+          "preprocessingApplied": [],
+          "spaceMethod": "marker_watershed",
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "floor-plan-5-no-legend",
+      "fixture": "spikes/parser/samples/floor-plan-5-no-legend.png",
+      "sha256": "f82711a08a1c080583e3b4a14ce62504a8514af4179b01c8b0befe2b38d2a0b5",
+      "status": "points_missing",
+      "failureType": "points_missing",
+      "failureTypes": [
+        "points_missing",
+        "elevator_candidate_missing",
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "9c5c7157cc180201f50be5061995e90bea49e5b76cd457ef74c8002c9b02d05e",
+      "sourceKind": "scan",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "3F",
+          "name": "3F",
+          "level": 3,
+          "status": "points_missing",
+          "failureType": "points_missing",
+          "failureTypes": [
+            "points_missing",
+            "elevator_candidate_missing",
+            "scale_unconfirmed"
+          ],
+          "walls": 301,
+          "spaces": 2,
+          "doors": 0,
+          "shafts": 0,
+          "elevators": 0,
+          "staircases": 0,
+          "labels": 4,
+          "overallConfidence": 0.59,
+          "preprocessingApplied": [
+            "resolution_scaling"
+          ],
+          "spaceMethod": "marker_watershed",
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "not-a-floorplan-ui",
+      "fixture": "spikes/parser/samples/not-a-floorplan-ui.png",
+      "sha256": "9e172ecdb701ae708eb51ed338fa7bed5972eaf8e51881a2eab13c6b8b24398b",
+      "status": "needs_review",
+      "failureType": "scale_unconfirmed",
+      "failureTypes": [
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "f7f59ef3b7bd16ca79dea9cc079de45b52616c9480d6c5ac603afdac29f94fce",
+      "sourceKind": "raster",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "1F",
+          "name": "1F",
+          "level": 1,
+          "status": "needs_review",
+          "failureType": "scale_unconfirmed",
+          "failureTypes": [
+            "scale_unconfirmed"
+          ],
+          "walls": 367,
+          "spaces": 3,
+          "doors": 3,
+          "shafts": 3,
+          "elevators": 3,
+          "staircases": 0,
+          "labels": 44,
+          "overallConfidence": 0.77,
+          "preprocessingApplied": [
+            "resolution_scaling"
+          ],
+          "spaceMethod": "color_fill",
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "invalid-noise",
+      "fixture": "spikes/parser/samples/invalid-noise.png",
+      "sha256": "24f9e71d4754647e26b7723edf2527ee4af7b2f893625fdfba0f8b4273f04d18",
+      "status": "recognition_failed",
+      "failureType": "recognition_failed",
+      "failureTypes": [
+        "recognition_failed",
+        "structure_missing",
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "ad535a92f7458ec02f88165baac77fd730b8d838190591f352a3a029874e52c4",
+      "sourceKind": "raster",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "1F",
+          "name": "1F",
+          "level": 1,
+          "status": "recognition_failed",
+          "failureType": "recognition_failed",
+          "failureTypes": [
+            "recognition_failed",
+            "structure_missing",
+            "scale_unconfirmed"
+          ],
+          "walls": 0,
+          "spaces": 0,
+          "doors": 0,
+          "shafts": 0,
+          "elevators": 0,
+          "staircases": 0,
+          "labels": 0,
+          "overallConfidence": 0.12,
+          "preprocessingApplied": [
+            "denoise",
+            "contrast_clahe",
+            "resolution_scaling"
+          ],
+          "spaceMethod": "marker_watershed",
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "vector-3f-demo",
+      "fixture": "spikes/parser/samples/vector-3f-demo.svg",
+      "sha256": "1d3111be3b893f311984c7b99a833547cd70ea3454079e6402b925aa75978f67",
+      "status": "ok",
+      "failureType": null,
+      "failureTypes": [
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "ac50f616fe97463221594963a91b26f3409a0e83aa16a85bfaac4554bbb10962",
+      "sourceKind": "vector",
+      "floorCount": 1,
+      "floors": [
+        {
+          "id": "3F",
+          "name": "3F",
+          "level": 3,
+          "status": "ok",
+          "failureType": null,
+          "failureTypes": [
+            "scale_unconfirmed"
+          ],
+          "walls": 10,
+          "spaces": 6,
+          "doors": 2,
+          "shafts": 2,
+          "elevators": 2,
+          "staircases": 0,
+          "labels": 8,
+          "overallConfidence": 0.95,
+          "preprocessingApplied": [],
+          "spaceMethod": null,
+          "sourcePage": null
+        }
+      ]
+    },
+    {
+      "id": "multi-floor-two-page",
+      "fixture": "spikes/parser/samples/multi-floor-two-page.pdf",
+      "sha256": "0bfca6aaf80c90fcfe5dea26f32dcda8b6f0571fb01520dc71dafc9038a96d51",
+      "status": "points_missing",
+      "failureType": "points_missing",
+      "failureTypes": [
+        "points_missing",
+        "elevator_candidate_missing",
+        "scale_unconfirmed"
+      ],
+      "geometryHash": "82b9b2392627e0ef06b57ed55f0df626cffe7f7e6f9f342bb235b781c89e580a",
+      "sourceKind": "raster",
+      "floorCount": 2,
+      "floors": [
+        {
+          "id": "2F",
+          "name": "2F",
+          "level": 2,
+          "status": "points_missing",
+          "failureType": "points_missing",
+          "failureTypes": [
+            "points_missing",
+            "elevator_candidate_missing",
+            "scale_unconfirmed"
+          ],
+          "walls": 168,
+          "spaces": 8,
+          "doors": 0,
+          "shafts": 0,
+          "elevators": 0,
+          "staircases": 0,
+          "labels": 14,
+          "overallConfidence": 0.67,
+          "preprocessingApplied": [
+            "resolution_scaling"
+          ],
+          "spaceMethod": "marker_watershed",
+          "sourcePage": 1
+        },
+        {
+          "id": "2F-p2",
+          "name": "2F (page 2)",
+          "level": 3,
+          "status": "points_missing",
+          "failureType": "points_missing",
+          "failureTypes": [
+            "points_missing",
+            "elevator_candidate_missing",
+            "scale_unconfirmed"
+          ],
+          "walls": 492,
+          "spaces": 19,
+          "doors": 0,
+          "shafts": 0,
+          "elevators": 0,
+          "staircases": 0,
+          "labels": 40,
+          "overallConfidence": 0.67,
+          "preprocessingApplied": [
+            "resolution_scaling"
+          ],
+          "spaceMethod": "marker_watershed",
+          "sourcePage": 2
+        }
+      ]
+    }
+  ],
+  "legacyPhase0Comparison": [
+    {
+      "caseId": "3f-normal-duplicate",
+      "fixture": "spikes/parser/samples/12-3F-normal.png",
+      "phase0Baseline": {
+        "status": "ok",
+        "walls": 162,
+        "spaces": 6,
+        "elevatorCandidates": 2
+      },
+      "worker": {
+        "status": "ok",
+        "walls": 162,
+        "spaces": 6,
+        "elevatorCandidates": 2
+      },
+      "delta": {
+        "status": "ok",
+        "walls": 0,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "note": "Phase 0 raster-only evidence retained for comparison; the legacy fixed-sample Node adapter was not modified by the worker."
+    },
+    {
+      "caseId": "3f-missing-points",
+      "fixture": "spikes/parser/samples/12-3F-missing-points.png",
+      "phase0Baseline": {
+        "status": "points_missing",
+        "walls": 132,
+        "spaces": 6,
+        "elevatorCandidates": 0
+      },
+      "worker": {
+        "status": "points_missing",
+        "walls": 132,
+        "spaces": 6,
+        "elevatorCandidates": 0
+      },
+      "delta": {
+        "status": "points_missing",
+        "walls": 0,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "note": "Phase 0 raster-only evidence retained for comparison; the legacy fixed-sample Node adapter was not modified by the worker."
+    },
+    {
+      "caseId": "liwan-house",
+      "fixture": "spikes/parser/samples/liwan-house.png",
+      "phase0Baseline": {
+        "status": "points_missing",
+        "walls": 168,
+        "spaces": 8,
+        "elevatorCandidates": 0
+      },
+      "worker": {
+        "status": "points_missing",
+        "walls": 168,
+        "spaces": 8,
+        "elevatorCandidates": 0
+      },
+      "delta": {
+        "status": "points_missing",
+        "walls": 0,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "note": "Phase 0 raster-only evidence retained for comparison; the legacy fixed-sample Node adapter was not modified by the worker."
+    },
+    {
+      "caseId": "liwan-house-skew-lowres",
+      "fixture": "spikes/parser/samples/liwan-house-skew-lowres.png",
+      "phase0Baseline": {
+        "status": "points_missing",
+        "walls": 148,
+        "spaces": 8,
+        "elevatorCandidates": 0
+      },
+      "worker": {
+        "status": "points_missing",
+        "walls": 154,
+        "spaces": 8,
+        "elevatorCandidates": 0
+      },
+      "delta": {
+        "status": "points_missing",
+        "walls": 6,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "note": "Phase 0 raster-only evidence retained for comparison; the legacy fixed-sample Node adapter was not modified by the worker."
+    },
+    {
+      "caseId": "wh2-floor-plan",
+      "fixture": "spikes/parser/samples/wh2-floor-plan.png",
+      "phase0Baseline": {
+        "status": "points_missing",
+        "walls": 493,
+        "spaces": 19,
+        "elevatorCandidates": 0
+      },
+      "worker": {
+        "status": "points_missing",
+        "walls": 493,
+        "spaces": 19,
+        "elevatorCandidates": 0
+      },
+      "delta": {
+        "status": "points_missing",
+        "walls": 0,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "note": "Phase 0 raster-only evidence retained for comparison; the legacy fixed-sample Node adapter was not modified by the worker."
+    },
+    {
+      "caseId": "wh2-floor-plan-lowres",
+      "fixture": "spikes/parser/samples/wh2-floor-plan-lowres.png",
+      "phase0Baseline": {
+        "status": "points_missing",
+        "walls": 164,
+        "spaces": 19,
+        "elevatorCandidates": 0
+      },
+      "worker": {
+        "status": "points_missing",
+        "walls": 164,
+        "spaces": 19,
+        "elevatorCandidates": 0
+      },
+      "delta": {
+        "status": "points_missing",
+        "walls": 0,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "note": "Phase 0 raster-only evidence retained for comparison; the legacy fixed-sample Node adapter was not modified by the worker."
+    },
+    {
+      "caseId": "jewelers-building",
+      "fixture": "spikes/parser/samples/jewelers-building.png",
+      "phase0Baseline": {
+        "status": "needs_review",
+        "walls": 500,
+        "spaces": 3,
+        "elevatorCandidates": 4
+      },
+      "worker": {
+        "status": "needs_review",
+        "walls": 500,
+        "spaces": 3,
+        "elevatorCandidates": 4
+      },
+      "delta": {
+        "status": "needs_review",
+        "walls": 0,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "note": "Phase 0 raster-only evidence retained for comparison; the legacy fixed-sample Node adapter was not modified by the worker."
+    },
+    {
+      "caseId": "jewelers-building-lowcontrast",
+      "fixture": "spikes/parser/samples/jewelers-building-lowcontrast.png",
+      "phase0Baseline": {
+        "status": "needs_review",
+        "walls": 500,
+        "spaces": 3,
+        "elevatorCandidates": 4
+      },
+      "worker": {
+        "status": "needs_review",
+        "walls": 499,
+        "spaces": 3,
+        "elevatorCandidates": 4
+      },
+      "delta": {
+        "status": "needs_review",
+        "walls": -1,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "note": "Phase 0 raster-only evidence retained for comparison; the legacy fixed-sample Node adapter was not modified by the worker."
+    },
+    {
+      "caseId": "floor-plan-5",
+      "fixture": "spikes/parser/samples/floor-plan-5.png",
+      "phase0Baseline": {
+        "status": "points_missing",
+        "walls": 468,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "worker": {
+        "status": "points_missing",
+        "walls": 468,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "delta": {
+        "status": "points_missing",
+        "walls": 0,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "note": "Phase 0 raster-only evidence retained for comparison; the legacy fixed-sample Node adapter was not modified by the worker."
+    },
+    {
+      "caseId": "floor-plan-5-no-legend",
+      "fixture": "spikes/parser/samples/floor-plan-5-no-legend.png",
+      "phase0Baseline": {
+        "status": "points_missing",
+        "walls": 301,
+        "spaces": 2,
+        "elevatorCandidates": 0
+      },
+      "worker": {
+        "status": "points_missing",
+        "walls": 301,
+        "spaces": 2,
+        "elevatorCandidates": 0
+      },
+      "delta": {
+        "status": "points_missing",
+        "walls": 0,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "note": "Phase 0 raster-only evidence retained for comparison; the legacy fixed-sample Node adapter was not modified by the worker."
+    },
+    {
+      "caseId": "not-a-floorplan-ui",
+      "fixture": "spikes/parser/samples/not-a-floorplan-ui.png",
+      "phase0Baseline": {
+        "status": "needs_review",
+        "walls": 367,
+        "spaces": 3,
+        "elevatorCandidates": 3
+      },
+      "worker": {
+        "status": "needs_review",
+        "walls": 367,
+        "spaces": 3,
+        "elevatorCandidates": 3
+      },
+      "delta": {
+        "status": "needs_review",
+        "walls": 0,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "note": "Phase 0 raster-only evidence retained for comparison; the legacy fixed-sample Node adapter was not modified by the worker."
+    },
+    {
+      "caseId": "invalid-noise",
+      "fixture": "spikes/parser/samples/invalid-noise.png",
+      "phase0Baseline": {
+        "status": "recognition_failed",
+        "walls": 0,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "worker": {
+        "status": "recognition_failed",
+        "walls": 0,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "delta": {
+        "status": "recognition_failed",
+        "walls": 0,
+        "spaces": 0,
+        "elevatorCandidates": 0
+      },
+      "note": "Phase 0 raster-only evidence retained for comparison; the legacy fixed-sample Node adapter was not modified by the worker."
+    }
+  ],
+  "notes": [
+    "Golden cases are matched by SHA-256 of input bytes; file names are metadata only.",
+    "The legacy fixed-sample Node adapter was not modified by this worker.",
+    "Raster geometry, rooms and lift/stair candidates are automatic drafts and require human review.",
+    "Passing individual checks are summarized by totalChecks/passed; pass --full-checks to include every check in the report."
+  ]
+}

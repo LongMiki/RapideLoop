@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "0.1.0",
+  "parser": {
+    "id": "rl-floorplan-cv",
+    "version": "0.1.0"
+  },
+  "source": {
+    "fileName": "invalid-noise.png",
+    "mimeType": "image/png",
+    "sha256": "24f9e71d4754647e26b7723edf2527ee4af7b2f893625fdfba0f8b4273f04d18",
+    "widthPx": 620,
+    "heightPx": 420,
+    "kind": "raster",
+    "targetBuildingId": "12",
+    "targetFloorId": "1F"
+  },
+  "status": "recognition_failed",
+  "floorDrafts": [
+    {
+      "id": "1F",
+      "name": "1F",
+      "level": 1,
+      "coordinateSystem": {
+        "normalized": {
+          "origin": "top-left",
+          "uAxis": "right",
+          "vAxis": "down",
+          "uRange": [
+            0,
+            1
+          ],
+          "vRange": [
+            0,
+            1
+          ]
+        },
+        "source": {
+          "widthPx": 620,
+          "heightPx": 420,
+          "fileName": "invalid-noise.png"
+        },
+        "metric": {
+          "scaleKnown": false,
+          "floorElevationMeters": 0.0,
+          "floorToFloorMeters": 3.2,
+          "wallHeightMeters": 3.0,
+          "slabThicknessMeters": 0.18,
+          "doorHeightMeters": 2.2,
+          "shaftHeightMeters": 3.2
+        }
+      },
+      "footprint": null,
+      "walls": [],
+      "spaces": [],
+      "doors": [],
+      "shafts": [],
+      "elevators": [],
+      "staircases": [],
+      "labels": [],
+      "recognition": {
+        "overallConfidence": 0.12,
+        "warnings": [
+          {
+            "code": "NO_SCALE",
+            "message": "未检测到可靠比例/尺寸链，导出的米制尺寸为演示默认值，已在坐标系统中标记 scaleKnown=false。",
+            "severity": "warn",
+            "confidence": 0.3
+          },
+          {
+            "code": "LOW_RESOLUTION",
+            "message": "图像短边低于 600px，文字和小符号可能不可靠。",
+            "severity": "warn",
+            "confidence": 0.25
+          },
+          {
+            "code": "ROOM_UNRESOLVED",
+            "message": "无法建立可靠房间区域；仅保留墙线、标签和候选点位。",
+            "severity": "warn",
+            "confidence": 0.3
+          },
+          {
+            "code": "PARSER_FALLBACK_MANUAL",
+            "message": "未找到电梯/梯门候选；请人工标记或上传带图例的图纸。",
+            "severity": "warn",
+            "confidence": 0.3
+          },
+          {
+            "code": "TEXT_UNREADABLE",
+            "message": "未识别到文字标签，房间语义和电梯命名不可用。",
+            "severity": "warn",
+            "confidence": 0.2
+          },
+          {
+            "code": "PARSER_FALLBACK_MANUAL",
+            "message": "本轮为自动识别草稿；墙体、房间和电梯候选均需在校对界面确认，不能直接发布。",
+            "severity": "info",
+            "confidence": 0.5
+          }
+        ]
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "code": "NO_SCALE",
+      "message": "未检测到可靠比例/尺寸链，导出的米制尺寸为演示默认值，已在坐标系统中标记 scaleKnown=false。",
+      "severity": "warn",
+      "confidence": 0.3
+    },
+    {
+      "code": "LOW_RESOLUTION",
+      "message": "图像短边低于 600px，文字和小符号可能不可靠。",
+      "severity": "warn",
+      "confidence": 0.25
+    },
+    {
+      "code": "ROOM_UNRESOLVED",
+      "message": "无法建立可靠房间区域；仅保留墙线、标签和候选点位。",
+      "severity": "warn",
+      "confidence": 0.3
+    },
+    {
+      "code": "PARSER_FALLBACK_MANUAL",
+      "message": "未找到电梯/梯门候选；请人工标记或上传带图例的图纸。",
+      "severity": "warn",
+      "confidence": 0.3
+    },
+    {
+      "code": "TEXT_UNREADABLE",
+      "message": "未识别到文字标签，房间语义和电梯命名不可用。",
+      "severity": "warn",
+      "confidence": 0.2
+    },
+    {
+      "code": "PARSER_FALLBACK_MANUAL",
+      "message": "本轮为自动识别草稿；墙体、房间和电梯候选均需在校对界面确认，不能直接发布。",
+      "severity": "info",
+      "confidence": 0.5
+    }
+  ]
+}

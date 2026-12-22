@@ -1,0 +1,37 @@
+{
+  "fileName": "wh2-floor-plan.png",
+  "durationSeconds": 2.011,
+  "dimensions": [
+    975,
+    638
+  ],
+  "sourceKind": "raster",
+  "ocrCount": 40,
+  "wallCount": 493,
+  "spaceCount": 19,
+  "spaceMethod": "marker_watershed",
+  "labelsKeptAsRoomSeeds": [
+    "COSMETOLOGY ROOM",
+    "HALL",
+    "QUEEN'S SITTING",
+    "QUEEN'S BEDROOM",
+    "PRESIDENT'S DINING ROOM",
+    "KITCHEN",
+    "BEDROOM",
+    "BEDROOM",
+    "CENTERHALL",
+    "SITTINGHALL",
+    "SITTING HALL",
+    "LANDING",
+    "PRESIDENTS BEDROOM",
+    "PRIVATE SITTING ROOM",
+    "LINCOLN BEDROOM",
+    "TREATY ROOM",
+    "YELLOW OVAL ROOM",
+    "LINCOLN SITTING",
+    "DRESSING ROOM"
+  ],
+  "elevatorCandidates": [],
+  "status": "points_missing",
+  "overallConfidence": 0.67
+}

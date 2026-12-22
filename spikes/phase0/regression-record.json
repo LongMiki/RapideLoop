@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-12-22",
+  "scope": "RapideLoop Phase 0 baseline and previous regression record",
+  "phase0CodeImpact": {
+    "changedAppRuntime": false,
+    "note": "Phase 0 added only docs, shared contracts/tokens and spikes (parser/plan3d/baseline). Existing output/S3 application code was not edited in this phase."
+  },
+  "currentBaseline": {
+    "report": "spikes/phase0/evidence/baseline-2026-12-22T04-38-20-271Z/report.json",
+    "browser": "160.0.4443.27",
+    "viewport": "1440x810",
+    "load": {
+      "monitorReadyMs": 108,
+      "domContentLoadedMs": 18.7,
+      "loadEventMs": 38.1
+    },
+    "routeSwitchMs": {
+      "devices": 268.7,
+      "logs": 215.1,
+      "analysis": 205.2,
+      "permissions": 38.2,
+      "settings": 27.7,
+      "monitor": 23.0
+    },
+    "mapInteractions": {
+      "switchFloorTo2F": 20.8,
+      "planStereo": 22.8,
+      "queueSelectEL1207": 130.6
+    },
+    "fullPageRootReplaced": true,
+    "fullRenderOperations": [
+      "theme switch",
+      "floor switch",
+      "plan/stereo toggle",
+      "queue/alarm selection",
+      "clear detail card",
+      "demo role switch and map-import role switch",
+      "config save/cancel/retry",
+      "route entry",
+      "search result click opens a panel only"
+    ],
+    "search": {
+      "query": "EL-1207",
+      "panelTitle": "07 号客梯",
+      "panelOpen": true,
+      "floor": "概览",
+      "selected": null,
+      "mapPinPressed": 0,
+      "searchResultFocusesMap": false
+    },
+    "longTasks": [],
+    "pageErrors": []
+  },
+  "previousFunctionalRegressionEvidence": [
+    {
+      "name": "map import / approval / publish / version / idempotency / export",
+      "report": "output/S3/evidence/map-import-2026-12-22T03-28-57-556Z/report.json",
+      "apiAssertions": 11,
+      "browserAssertions": 13,
+      "screenshots": 17,
+      "errors": 0,
+      "result": "passed"
+    },
+    {
+      "name": "roles / config audit / drill / restart recovery",
+      "report": "output/S3/evidence/governance-2026-12-22T03-29-16-798Z/report.json",
+      "apiAssertions": 9,
+      "browserAssertions": 6,
+      "screenshots": 11,
+      "errors": 0,
+      "result": "passed"
+    },
+    {
+      "name": "data/admin loading, empty, error and retry states",
+      "report": "output/S3/evidence/data-admin-2026-12-22T03-28-51-729Z/report.json",
+      "unitAssertions": 4,
+      "browserAssertions": 11,
+      "screenshots": 12,
+      "errors": 0,
+      "result": "passed"
+    },
+    {
+      "name": "product shell visual, accessibility and route context",
+      "report": "output/S3/evidence/product-shell/report.json",
+      "browserAssertionGroups": 6,
+      "screenshots": 24,
+      "errors": 0,
+      "result": "passed"
+    }
+  ],
+  "findingsForRebuild": [
+    "Every floor switch, plan/stereo switch and queue selection replaces the #app root (full-page redraw). This validates the decision to rebuild the shell rather than continue patching render().",
+    "The current 'stereo' control is a surface-level shortcut: there is no geometric 3D rotation, pan or zoom.",
+    "Search for EL-1207 opens a summary panel but does not focus the map, does not select a target, and leaves the floor at 概览. Search and queue therefore have inconsistent focus behavior.",
+    "The current map import parser returns recognition failures from filenames. 12-3F-normal.png and 12-3F-recognition-failed.png are byte-identical, so that result was not content-based.",
+    "No CPU-throttled run was performed in this baseline; long-task observations are from an unthrottled local run.",
+    "Existing API/guard/browser regressions pass and remain the compatibility baseline for the new frontend."
+  ],
+  "note": "The two Phase 0 technical validations are separate from these application regressions; they are recorded in the Phase 0 report and in their own evidence folders."
+}

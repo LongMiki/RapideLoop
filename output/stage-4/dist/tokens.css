@@ -1,0 +1,11 @@
+:root {
+/* Primitive → semantic → component; mirrors Figma variable collections. */
+--purple-50:#f3f0ff;--purple-100:#e6e0fa;--purple-500:#7864d7;--purple-600:#6554c0;--purple-700:#5343a9;
+--gray-0:#fff;--gray-25:#fcfcfe;--gray-50:#f6f7fb;--gray-100:#eff0f5;--gray-200:#e4e6ee;--gray-400:#979eaf;--gray-600:#657084;--gray-900:#20283b;
+--color-brand:var(--purple-600);--color-brand-hover:var(--purple-700);--color-brand-subtle:var(--purple-50);--color-canvas:var(--gray-50);--color-surface:var(--gray-0);--color-text:var(--gray-900);--color-text-secondary:var(--gray-600);--color-border:var(--gray-200);
+--color-danger:#c63e53;--color-danger-bg:#fff0f2;--color-success:#21866c;--color-success-bg:#edf8f3;--color-warning:#986c17;--color-warning-bg:#fff7e7;--color-info:#396bb3;--color-info-bg:#edf3ff;
+--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:20px;--space-6:24px;--space-8:32px;--space-10:40px;--space-12:48px;
+--font-family:'Source Han Sans SC','Microsoft YaHei','PingFang SC',system-ui,sans-serif;--text-xs:12px;--text-sm:13px;--text-base:14px;--text-lg:16px;--text-xl:20px;--text-2xl:24px;--text-3xl:32px;--line-height:1.6;
+--radius-sm:6px;--radius-md:8px;--radius-lg:12px;--radius-xl:16px;--shadow-panel:0 4px 24px #25234e08;--shadow-popover:0 12px 48px #25234e1f;--focus-ring:0 0 0 3px #6554c038;
+--control-height:40px;--control-height-sm:32px;--button-radius:var(--radius-md);--panel-padding:var(--space-6);--motion-fast:140ms;--motion-normal:220ms;
+}

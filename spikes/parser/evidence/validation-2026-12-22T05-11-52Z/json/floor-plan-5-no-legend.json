@@ -1,0 +1,7869 @@
+{
+  "schemaVersion": "0.1.0",
+  "parser": {
+    "id": "rl-floorplan-cv",
+    "version": "0.1.0"
+  },
+  "source": {
+    "fileName": "floor-plan-5-no-legend.png",
+    "mimeType": "image/png",
+    "sha256": "f82711a08a1c080583e3b4a14ce62504a8514af4179b01c8b0befe2b38d2a0b5",
+    "widthPx": 840,
+    "heightPx": 534,
+    "kind": "scan",
+    "targetBuildingId": "12",
+    "targetFloorId": "3F"
+  },
+  "status": "points_missing",
+  "floorDrafts": [
+    {
+      "id": "3F",
+      "name": "3F",
+      "level": 3,
+      "coordinateSystem": {
+        "normalized": {
+          "origin": "top-left",
+          "uAxis": "right",
+          "vAxis": "down",
+          "uRange": [
+            0,
+            1
+          ],
+          "vRange": [
+            0,
+            1
+          ]
+        },
+        "source": {
+          "widthPx": 840,
+          "heightPx": 534,
+          "fileName": "floor-plan-5-no-legend.png"
+        },
+        "metric": {
+          "scaleKnown": false,
+          "floorElevationMeters": 0.0,
+          "floorToFloorMeters": 3.2,
+          "wallHeightMeters": 3.0,
+          "slabThicknessMeters": 0.18,
+          "doorHeightMeters": 2.2,
+          "shaftHeightMeters": 3.2
+        }
+      },
+      "footprint": {
+        "polygon": [
+          [
+            0.971429,
+            0.222846
+          ],
+          [
+            0.890476,
+            0.138577
+          ],
+          [
+            0.166667,
+            0.249064
+          ],
+          [
+            0.057143,
+            0.344569
+          ],
+          [
+            0.067857,
+            0.790262
+          ],
+          [
+            0.29881,
+            0.872659
+          ],
+          [
+            0.841667,
+            0.889513
+          ],
+          [
+            0.985714,
+            0.853933
+          ],
+          [
+            0.979762,
+            0.430712
+          ]
+        ],
+        "confidence": 0.4,
+        "source": "raster"
+      },
+      "walls": [
+        {
+          "id": "wall-1",
+          "kind": "interior",
+          "points": [
+            [
+              0.387649,
+              0.660497
+            ],
+            [
+              0.747768,
+              0.660473
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.3876,
+            "v0": 0.6605,
+            "u1": 0.7478,
+            "v1": 0.6605
+          }
+        },
+        {
+          "id": "wall-2",
+          "kind": "interior",
+          "points": [
+            [
+              0.747768,
+              0.664838
+            ],
+            [
+              0.393601,
+              0.664868
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.3936,
+            "v0": 0.6648,
+            "u1": 0.7478,
+            "v1": 0.6649
+          }
+        },
+        {
+          "id": "wall-3",
+          "kind": "exterior",
+          "points": [
+            [
+              0.985398,
+              0.846233
+            ],
+            [
+              0.974443,
+              0.352186
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.9744,
+            "v0": 0.3522,
+            "u1": 0.9854,
+            "v1": 0.8462
+          }
+        },
+        {
+          "id": "wall-4",
+          "kind": "exterior",
+          "points": [
+            [
+              0.979097,
+              0.401417
+            ],
+            [
+              0.988422,
+              0.850987
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.9791,
+            "v0": 0.4014,
+            "u1": 0.9884,
+            "v1": 0.851
+          }
+        },
+        {
+          "id": "wall-5",
+          "kind": "exterior",
+          "points": [
+            [
+              0.062045,
+              0.352194
+            ],
+            [
+              0.070776,
+              0.7361
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.062,
+            "v0": 0.3522,
+            "u1": 0.0708,
+            "v1": 0.7361
+          }
+        },
+        {
+          "id": "wall-6",
+          "kind": "interior",
+          "points": [
+            [
+              0.40866,
+              0.298236
+            ],
+            [
+              0.167383,
+              0.256723
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.1674,
+            "v0": 0.2567,
+            "u1": 0.4087,
+            "v1": 0.2982
+          }
+        },
+        {
+          "id": "wall-7",
+          "kind": "interior",
+          "points": [
+            [
+              0.731323,
+              0.416423
+            ],
+            [
+              0.499075,
+              0.447234
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.4991,
+            "v0": 0.4164,
+            "u1": 0.7313,
+            "v1": 0.4472
+          }
+        },
+        {
+          "id": "wall-8",
+          "kind": "interior",
+          "points": [
+            [
+              0.502248,
+              0.441543
+            ],
+            [
+              0.722546,
+              0.412223
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.5022,
+            "v0": 0.4122,
+            "u1": 0.7225,
+            "v1": 0.4415
+          }
+        },
+        {
+          "id": "wall-9",
+          "kind": "exterior",
+          "points": [
+            [
+              0.283768,
+              0.872403
+            ],
+            [
+              0.069214,
+              0.792253
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.0692,
+            "v0": 0.7923,
+            "u1": 0.2838,
+            "v1": 0.8724
+          }
+        },
+        {
+          "id": "wall-10",
+          "kind": "exterior",
+          "points": [
+            [
+              0.070665,
+              0.787815
+            ],
+            [
+              0.277461,
+              0.865388
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.0707,
+            "v0": 0.7878,
+            "u1": 0.2775,
+            "v1": 0.8654
+          }
+        },
+        {
+          "id": "wall-11",
+          "kind": "interior",
+          "points": [
+            [
+              0.09115,
+              0.749525
+            ],
+            [
+              0.284544,
+              0.857459
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.0911,
+            "v0": 0.7495,
+            "u1": 0.2845,
+            "v1": 0.8575
+          }
+        },
+        {
+          "id": "wall-12",
+          "kind": "exterior",
+          "points": [
+            [
+              0.601954,
+              0.883075
+            ],
+            [
+              0.401021,
+              0.879777
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.401,
+            "v0": 0.8798,
+            "u1": 0.602,
+            "v1": 0.8831
+          }
+        },
+        {
+          "id": "wall-13",
+          "kind": "interior",
+          "points": [
+            [
+              0.24916,
+              0.849177
+            ],
+            [
+              0.075401,
+              0.783692
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.0754,
+            "v0": 0.7837,
+            "u1": 0.2492,
+            "v1": 0.8492
+          }
+        },
+        {
+          "id": "wall-14",
+          "kind": "interior",
+          "points": [
+            [
+              0.237423,
+              0.262311
+            ],
+            [
+              0.408467,
+              0.291653
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.2374,
+            "v0": 0.2623,
+            "u1": 0.4085,
+            "v1": 0.2917
+          }
+        },
+        {
+          "id": "wall-15",
+          "kind": "interior",
+          "points": [
+            [
+              0.249201,
+              0.844112
+            ],
+            [
+              0.088941,
+              0.755472
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.0889,
+            "v0": 0.7555,
+            "u1": 0.2492,
+            "v1": 0.8441
+          }
+        },
+        {
+          "id": "wall-16",
+          "kind": "interior",
+          "points": [
+            [
+              0.078249,
+              0.779854
+            ],
+            [
+              0.240353,
+              0.84136
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.0782,
+            "v0": 0.7799,
+            "u1": 0.2404,
+            "v1": 0.8414
+          }
+        },
+        {
+          "id": "wall-17",
+          "kind": "interior",
+          "points": [
+            [
+              0.917411,
+              0.681832
+            ],
+            [
+              0.752232,
+              0.681725
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.7522,
+            "v0": 0.6817,
+            "u1": 0.9174,
+            "v1": 0.6818
+          }
+        },
+        {
+          "id": "wall-18",
+          "kind": "interior",
+          "points": [
+            [
+              0.749533,
+              0.66128
+            ],
+            [
+              0.749751,
+              0.401449
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.7495,
+            "v0": 0.4014,
+            "u1": 0.7498,
+            "v1": 0.6613
+          }
+        },
+        {
+          "id": "wall-19",
+          "kind": "interior",
+          "points": [
+            [
+              0.750337,
+              0.271676
+            ],
+            [
+              0.88781,
+              0.137348
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.7503,
+            "v0": 0.1373,
+            "u1": 0.8878,
+            "v1": 0.2717
+          }
+        },
+        {
+          "id": "wall-20",
+          "kind": "interior",
+          "points": [
+            [
+              0.60354,
+              0.877489
+            ],
+            [
+              0.759206,
+              0.824112
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.6035,
+            "v0": 0.8241,
+            "u1": 0.7592,
+            "v1": 0.8775
+          }
+        },
+        {
+          "id": "wall-21",
+          "kind": "interior",
+          "points": [
+            [
+              0.756707,
+              0.829901
+            ],
+            [
+              0.603274,
+              0.882587
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.6033,
+            "v0": 0.8299,
+            "u1": 0.7567,
+            "v1": 0.8826
+          }
+        },
+        {
+          "id": "wall-22",
+          "kind": "interior",
+          "points": [
+            [
+              0.31836,
+              0.502018
+            ],
+            [
+              0.33184,
+              0.747793
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.3184,
+            "v0": 0.502,
+            "u1": 0.3318,
+            "v1": 0.7478
+          }
+        },
+        {
+          "id": "wall-23",
+          "kind": "interior",
+          "points": [
+            [
+              0.88639,
+              0.14454
+            ],
+            [
+              0.753482,
+              0.274443
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.7535,
+            "v0": 0.1445,
+            "u1": 0.8864,
+            "v1": 0.2744
+          }
+        },
+        {
+          "id": "wall-24",
+          "kind": "exterior",
+          "points": [
+            [
+              0.986002,
+              0.854673
+            ],
+            [
+              0.839902,
+              0.889349
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.8399,
+            "v0": 0.8547,
+            "u1": 0.986,
+            "v1": 0.8893
+          }
+        },
+        {
+          "id": "wall-25",
+          "kind": "exterior",
+          "points": [
+            [
+              0.840088,
+              0.884273
+            ],
+            [
+              0.984314,
+              0.850247
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.8401,
+            "v0": 0.8502,
+            "u1": 0.9843,
+            "v1": 0.8843
+          }
+        },
+        {
+          "id": "wall-26",
+          "kind": "interior",
+          "points": [
+            [
+              0.550232,
+              0.242371
+            ],
+            [
+              0.408645,
+              0.297157
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.4086,
+            "v0": 0.2424,
+            "u1": 0.5502,
+            "v1": 0.2972
+          }
+        },
+        {
+          "id": "wall-27",
+          "kind": "interior",
+          "points": [
+            [
+              0.127027,
+              0.392995
+            ],
+            [
+              0.250652,
+              0.376357
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.127,
+            "v0": 0.3764,
+            "u1": 0.2507,
+            "v1": 0.393
+          }
+        },
+        {
+          "id": "wall-28",
+          "kind": "exterior",
+          "points": [
+            [
+              0.166681,
+              0.258503
+            ],
+            [
+              0.063181,
+              0.34743
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.0632,
+            "v0": 0.2585,
+            "u1": 0.1667,
+            "v1": 0.3474
+          }
+        },
+        {
+          "id": "wall-29",
+          "kind": "interior",
+          "points": [
+            [
+              0.436423,
+              0.279953
+            ],
+            [
+              0.547126,
+              0.236848
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.4364,
+            "v0": 0.2368,
+            "u1": 0.5471,
+            "v1": 0.28
+          }
+        },
+        {
+          "id": "wall-30",
+          "kind": "exterior",
+          "points": [
+            [
+              0.888643,
+              0.138121
+            ],
+            [
+              0.972139,
+              0.224343
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.8886,
+            "v0": 0.1381,
+            "u1": 0.9721,
+            "v1": 0.2243
+          }
+        },
+        {
+          "id": "wall-31",
+          "kind": "interior",
+          "points": [
+            [
+              0.410314,
+              0.46356
+            ],
+            [
+              0.321039,
+              0.524459
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.321,
+            "v0": 0.4636,
+            "u1": 0.4103,
+            "v1": 0.5245
+          }
+        },
+        {
+          "id": "wall-32",
+          "kind": "exterior",
+          "points": [
+            [
+              0.966921,
+              0.224923
+            ],
+            [
+              0.887228,
+              0.142627
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.8872,
+            "v0": 0.1426,
+            "u1": 0.9669,
+            "v1": 0.2249
+          }
+        },
+        {
+          "id": "wall-33",
+          "kind": "interior",
+          "points": [
+            [
+              0.757892,
+              0.823757
+            ],
+            [
+              0.84126,
+              0.886844
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.7579,
+            "v0": 0.8238,
+            "u1": 0.8413,
+            "v1": 0.8868
+          }
+        },
+        {
+          "id": "wall-34",
+          "kind": "interior",
+          "points": [
+            [
+              0.838668,
+              0.890269
+            ],
+            [
+              0.758237,
+              0.829648
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.7582,
+            "v0": 0.8296,
+            "u1": 0.8387,
+            "v1": 0.8903
+          }
+        },
+        {
+          "id": "wall-35",
+          "kind": "interior",
+          "points": [
+            [
+              0.883118,
+              0.286471
+            ],
+            [
+              0.800194,
+              0.335018
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.8002,
+            "v0": 0.2865,
+            "u1": 0.8831,
+            "v1": 0.335
+          }
+        },
+        {
+          "id": "wall-36",
+          "kind": "interior",
+          "points": [
+            [
+              0.921069,
+              0.539539
+            ],
+            [
+              0.919606,
+              0.677687
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.9196,
+            "v0": 0.5395,
+            "u1": 0.9211,
+            "v1": 0.6777
+          }
+        },
+        {
+          "id": "wall-37",
+          "kind": "interior",
+          "points": [
+            [
+              0.80326,
+              0.326044
+            ],
+            [
+              0.884938,
+              0.278518
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.8033,
+            "v0": 0.2785,
+            "u1": 0.8849,
+            "v1": 0.326
+          }
+        },
+        {
+          "id": "wall-38",
+          "kind": "interior",
+          "points": [
+            [
+              0.328247,
+              0.740854
+            ],
+            [
+              0.320875,
+              0.605077
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.3209,
+            "v0": 0.6051,
+            "u1": 0.3282,
+            "v1": 0.7409
+          }
+        },
+        {
+          "id": "wall-39",
+          "kind": "interior",
+          "points": [
+            [
+              0.841518,
+              0.510649
+            ],
+            [
+              0.755208,
+              0.510658
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.7552,
+            "v0": 0.5106,
+            "u1": 0.8415,
+            "v1": 0.5107
+          }
+        },
+        {
+          "id": "wall-40",
+          "kind": "interior",
+          "points": [
+            [
+              0.320819,
+              0.518982
+            ],
+            [
+              0.396683,
+              0.46738
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.3208,
+            "v0": 0.4674,
+            "u1": 0.3967,
+            "v1": 0.519
+          }
+        },
+        {
+          "id": "wall-41",
+          "kind": "interior",
+          "points": [
+            [
+              0.414511,
+              0.45208
+            ],
+            [
+              0.494937,
+              0.441697
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.4145,
+            "v0": 0.4417,
+            "u1": 0.4949,
+            "v1": 0.4521
+          }
+        },
+        {
+          "id": "wall-42",
+          "kind": "interior",
+          "points": [
+            [
+              0.496261,
+              0.480674
+            ],
+            [
+              0.41582,
+              0.49071
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.4158,
+            "v0": 0.4807,
+            "u1": 0.4963,
+            "v1": 0.4907
+          }
+        },
+        {
+          "id": "wall-43",
+          "kind": "interior",
+          "points": [
+            [
+              0.913162,
+              0.408353
+            ],
+            [
+              0.88614,
+              0.289103
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.8861,
+            "v0": 0.2891,
+            "u1": 0.9132,
+            "v1": 0.4084
+          }
+        },
+        {
+          "id": "wall-44",
+          "kind": "interior",
+          "points": [
+            [
+              0.835565,
+              0.676876
+            ],
+            [
+              0.915923,
+              0.676873
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.8356,
+            "v0": 0.6769,
+            "u1": 0.9159,
+            "v1": 0.6769
+          }
+        },
+        {
+          "id": "wall-45",
+          "kind": "interior",
+          "points": [
+            [
+              0.320683,
+              0.602762
+            ],
+            [
+              0.314348,
+              0.478935
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.3143,
+            "v0": 0.4789,
+            "u1": 0.3207,
+            "v1": 0.6028
+          }
+        },
+        {
+          "id": "wall-46",
+          "kind": "interior",
+          "points": [
+            [
+              0.691871,
+              0.368788
+            ],
+            [
+              0.685511,
+              0.246734
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.6855,
+            "v0": 0.2467,
+            "u1": 0.6919,
+            "v1": 0.3688
+          }
+        },
+        {
+          "id": "wall-47",
+          "kind": "exterior",
+          "points": [
+            [
+              0.973305,
+              0.350019
+            ],
+            [
+              0.968348,
+              0.228046
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.78,
+          "sourceBounds": {
+            "u0": 0.9683,
+            "v0": 0.228,
+            "u1": 0.9733,
+            "v1": 0.35
+          }
+        },
+        {
+          "id": "wall-48",
+          "kind": "exterior",
+          "points": [
+            [
+              0.971374,
+              0.22585
+            ],
+            [
+              0.976166,
+              0.343008
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.779,
+          "sourceBounds": {
+            "u0": 0.9714,
+            "v0": 0.2258,
+            "u1": 0.9762,
+            "v1": 0.343
+          }
+        },
+        {
+          "id": "wall-49",
+          "kind": "interior",
+          "points": [
+            [
+              0.755208,
+              0.677017
+            ],
+            [
+              0.829615,
+              0.676791
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.778,
+          "sourceBounds": {
+            "u0": 0.7552,
+            "v0": 0.6768,
+            "u1": 0.8296,
+            "v1": 0.677
+          }
+        },
+        {
+          "id": "wall-50",
+          "kind": "interior",
+          "points": [
+            [
+              0.887966,
+              0.280412
+            ],
+            [
+              0.913355,
+              0.388036
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.772,
+          "sourceBounds": {
+            "u0": 0.888,
+            "v0": 0.2804,
+            "u1": 0.9134,
+            "v1": 0.388
+          }
+        },
+        {
+          "id": "wall-51",
+          "kind": "interior",
+          "points": [
+            [
+              0.917404,
+              0.584
+            ],
+            [
+              0.844483,
+              0.584489
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.772,
+          "sourceBounds": {
+            "u0": 0.8445,
+            "v0": 0.584,
+            "u1": 0.9174,
+            "v1": 0.5845
+          }
+        },
+        {
+          "id": "wall-52",
+          "kind": "interior",
+          "points": [
+            [
+              0.615271,
+              0.224351
+            ],
+            [
+              0.686814,
+              0.236763
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.768,
+          "sourceBounds": {
+            "u0": 0.6153,
+            "v0": 0.2244,
+            "u1": 0.6868,
+            "v1": 0.2368
+          }
+        },
+        {
+          "id": "wall-53",
+          "kind": "interior",
+          "points": [
+            [
+              0.128588,
+              0.513828
+            ],
+            [
+              0.122636,
+              0.401274
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.767,
+          "sourceBounds": {
+            "u0": 0.1226,
+            "v0": 0.4013,
+            "u1": 0.1286,
+            "v1": 0.5138
+          }
+        },
+        {
+          "id": "wall-54",
+          "kind": "interior",
+          "points": [
+            [
+              0.581218,
+              0.295989
+            ],
+            [
+              0.65265,
+              0.286702
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.767,
+          "sourceBounds": {
+            "u0": 0.5812,
+            "v0": 0.2867,
+            "u1": 0.6527,
+            "v1": 0.296
+          }
+        },
+        {
+          "id": "wall-55",
+          "kind": "interior",
+          "points": [
+            [
+              0.915923,
+              0.604316
+            ],
+            [
+              0.844493,
+              0.604169
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.766,
+          "sourceBounds": {
+            "u0": 0.8445,
+            "v0": 0.6042,
+            "u1": 0.9159,
+            "v1": 0.6043
+          }
+        },
+        {
+          "id": "wall-56",
+          "kind": "interior",
+          "points": [
+            [
+              0.84747,
+              0.578898
+            ],
+            [
+              0.917412,
+              0.578771
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.76,
+          "sourceBounds": {
+            "u0": 0.8475,
+            "v0": 0.5788,
+            "u1": 0.9174,
+            "v1": 0.5789
+          }
+        },
+        {
+          "id": "wall-57",
+          "kind": "interior",
+          "points": [
+            [
+              0.168811,
+              0.250595
+            ],
+            [
+              0.237277,
+              0.262089
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.755,
+          "sourceBounds": {
+            "u0": 0.1688,
+            "v0": 0.2506,
+            "u1": 0.2373,
+            "v1": 0.2621
+          }
+        },
+        {
+          "id": "wall-58",
+          "kind": "interior",
+          "points": [
+            [
+              0.484419,
+              0.392935
+            ],
+            [
+              0.41594,
+              0.40178
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.755,
+          "sourceBounds": {
+            "u0": 0.4159,
+            "v0": 0.3929,
+            "u1": 0.4844,
+            "v1": 0.4018
+          }
+        },
+        {
+          "id": "wall-59",
+          "kind": "interior",
+          "points": [
+            [
+              0.823661,
+              0.604505
+            ],
+            [
+              0.755208,
+              0.604488
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.754,
+          "sourceBounds": {
+            "u0": 0.7552,
+            "v0": 0.6045,
+            "u1": 0.8237,
+            "v1": 0.6045
+          }
+        },
+        {
+          "id": "wall-60",
+          "kind": "exterior",
+          "points": [
+            [
+              0.43824,
+              0.875745
+            ],
+            [
+              0.50521,
+              0.876246
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.748,
+          "sourceBounds": {
+            "u0": 0.4382,
+            "v0": 0.8757,
+            "u1": 0.5052,
+            "v1": 0.8762
+          }
+        },
+        {
+          "id": "wall-61",
+          "kind": "interior",
+          "points": [
+            [
+              0.85857,
+              0.401446
+            ],
+            [
+              0.858263,
+              0.506791
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.748,
+          "sourceBounds": {
+            "u0": 0.8583,
+            "v0": 0.4014,
+            "u1": 0.8586,
+            "v1": 0.5068
+          }
+        },
+        {
+          "id": "wall-62",
+          "kind": "interior",
+          "points": [
+            [
+              0.889024,
+              0.401452
+            ],
+            [
+              0.889188,
+              0.506794
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.748,
+          "sourceBounds": {
+            "u0": 0.889,
+            "v0": 0.4015,
+            "u1": 0.8892,
+            "v1": 0.5068
+          }
+        },
+        {
+          "id": "wall-63",
+          "kind": "interior",
+          "points": [
+            [
+              0.882309,
+              0.506792
+            ],
+            [
+              0.882156,
+              0.40145
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.748,
+          "sourceBounds": {
+            "u0": 0.8822,
+            "v0": 0.4014,
+            "u1": 0.8823,
+            "v1": 0.5068
+          }
+        },
+        {
+          "id": "wall-64",
+          "kind": "interior",
+          "points": [
+            [
+              0.851673,
+              0.506789
+            ],
+            [
+              0.851578,
+              0.401449
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.748,
+          "sourceBounds": {
+            "u0": 0.8516,
+            "v0": 0.4014,
+            "u1": 0.8517,
+            "v1": 0.5068
+          }
+        },
+        {
+          "id": "wall-65",
+          "kind": "interior",
+          "points": [
+            [
+              0.755208,
+              0.599666
+            ],
+            [
+              0.822173,
+              0.599669
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.748,
+          "sourceBounds": {
+            "u0": 0.7552,
+            "v0": 0.5997,
+            "u1": 0.8222,
+            "v1": 0.5997
+          }
+        },
+        {
+          "id": "wall-66",
+          "kind": "interior",
+          "points": [
+            [
+              0.259723,
+              0.498355
+            ],
+            [
+              0.194213,
+              0.507094
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.743,
+          "sourceBounds": {
+            "u0": 0.1942,
+            "v0": 0.4984,
+            "u1": 0.2597,
+            "v1": 0.5071
+          }
+        },
+        {
+          "id": "wall-67",
+          "kind": "interior",
+          "points": [
+            [
+              0.914435,
+              0.666742
+            ],
+            [
+              0.850446,
+              0.666776
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.736,
+          "sourceBounds": {
+            "u0": 0.8504,
+            "v0": 0.6667,
+            "u1": 0.9144,
+            "v1": 0.6668
+          }
+        },
+        {
+          "id": "wall-68",
+          "kind": "interior",
+          "points": [
+            [
+              0.850446,
+              0.59976
+            ],
+            [
+              0.914434,
+              0.599738
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.736,
+          "sourceBounds": {
+            "u0": 0.8504,
+            "v0": 0.5997,
+            "u1": 0.9144,
+            "v1": 0.5998
+          }
+        },
+        {
+          "id": "wall-69",
+          "kind": "interior",
+          "points": [
+            [
+              0.878553,
+              0.401451
+            ],
+            [
+              0.878528,
+              0.502107
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.736,
+          "sourceBounds": {
+            "u0": 0.8785,
+            "v0": 0.4015,
+            "u1": 0.8786,
+            "v1": 0.5021
+          }
+        },
+        {
+          "id": "wall-70",
+          "kind": "interior",
+          "points": [
+            [
+              0.305775,
+              0.35175
+            ],
+            [
+              0.36834,
+              0.343632
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.731,
+          "sourceBounds": {
+            "u0": 0.3058,
+            "v0": 0.3436,
+            "u1": 0.3683,
+            "v1": 0.3518
+          }
+        },
+        {
+          "id": "wall-71",
+          "kind": "interior",
+          "points": [
+            [
+              0.914812,
+              0.389383
+            ],
+            [
+              0.92241,
+              0.485617
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.727,
+          "sourceBounds": {
+            "u0": 0.9148,
+            "v0": 0.3894,
+            "u1": 0.9224,
+            "v1": 0.4856
+          }
+        },
+        {
+          "id": "wall-72",
+          "kind": "interior",
+          "points": [
+            [
+              0.379514,
+              0.672747
+            ],
+            [
+              0.366756,
+              0.764258
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.718,
+          "sourceBounds": {
+            "u0": 0.3668,
+            "v0": 0.6727,
+            "u1": 0.3795,
+            "v1": 0.7643
+          }
+        },
+        {
+          "id": "wall-73",
+          "kind": "exterior",
+          "points": [
+            [
+              0.543895,
+              0.87773
+            ],
+            [
+              0.603425,
+              0.878288
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.718,
+          "sourceBounds": {
+            "u0": 0.5439,
+            "v0": 0.8777,
+            "u1": 0.6034,
+            "v1": 0.8783
+          }
+        },
+        {
+          "id": "wall-74",
+          "kind": "interior",
+          "points": [
+            [
+              0.125817,
+              0.403782
+            ],
+            [
+              0.131016,
+              0.495389
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.714,
+          "sourceBounds": {
+            "u0": 0.1258,
+            "v0": 0.4038,
+            "u1": 0.131,
+            "v1": 0.4954
+          }
+        },
+        {
+          "id": "wall-75",
+          "kind": "interior",
+          "points": [
+            [
+              0.363884,
+              0.761954
+            ],
+            [
+              0.376485,
+              0.67221
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.714,
+          "sourceBounds": {
+            "u0": 0.3639,
+            "v0": 0.6722,
+            "u1": 0.3765,
+            "v1": 0.762
+          }
+        },
+        {
+          "id": "wall-76",
+          "kind": "interior",
+          "points": [
+            [
+              0.652547,
+              0.291751
+            ],
+            [
+              0.59454,
+              0.299318
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.713,
+          "sourceBounds": {
+            "u0": 0.5945,
+            "v0": 0.2918,
+            "u1": 0.6525,
+            "v1": 0.2993
+          }
+        },
+        {
+          "id": "wall-77",
+          "kind": "interior",
+          "points": [
+            [
+              0.846611,
+              0.399107
+            ],
+            [
+              0.84648,
+              0.490399
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.712,
+          "sourceBounds": {
+            "u0": 0.8465,
+            "v0": 0.3991,
+            "u1": 0.8466,
+            "v1": 0.4904
+          }
+        },
+        {
+          "id": "wall-78",
+          "kind": "interior",
+          "points": [
+            [
+              0.750866,
+              0.363852
+            ],
+            [
+              0.694102,
+              0.371662
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.708,
+          "sourceBounds": {
+            "u0": 0.6941,
+            "v0": 0.3639,
+            "u1": 0.7509,
+            "v1": 0.3717
+          }
+        },
+        {
+          "id": "wall-79",
+          "kind": "interior",
+          "points": [
+            [
+              0.363849,
+              0.350136
+            ],
+            [
+              0.307082,
+              0.357819
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.708,
+          "sourceBounds": {
+            "u0": 0.3071,
+            "v0": 0.3501,
+            "u1": 0.3638,
+            "v1": 0.3578
+          }
+        },
+        {
+          "id": "wall-80",
+          "kind": "interior",
+          "points": [
+            [
+              0.62131,
+              0.373888
+            ],
+            [
+              0.564686,
+              0.381912
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.707,
+          "sourceBounds": {
+            "u0": 0.5647,
+            "v0": 0.3739,
+            "u1": 0.6213,
+            "v1": 0.3819
+          }
+        },
+        {
+          "id": "wall-81",
+          "kind": "interior",
+          "points": [
+            [
+              0.264144,
+              0.588839
+            ],
+            [
+              0.20751,
+              0.59666
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.707,
+          "sourceBounds": {
+            "u0": 0.2075,
+            "v0": 0.5888,
+            "u1": 0.2641,
+            "v1": 0.5967
+          }
+        },
+        {
+          "id": "wall-82",
+          "kind": "interior",
+          "points": [
+            [
+              0.188516,
+              0.483539
+            ],
+            [
+              0.183803,
+              0.394426
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.707,
+          "sourceBounds": {
+            "u0": 0.1838,
+            "v0": 0.3944,
+            "u1": 0.1885,
+            "v1": 0.4835
+          }
+        },
+        {
+          "id": "wall-83",
+          "kind": "interior",
+          "points": [
+            [
+              0.320382,
+              0.493966
+            ],
+            [
+              0.372514,
+              0.459036
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.707,
+          "sourceBounds": {
+            "u0": 0.3204,
+            "v0": 0.459,
+            "u1": 0.3725,
+            "v1": 0.494
+          }
+        },
+        {
+          "id": "wall-84",
+          "kind": "interior",
+          "points": [
+            [
+              0.695528,
+              0.325755
+            ],
+            [
+              0.748991,
+              0.299464
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.704,
+          "sourceBounds": {
+            "u0": 0.6955,
+            "v0": 0.2995,
+            "u1": 0.749,
+            "v1": 0.3258
+          }
+        },
+        {
+          "id": "wall-85",
+          "kind": "interior",
+          "points": [
+            [
+              0.192898,
+              0.509101
+            ],
+            [
+              0.19806,
+              0.596047
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.702,
+          "sourceBounds": {
+            "u0": 0.1929,
+            "v0": 0.5091,
+            "u1": 0.1981,
+            "v1": 0.596
+          }
+        },
+        {
+          "id": "wall-86",
+          "kind": "interior",
+          "points": [
+            [
+              0.182386,
+              0.3915
+            ],
+            [
+              0.128571,
+              0.39868
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.696,
+          "sourceBounds": {
+            "u0": 0.1286,
+            "v0": 0.3915,
+            "u1": 0.1824,
+            "v1": 0.3987
+          }
+        },
+        {
+          "id": "wall-87",
+          "kind": "interior",
+          "points": [
+            [
+              0.688806,
+              0.239853
+            ],
+            [
+              0.693736,
+              0.324271
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.696,
+          "sourceBounds": {
+            "u0": 0.6888,
+            "v0": 0.2399,
+            "u1": 0.6937,
+            "v1": 0.3243
+          }
+        },
+        {
+          "id": "wall-88",
+          "kind": "interior",
+          "points": [
+            [
+              0.207619,
+              0.591616
+            ],
+            [
+              0.261313,
+              0.584577
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.696,
+          "sourceBounds": {
+            "u0": 0.2076,
+            "v0": 0.5846,
+            "u1": 0.2613,
+            "v1": 0.5916
+          }
+        },
+        {
+          "id": "wall-89",
+          "kind": "interior",
+          "points": [
+            [
+              0.752842,
+              0.513809
+            ],
+            [
+              0.752784,
+              0.598081
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.694,
+          "sourceBounds": {
+            "u0": 0.7528,
+            "v0": 0.5138,
+            "u1": 0.7528,
+            "v1": 0.5981
+          }
+        },
+        {
+          "id": "wall-90",
+          "kind": "interior",
+          "points": [
+            [
+              0.917055,
+              0.492784
+            ],
+            [
+              0.913243,
+              0.41044
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.69,
+          "sourceBounds": {
+            "u0": 0.9132,
+            "v0": 0.4104,
+            "u1": 0.9171,
+            "v1": 0.4928
+          }
+        },
+        {
+          "id": "wall-91",
+          "kind": "interior",
+          "points": [
+            [
+              0.36076,
+              0.411163
+            ],
+            [
+              0.308658,
+              0.417824
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.689,
+          "sourceBounds": {
+            "u0": 0.3087,
+            "v0": 0.4112,
+            "u1": 0.3608,
+            "v1": 0.4178
+          }
+        },
+        {
+          "id": "wall-92",
+          "kind": "interior",
+          "points": [
+            [
+              0.29567,
+              0.850152
+            ],
+            [
+              0.32163,
+              0.77918
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.688,
+          "sourceBounds": {
+            "u0": 0.2957,
+            "v0": 0.7792,
+            "u1": 0.3216,
+            "v1": 0.8502
+          }
+        },
+        {
+          "id": "wall-93",
+          "kind": "interior",
+          "points": [
+            [
+              0.435189,
+              0.395435
+            ],
+            [
+              0.485901,
+              0.388054
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.684,
+          "sourceBounds": {
+            "u0": 0.4352,
+            "v0": 0.3881,
+            "u1": 0.4859,
+            "v1": 0.3954
+          }
+        },
+        {
+          "id": "wall-94",
+          "kind": "interior",
+          "points": [
+            [
+              0.223967,
+              0.682507
+            ],
+            [
+              0.274698,
+              0.675614
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.684,
+          "sourceBounds": {
+            "u0": 0.224,
+            "v0": 0.6756,
+            "u1": 0.2747,
+            "v1": 0.6825
+          }
+        },
+        {
+          "id": "wall-95",
+          "kind": "interior",
+          "points": [
+            [
+              0.276046,
+              0.722223
+            ],
+            [
+              0.225305,
+              0.728806
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.684,
+          "sourceBounds": {
+            "u0": 0.2253,
+            "v0": 0.7222,
+            "u1": 0.276,
+            "v1": 0.7288
+          }
+        },
+        {
+          "id": "wall-96",
+          "kind": "interior",
+          "points": [
+            [
+              0.682286,
+              0.366223
+            ],
+            [
+              0.631638,
+              0.372122
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.683,
+          "sourceBounds": {
+            "u0": 0.6316,
+            "v0": 0.3662,
+            "u1": 0.6823,
+            "v1": 0.3721
+          }
+        },
+        {
+          "id": "wall-97",
+          "kind": "interior",
+          "points": [
+            [
+              0.365821,
+              0.468795
+            ],
+            [
+              0.319349,
+              0.500322
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.682,
+          "sourceBounds": {
+            "u0": 0.3193,
+            "v0": 0.4688,
+            "u1": 0.3658,
+            "v1": 0.5003
+          }
+        },
+        {
+          "id": "wall-98",
+          "kind": "interior",
+          "points": [
+            [
+              0.861931,
+              0.48104
+            ],
+            [
+              0.861947,
+              0.401451
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.682,
+          "sourceBounds": {
+            "u0": 0.8619,
+            "v0": 0.4015,
+            "u1": 0.8619,
+            "v1": 0.481
+          }
+        },
+        {
+          "id": "wall-99",
+          "kind": "interior",
+          "points": [
+            [
+              0.400471,
+              0.880141
+            ],
+            [
+              0.368996,
+              0.819569
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.679,
+          "sourceBounds": {
+            "u0": 0.369,
+            "v0": 0.8196,
+            "u1": 0.4005,
+            "v1": 0.8801
+          }
+        },
+        {
+          "id": "wall-100",
+          "kind": "interior",
+          "points": [
+            [
+              0.307311,
+              0.371387
+            ],
+            [
+              0.356574,
+              0.364998
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.678,
+          "sourceBounds": {
+            "u0": 0.3073,
+            "v0": 0.365,
+            "u1": 0.3566,
+            "v1": 0.3714
+          }
+        },
+        {
+          "id": "wall-101",
+          "kind": "interior",
+          "points": [
+            [
+              0.371905,
+              0.816882
+            ],
+            [
+              0.402706,
+              0.876413
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.675,
+          "sourceBounds": {
+            "u0": 0.3719,
+            "v0": 0.8169,
+            "u1": 0.4027,
+            "v1": 0.8764
+          }
+        },
+        {
+          "id": "wall-102",
+          "kind": "interior",
+          "points": [
+            [
+              0.561219,
+              0.378112
+            ],
+            [
+              0.557348,
+              0.30313
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.671,
+          "sourceBounds": {
+            "u0": 0.5573,
+            "v0": 0.3031,
+            "u1": 0.5612,
+            "v1": 0.3781
+          }
+        },
+        {
+          "id": "wall-103",
+          "kind": "interior",
+          "points": [
+            [
+              0.357861,
+              0.370563
+            ],
+            [
+              0.31035,
+              0.377166
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.671,
+          "sourceBounds": {
+            "u0": 0.3104,
+            "v0": 0.3706,
+            "u1": 0.3579,
+            "v1": 0.3772
+          }
+        },
+        {
+          "id": "wall-104",
+          "kind": "interior",
+          "points": [
+            [
+              0.140567,
+              0.491709
+            ],
+            [
+              0.186862,
+              0.485264
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.666,
+          "sourceBounds": {
+            "u0": 0.1406,
+            "v0": 0.4853,
+            "u1": 0.1869,
+            "v1": 0.4917
+          }
+        },
+        {
+          "id": "wall-105",
+          "kind": "interior",
+          "points": [
+            [
+              0.246238,
+              0.442798
+            ],
+            [
+              0.200057,
+              0.448893
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.665,
+          "sourceBounds": {
+            "u0": 0.2001,
+            "v0": 0.4428,
+            "u1": 0.2462,
+            "v1": 0.4489
+          }
+        },
+        {
+          "id": "wall-106",
+          "kind": "interior",
+          "points": [
+            [
+              0.262658,
+              0.511469
+            ],
+            [
+              0.266408,
+              0.584126
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.665,
+          "sourceBounds": {
+            "u0": 0.2627,
+            "v0": 0.5115,
+            "u1": 0.2664,
+            "v1": 0.5841
+          }
+        },
+        {
+          "id": "wall-107",
+          "kind": "interior",
+          "points": [
+            [
+              0.834661,
+              0.602733
+            ],
+            [
+              0.834301,
+              0.67533
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.665,
+          "sourceBounds": {
+            "u0": 0.8343,
+            "v0": 0.6027,
+            "u1": 0.8347,
+            "v1": 0.6753
+          }
+        },
+        {
+          "id": "wall-108",
+          "kind": "interior",
+          "points": [
+            [
+              0.850446,
+              0.608713
+            ],
+            [
+              0.896578,
+              0.608682
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.665,
+          "sourceBounds": {
+            "u0": 0.8504,
+            "v0": 0.6087,
+            "u1": 0.8966,
+            "v1": 0.6087
+          }
+        },
+        {
+          "id": "wall-109",
+          "kind": "interior",
+          "points": [
+            [
+              0.749275,
+              0.398225
+            ],
+            [
+              0.795357,
+              0.396754
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.664,
+          "sourceBounds": {
+            "u0": 0.7493,
+            "v0": 0.3968,
+            "u1": 0.7954,
+            "v1": 0.3982
+          }
+        },
+        {
+          "id": "wall-110",
+          "kind": "interior",
+          "points": [
+            [
+              0.794428,
+              0.338128
+            ],
+            [
+              0.752024,
+              0.363126
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.661,
+          "sourceBounds": {
+            "u0": 0.752,
+            "v0": 0.3381,
+            "u1": 0.7944,
+            "v1": 0.3631
+          }
+        },
+        {
+          "id": "wall-111",
+          "kind": "interior",
+          "points": [
+            [
+              0.263316,
+              0.581807
+            ],
+            [
+              0.259413,
+              0.511302
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.66,
+          "sourceBounds": {
+            "u0": 0.2594,
+            "v0": 0.5113,
+            "u1": 0.2633,
+            "v1": 0.5818
+          }
+        },
+        {
+          "id": "wall-112",
+          "kind": "interior",
+          "points": [
+            [
+              0.229794,
+              0.722344
+            ],
+            [
+              0.274619,
+              0.716323
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.66,
+          "sourceBounds": {
+            "u0": 0.2298,
+            "v0": 0.7163,
+            "u1": 0.2746,
+            "v1": 0.7223
+          }
+        },
+        {
+          "id": "wall-113",
+          "kind": "interior",
+          "points": [
+            [
+              0.698644,
+              0.366013
+            ],
+            [
+              0.74335,
+              0.360202
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.659,
+          "sourceBounds": {
+            "u0": 0.6986,
+            "v0": 0.3602,
+            "u1": 0.7434,
+            "v1": 0.366
+          }
+        },
+        {
+          "id": "wall-114",
+          "kind": "interior",
+          "points": [
+            [
+              0.560279,
+              0.305476
+            ],
+            [
+              0.563931,
+              0.375614
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.659,
+          "sourceBounds": {
+            "u0": 0.5603,
+            "v0": 0.3055,
+            "u1": 0.5639,
+            "v1": 0.3756
+          }
+        },
+        {
+          "id": "wall-115",
+          "kind": "interior",
+          "points": [
+            [
+              0.831277,
+              0.672994
+            ],
+            [
+              0.831125,
+              0.602754
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.659,
+          "sourceBounds": {
+            "u0": 0.8311,
+            "v0": 0.6028,
+            "u1": 0.8313,
+            "v1": 0.673
+          }
+        },
+        {
+          "id": "wall-116",
+          "kind": "interior",
+          "points": [
+            [
+              0.31315,
+              0.411081
+            ],
+            [
+              0.356403,
+              0.406228
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.653,
+          "sourceBounds": {
+            "u0": 0.3131,
+            "v0": 0.4062,
+            "u1": 0.3564,
+            "v1": 0.4111
+          }
+        },
+        {
+          "id": "wall-117",
+          "kind": "interior",
+          "points": [
+            [
+              0.801332,
+              0.396419
+            ],
+            [
+              0.844494,
+              0.396795
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.653,
+          "sourceBounds": {
+            "u0": 0.8013,
+            "v0": 0.3964,
+            "u1": 0.8445,
+            "v1": 0.3968
+          }
+        },
+        {
+          "id": "wall-118",
+          "kind": "interior",
+          "points": [
+            [
+              0.752849,
+              0.607441
+            ],
+            [
+              0.752773,
+              0.675329
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.653,
+          "sourceBounds": {
+            "u0": 0.7528,
+            "v0": 0.6074,
+            "u1": 0.7528,
+            "v1": 0.6753
+          }
+        },
+        {
+          "id": "wall-119",
+          "kind": "interior",
+          "points": [
+            [
+              0.270199,
+              0.681824
+            ],
+            [
+              0.228346,
+              0.688112
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.648,
+          "sourceBounds": {
+            "u0": 0.2283,
+            "v0": 0.6818,
+            "u1": 0.2702,
+            "v1": 0.6881
+          }
+        },
+        {
+          "id": "wall-120",
+          "kind": "interior",
+          "points": [
+            [
+              0.161267,
+              0.532359
+            ],
+            [
+              0.164936,
+              0.598217
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.648,
+          "sourceBounds": {
+            "u0": 0.1613,
+            "v0": 0.5324,
+            "u1": 0.1649,
+            "v1": 0.5982
+          }
+        },
+        {
+          "id": "wall-121",
+          "kind": "interior",
+          "points": [
+            [
+              0.796892,
+              0.488907
+            ],
+            [
+              0.755207,
+              0.488452
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.647,
+          "sourceBounds": {
+            "u0": 0.7552,
+            "v0": 0.4885,
+            "u1": 0.7969,
+            "v1": 0.4889
+          }
+        },
+        {
+          "id": "wall-122",
+          "kind": "interior",
+          "points": [
+            [
+              0.79985,
+              0.506247
+            ],
+            [
+              0.841524,
+              0.506099
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.647,
+          "sourceBounds": {
+            "u0": 0.7999,
+            "v0": 0.5061,
+            "u1": 0.8415,
+            "v1": 0.5062
+          }
+        },
+        {
+          "id": "wall-123",
+          "kind": "interior",
+          "points": [
+            [
+              0.133111,
+              0.598295
+            ],
+            [
+              0.129592,
+              0.534759
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.642,
+          "sourceBounds": {
+            "u0": 0.1296,
+            "v0": 0.5348,
+            "u1": 0.1331,
+            "v1": 0.5983
+          }
+        },
+        {
+          "id": "wall-124",
+          "kind": "interior",
+          "points": [
+            [
+              0.218037,
+              0.465198
+            ],
+            [
+              0.258294,
+              0.459559
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.642,
+          "sourceBounds": {
+            "u0": 0.218,
+            "v0": 0.4596,
+            "u1": 0.2583,
+            "v1": 0.4652
+          }
+        },
+        {
+          "id": "wall-125",
+          "kind": "interior",
+          "points": [
+            [
+              0.331132,
+              0.460525
+            ],
+            [
+              0.371261,
+              0.454951
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.641,
+          "sourceBounds": {
+            "u0": 0.3311,
+            "v0": 0.455,
+            "u1": 0.3713,
+            "v1": 0.4605
+          }
+        },
+        {
+          "id": "wall-126",
+          "kind": "interior",
+          "points": [
+            [
+              0.203134,
+              0.443749
+            ],
+            [
+              0.241793,
+              0.438494
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.635,
+          "sourceBounds": {
+            "u0": 0.2031,
+            "v0": 0.4385,
+            "u1": 0.2418,
+            "v1": 0.4437
+          }
+        },
+        {
+          "id": "wall-127",
+          "kind": "interior",
+          "points": [
+            [
+              0.755204,
+              0.483111
+            ],
+            [
+              0.793903,
+              0.48329
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.635,
+          "sourceBounds": {
+            "u0": 0.7552,
+            "v0": 0.4831,
+            "u1": 0.7939,
+            "v1": 0.4833
+          }
+        },
+        {
+          "id": "wall-128",
+          "kind": "interior",
+          "points": [
+            [
+              0.755206,
+              0.506131
+            ],
+            [
+              0.793899,
+              0.506237
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.635,
+          "sourceBounds": {
+            "u0": 0.7552,
+            "v0": 0.5061,
+            "u1": 0.7939,
+            "v1": 0.5062
+          }
+        },
+        {
+          "id": "wall-129",
+          "kind": "interior",
+          "points": [
+            [
+              0.325082,
+              0.790988
+            ],
+            [
+              0.306584,
+              0.842522
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.63,
+          "sourceBounds": {
+            "u0": 0.3066,
+            "v0": 0.791,
+            "u1": 0.3251,
+            "v1": 0.8425
+          }
+        },
+        {
+          "id": "wall-130",
+          "kind": "interior",
+          "points": [
+            [
+              0.132809,
+              0.53707
+            ],
+            [
+              0.135993,
+              0.595961
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.63,
+          "sourceBounds": {
+            "u0": 0.1328,
+            "v0": 0.5371,
+            "u1": 0.136,
+            "v1": 0.596
+          }
+        },
+        {
+          "id": "wall-131",
+          "kind": "interior",
+          "points": [
+            [
+              0.255112,
+              0.380399
+            ],
+            [
+              0.258907,
+              0.439027
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.63,
+          "sourceBounds": {
+            "u0": 0.2551,
+            "v0": 0.3804,
+            "u1": 0.2589,
+            "v1": 0.439
+          }
+        },
+        {
+          "id": "wall-132",
+          "kind": "interior",
+          "points": [
+            [
+              0.798195,
+              0.403792
+            ],
+            [
+              0.798113,
+              0.462317
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.629,
+          "sourceBounds": {
+            "u0": 0.7981,
+            "v0": 0.4038,
+            "u1": 0.7982,
+            "v1": 0.4623
+          }
+        },
+        {
+          "id": "wall-133",
+          "kind": "interior",
+          "points": [
+            [
+              0.567355,
+              0.368726
+            ],
+            [
+              0.564353,
+              0.312354
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.624,
+          "sourceBounds": {
+            "u0": 0.5644,
+            "v0": 0.3124,
+            "u1": 0.5674,
+            "v1": 0.3687
+          }
+        },
+        {
+          "id": "wall-134",
+          "kind": "interior",
+          "points": [
+            [
+              0.204596,
+              0.436232
+            ],
+            [
+              0.240433,
+              0.431537
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.624,
+          "sourceBounds": {
+            "u0": 0.2046,
+            "v0": 0.4315,
+            "u1": 0.2404,
+            "v1": 0.4362
+          }
+        },
+        {
+          "id": "wall-135",
+          "kind": "interior",
+          "points": [
+            [
+              0.411894,
+              0.396903
+            ],
+            [
+              0.408998,
+              0.340524
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.624,
+          "sourceBounds": {
+            "u0": 0.409,
+            "v0": 0.3405,
+            "u1": 0.4119,
+            "v1": 0.3969
+          }
+        },
+        {
+          "id": "wall-136",
+          "kind": "interior",
+          "points": [
+            [
+              0.161234,
+              0.588748
+            ],
+            [
+              0.158089,
+              0.532592
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.623,
+          "sourceBounds": {
+            "u0": 0.1581,
+            "v0": 0.5326,
+            "u1": 0.1612,
+            "v1": 0.5887
+          }
+        },
+        {
+          "id": "wall-137",
+          "kind": "exterior",
+          "points": [
+            [
+              0.506673,
+              0.876123
+            ],
+            [
+              0.542433,
+              0.877269
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.623,
+          "sourceBounds": {
+            "u0": 0.5067,
+            "v0": 0.8761,
+            "u1": 0.5424,
+            "v1": 0.8773
+          }
+        },
+        {
+          "id": "wall-138",
+          "kind": "interior",
+          "points": [
+            [
+              0.368812,
+              0.40626
+            ],
+            [
+              0.36597,
+              0.35221
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.618,
+          "sourceBounds": {
+            "u0": 0.366,
+            "v0": 0.3522,
+            "u1": 0.3688,
+            "v1": 0.4063
+          }
+        },
+        {
+          "id": "wall-139",
+          "kind": "exterior",
+          "points": [
+            [
+              0.976094,
+              0.34519
+            ],
+            [
+              0.97883,
+              0.399246
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.618,
+          "sourceBounds": {
+            "u0": 0.9761,
+            "v0": 0.3452,
+            "u1": 0.9788,
+            "v1": 0.3992
+          }
+        },
+        {
+          "id": "wall-140",
+          "kind": "interior",
+          "points": [
+            [
+              0.752828,
+              0.406124
+            ],
+            [
+              0.753172,
+              0.460004
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.617,
+          "sourceBounds": {
+            "u0": 0.7528,
+            "v0": 0.4061,
+            "u1": 0.7532,
+            "v1": 0.46
+          }
+        },
+        {
+          "id": "wall-141",
+          "kind": "interior",
+          "points": [
+            [
+              0.796904,
+              0.463958
+            ],
+            [
+              0.762663,
+              0.463162
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.617,
+          "sourceBounds": {
+            "u0": 0.7627,
+            "v0": 0.4632,
+            "u1": 0.7969,
+            "v1": 0.464
+          }
+        },
+        {
+          "id": "wall-142",
+          "kind": "exterior",
+          "points": [
+            [
+              0.404013,
+              0.875404
+            ],
+            [
+              0.438248,
+              0.875774
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.617,
+          "sourceBounds": {
+            "u0": 0.404,
+            "v0": 0.8754,
+            "u1": 0.4382,
+            "v1": 0.8758
+          }
+        },
+        {
+          "id": "wall-143",
+          "kind": "interior",
+          "points": [
+            [
+              0.663021,
+              0.241141
+            ],
+            [
+              0.630173,
+              0.23579
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.612,
+          "sourceBounds": {
+            "u0": 0.6302,
+            "v0": 0.2358,
+            "u1": 0.663,
+            "v1": 0.2411
+          }
+        },
+        {
+          "id": "wall-144",
+          "kind": "interior",
+          "points": [
+            [
+              0.584983,
+              0.375786
+            ],
+            [
+              0.581983,
+              0.324078
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.612,
+          "sourceBounds": {
+            "u0": 0.582,
+            "v0": 0.3241,
+            "u1": 0.585,
+            "v1": 0.3758
+          }
+        },
+        {
+          "id": "wall-145",
+          "kind": "interior",
+          "points": [
+            [
+              0.448583,
+              0.329657
+            ],
+            [
+              0.481469,
+              0.325609
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.612,
+          "sourceBounds": {
+            "u0": 0.4486,
+            "v0": 0.3256,
+            "u1": 0.4815,
+            "v1": 0.3297
+          }
+        },
+        {
+          "id": "wall-146",
+          "kind": "interior",
+          "points": [
+            [
+              0.411521,
+              0.342922
+            ],
+            [
+              0.41443,
+              0.39443
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.611,
+          "sourceBounds": {
+            "u0": 0.4115,
+            "v0": 0.3429,
+            "u1": 0.4144,
+            "v1": 0.3944
+          }
+        },
+        {
+          "id": "wall-147",
+          "kind": "interior",
+          "points": [
+            [
+              0.848062,
+              0.663631
+            ],
+            [
+              0.848309,
+              0.612118
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.611,
+          "sourceBounds": {
+            "u0": 0.8481,
+            "v0": 0.6121,
+            "u1": 0.8483,
+            "v1": 0.6636
+          }
+        },
+        {
+          "id": "wall-148",
+          "kind": "interior",
+          "points": [
+            [
+              0.84747,
+              0.520337
+            ],
+            [
+              0.88021,
+              0.520278
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.611,
+          "sourceBounds": {
+            "u0": 0.8475,
+            "v0": 0.5203,
+            "u1": 0.8802,
+            "v1": 0.5203
+          }
+        },
+        {
+          "id": "wall-149",
+          "kind": "interior",
+          "points": [
+            [
+              0.899243,
+              0.663623
+            ],
+            [
+              0.899281,
+              0.612125
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.611,
+          "sourceBounds": {
+            "u0": 0.8992,
+            "v0": 0.6121,
+            "u1": 0.8993,
+            "v1": 0.6636
+          }
+        },
+        {
+          "id": "wall-150",
+          "kind": "interior",
+          "points": [
+            [
+              0.880208,
+              0.525954
+            ],
+            [
+              0.84747,
+              0.525904
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.611,
+          "sourceBounds": {
+            "u0": 0.8475,
+            "v0": 0.5259,
+            "u1": 0.8802,
+            "v1": 0.526
+          }
+        },
+        {
+          "id": "wall-151",
+          "kind": "interior",
+          "points": [
+            [
+              0.744716,
+              0.361328
+            ],
+            [
+              0.775308,
+              0.343859
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.61,
+          "sourceBounds": {
+            "u0": 0.7447,
+            "v0": 0.3439,
+            "u1": 0.7753,
+            "v1": 0.3613
+          }
+        },
+        {
+          "id": "wall-152",
+          "kind": "interior",
+          "points": [
+            [
+              0.131593,
+              0.527924
+            ],
+            [
+              0.163002,
+              0.524395
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.606,
+          "sourceBounds": {
+            "u0": 0.1316,
+            "v0": 0.5244,
+            "u1": 0.163,
+            "v1": 0.5279
+          }
+        },
+        {
+          "id": "wall-153",
+          "kind": "interior",
+          "points": [
+            [
+              0.590013,
+              0.373056
+            ],
+            [
+              0.621286,
+              0.368786
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.606,
+          "sourceBounds": {
+            "u0": 0.59,
+            "v0": 0.3688,
+            "u1": 0.6213,
+            "v1": 0.3731
+          }
+        },
+        {
+          "id": "wall-154",
+          "kind": "interior",
+          "points": [
+            [
+              0.567455,
+              0.314872
+            ],
+            [
+              0.56993,
+              0.364092
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.606,
+          "sourceBounds": {
+            "u0": 0.5675,
+            "v0": 0.3149,
+            "u1": 0.5699,
+            "v1": 0.3641
+          }
+        },
+        {
+          "id": "wall-155",
+          "kind": "interior",
+          "points": [
+            [
+              0.793914,
+              0.402064
+            ],
+            [
+              0.762652,
+              0.403936
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.605,
+          "sourceBounds": {
+            "u0": 0.7627,
+            "v0": 0.4021,
+            "u1": 0.7939,
+            "v1": 0.4039
+          }
+        },
+        {
+          "id": "wall-156",
+          "kind": "interior",
+          "points": [
+            [
+              0.79439,
+              0.455299
+            ],
+            [
+              0.794742,
+              0.406122
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.605,
+          "sourceBounds": {
+            "u0": 0.7944,
+            "v0": 0.4061,
+            "u1": 0.7947,
+            "v1": 0.4553
+          }
+        },
+        {
+          "id": "wall-157",
+          "kind": "interior",
+          "points": [
+            [
+              0.841518,
+              0.488538
+            ],
+            [
+              0.810267,
+              0.488556
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.605,
+          "sourceBounds": {
+            "u0": 0.8103,
+            "v0": 0.4885,
+            "u1": 0.8415,
+            "v1": 0.4886
+          }
+        },
+        {
+          "id": "wall-158",
+          "kind": "interior",
+          "points": [
+            [
+              0.846482,
+              0.527855
+            ],
+            [
+              0.846502,
+              0.577013
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.605,
+          "sourceBounds": {
+            "u0": 0.8465,
+            "v0": 0.5279,
+            "u1": 0.8465,
+            "v1": 0.577
+          }
+        },
+        {
+          "id": "wall-159",
+          "kind": "interior",
+          "points": [
+            [
+              0.628859,
+              0.235544
+            ],
+            [
+              0.59896,
+              0.23055
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.6,
+          "sourceBounds": {
+            "u0": 0.599,
+            "v0": 0.2306,
+            "u1": 0.6289,
+            "v1": 0.2355
+          }
+        },
+        {
+          "id": "wall-160",
+          "kind": "interior",
+          "points": [
+            [
+              0.229907,
+              0.497357
+            ],
+            [
+              0.259831,
+              0.493288
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.6,
+          "sourceBounds": {
+            "u0": 0.2299,
+            "v0": 0.4933,
+            "u1": 0.2598,
+            "v1": 0.4974
+          }
+        },
+        {
+          "id": "wall-161",
+          "kind": "interior",
+          "points": [
+            [
+              0.218021,
+              0.385311
+            ],
+            [
+              0.188256,
+              0.389935
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.6,
+          "sourceBounds": {
+            "u0": 0.1883,
+            "v0": 0.3853,
+            "u1": 0.218,
+            "v1": 0.3899
+          }
+        },
+        {
+          "id": "wall-162",
+          "kind": "interior",
+          "points": [
+            [
+              0.479956,
+              0.329713
+            ],
+            [
+              0.450158,
+              0.333744
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.6,
+          "sourceBounds": {
+            "u0": 0.4502,
+            "v0": 0.3297,
+            "u1": 0.48,
+            "v1": 0.3337
+          }
+        },
+        {
+          "id": "wall-163",
+          "kind": "interior",
+          "points": [
+            [
+              0.486087,
+              0.382695
+            ],
+            [
+              0.48358,
+              0.335816
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.6,
+          "sourceBounds": {
+            "u0": 0.4836,
+            "v0": 0.3358,
+            "u1": 0.4861,
+            "v1": 0.3827
+          }
+        },
+        {
+          "id": "wall-164",
+          "kind": "interior",
+          "points": [
+            [
+              0.585529,
+              0.324209
+            ],
+            [
+              0.587864,
+              0.371104
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.6,
+          "sourceBounds": {
+            "u0": 0.5855,
+            "v0": 0.3242,
+            "u1": 0.5879,
+            "v1": 0.3711
+          }
+        },
+        {
+          "id": "wall-165",
+          "kind": "interior",
+          "points": [
+            [
+              0.249328,
+              0.381901
+            ],
+            [
+              0.21951,
+              0.385393
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.6,
+          "sourceBounds": {
+            "u0": 0.2195,
+            "v0": 0.3819,
+            "u1": 0.2493,
+            "v1": 0.3854
+          }
+        },
+        {
+          "id": "wall-166",
+          "kind": "interior",
+          "points": [
+            [
+              0.188264,
+              0.392521
+            ],
+            [
+              0.217979,
+              0.389166
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.599,
+          "sourceBounds": {
+            "u0": 0.1883,
+            "v0": 0.3892,
+            "u1": 0.218,
+            "v1": 0.3925
+          }
+        },
+        {
+          "id": "wall-167",
+          "kind": "interior",
+          "points": [
+            [
+              0.850759,
+              0.614467
+            ],
+            [
+              0.850736,
+              0.661283
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.599,
+          "sourceBounds": {
+            "u0": 0.8507,
+            "v0": 0.6145,
+            "u1": 0.8508,
+            "v1": 0.6613
+          }
+        },
+        {
+          "id": "wall-168",
+          "kind": "interior",
+          "points": [
+            [
+              0.277626,
+              0.859671
+            ],
+            [
+              0.249699,
+              0.848215
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.595,
+          "sourceBounds": {
+            "u0": 0.2497,
+            "v0": 0.8482,
+            "u1": 0.2776,
+            "v1": 0.8597
+          }
+        },
+        {
+          "id": "wall-169",
+          "kind": "interior",
+          "points": [
+            [
+              0.366563,
+              0.772312
+            ],
+            [
+              0.339817,
+              0.755767
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.595,
+          "sourceBounds": {
+            "u0": 0.3398,
+            "v0": 0.7558,
+            "u1": 0.3666,
+            "v1": 0.7723
+          }
+        },
+        {
+          "id": "wall-170",
+          "kind": "interior",
+          "points": [
+            [
+              0.209193,
+              0.619131
+            ],
+            [
+              0.211909,
+              0.663869
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.594,
+          "sourceBounds": {
+            "u0": 0.2092,
+            "v0": 0.6191,
+            "u1": 0.2119,
+            "v1": 0.6639
+          }
+        },
+        {
+          "id": "wall-171",
+          "kind": "interior",
+          "points": [
+            [
+              0.219876,
+              0.663783
+            ],
+            [
+              0.217268,
+              0.61904
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.594,
+          "sourceBounds": {
+            "u0": 0.2173,
+            "v0": 0.619,
+            "u1": 0.2199,
+            "v1": 0.6638
+          }
+        },
+        {
+          "id": "wall-172",
+          "kind": "interior",
+          "points": [
+            [
+              0.165215,
+              0.62606
+            ],
+            [
+              0.167784,
+              0.670804
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.594,
+          "sourceBounds": {
+            "u0": 0.1652,
+            "v0": 0.6261,
+            "u1": 0.1678,
+            "v1": 0.6708
+          }
+        },
+        {
+          "id": "wall-173",
+          "kind": "interior",
+          "points": [
+            [
+              0.150658,
+              0.628381
+            ],
+            [
+              0.152799,
+              0.673131
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.594,
+          "sourceBounds": {
+            "u0": 0.1507,
+            "v0": 0.6284,
+            "u1": 0.1528,
+            "v1": 0.6731
+          }
+        },
+        {
+          "id": "wall-174",
+          "kind": "interior",
+          "points": [
+            [
+              0.254002,
+              0.614427
+            ],
+            [
+              0.256493,
+              0.65897
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.594,
+          "sourceBounds": {
+            "u0": 0.254,
+            "v0": 0.6144,
+            "u1": 0.2565,
+            "v1": 0.659
+          }
+        },
+        {
+          "id": "wall-175",
+          "kind": "interior",
+          "points": [
+            [
+              0.220908,
+              0.388243
+            ],
+            [
+              0.249243,
+              0.384796
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.594,
+          "sourceBounds": {
+            "u0": 0.2209,
+            "v0": 0.3848,
+            "u1": 0.2492,
+            "v1": 0.3882
+          }
+        },
+        {
+          "id": "wall-176",
+          "kind": "interior",
+          "points": [
+            [
+              0.263913,
+              0.656625
+            ],
+            [
+              0.261952,
+              0.612039
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.594,
+          "sourceBounds": {
+            "u0": 0.262,
+            "v0": 0.612,
+            "u1": 0.2639,
+            "v1": 0.6566
+          }
+        },
+        {
+          "id": "wall-177",
+          "kind": "interior",
+          "points": [
+            [
+              0.909937,
+              0.431883
+            ],
+            [
+              0.910235,
+              0.476378
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.593,
+          "sourceBounds": {
+            "u0": 0.9099,
+            "v0": 0.4319,
+            "u1": 0.9102,
+            "v1": 0.4764
+          }
+        },
+        {
+          "id": "wall-178",
+          "kind": "interior",
+          "points": [
+            [
+              0.873671,
+              0.658947
+            ],
+            [
+              0.873765,
+              0.614464
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.593,
+          "sourceBounds": {
+            "u0": 0.8737,
+            "v0": 0.6145,
+            "u1": 0.8738,
+            "v1": 0.6589
+          }
+        },
+        {
+          "id": "wall-179",
+          "kind": "interior",
+          "points": [
+            [
+              0.876244,
+              0.614464
+            ],
+            [
+              0.876319,
+              0.658946
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.593,
+          "sourceBounds": {
+            "u0": 0.8762,
+            "v0": 0.6145,
+            "u1": 0.8763,
+            "v1": 0.6589
+          }
+        },
+        {
+          "id": "wall-180",
+          "kind": "interior",
+          "points": [
+            [
+              0.8944,
+              0.476358
+            ],
+            [
+              0.89439,
+              0.431882
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.593,
+          "sourceBounds": {
+            "u0": 0.8944,
+            "v0": 0.4319,
+            "u1": 0.8944,
+            "v1": 0.4764
+          }
+        },
+        {
+          "id": "wall-181",
+          "kind": "interior",
+          "points": [
+            [
+              0.551027,
+              0.23552
+            ],
+            [
+              0.578392,
+              0.225319
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.592,
+          "sourceBounds": {
+            "u0": 0.551,
+            "v0": 0.2253,
+            "u1": 0.5784,
+            "v1": 0.2355
+          }
+        },
+        {
+          "id": "wall-182",
+          "kind": "interior",
+          "points": [
+            [
+              0.408733,
+              0.290685
+            ],
+            [
+              0.435709,
+              0.280193
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.591,
+          "sourceBounds": {
+            "u0": 0.4087,
+            "v0": 0.2802,
+            "u1": 0.4357,
+            "v1": 0.2907
+          }
+        },
+        {
+          "id": "wall-183",
+          "kind": "interior",
+          "points": [
+            [
+              0.593016,
+              0.228297
+            ],
+            [
+              0.565994,
+              0.23844
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.591,
+          "sourceBounds": {
+            "u0": 0.566,
+            "v0": 0.2283,
+            "u1": 0.593,
+            "v1": 0.2384
+          }
+        },
+        {
+          "id": "wall-184",
+          "kind": "interior",
+          "points": [
+            [
+              0.160828,
+              0.67075
+            ],
+            [
+              0.158016,
+              0.628344
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.588,
+          "sourceBounds": {
+            "u0": 0.158,
+            "v0": 0.6283,
+            "u1": 0.1608,
+            "v1": 0.6707
+          }
+        },
+        {
+          "id": "wall-185",
+          "kind": "interior",
+          "points": [
+            [
+              0.224393,
+              0.726768
+            ],
+            [
+              0.222141,
+              0.684538
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.588,
+          "sourceBounds": {
+            "u0": 0.2221,
+            "v0": 0.6845,
+            "u1": 0.2244,
+            "v1": 0.7268
+          }
+        },
+        {
+          "id": "wall-186",
+          "kind": "interior",
+          "points": [
+            [
+              0.369703,
+              0.361474
+            ],
+            [
+              0.37194,
+              0.403706
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.588,
+          "sourceBounds": {
+            "u0": 0.3697,
+            "v0": 0.3615,
+            "u1": 0.3719,
+            "v1": 0.4037
+          }
+        },
+        {
+          "id": "wall-187",
+          "kind": "interior",
+          "points": [
+            [
+              0.18974,
+              0.525669
+            ],
+            [
+              0.162892,
+              0.529157
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.588,
+          "sourceBounds": {
+            "u0": 0.1629,
+            "v0": 0.5257,
+            "u1": 0.1897,
+            "v1": 0.5292
+          }
+        },
+        {
+          "id": "wall-188",
+          "kind": "interior",
+          "points": [
+            [
+              0.307481,
+              0.415472
+            ],
+            [
+              0.30533,
+              0.373234
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.588,
+          "sourceBounds": {
+            "u0": 0.3053,
+            "v0": 0.3732,
+            "u1": 0.3075,
+            "v1": 0.4155
+          }
+        },
+        {
+          "id": "wall-189",
+          "kind": "interior",
+          "points": [
+            [
+              0.814729,
+              0.447714
+            ],
+            [
+              0.841519,
+              0.447829
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.587,
+          "sourceBounds": {
+            "u0": 0.8147,
+            "v0": 0.4477,
+            "u1": 0.8415,
+            "v1": 0.4478
+          }
+        },
+        {
+          "id": "wall-190",
+          "kind": "interior",
+          "points": [
+            [
+              0.841518,
+              0.401809
+            ],
+            [
+              0.81473,
+              0.401895
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.587,
+          "sourceBounds": {
+            "u0": 0.8147,
+            "v0": 0.4018,
+            "u1": 0.8415,
+            "v1": 0.4019
+          }
+        },
+        {
+          "id": "wall-191",
+          "kind": "interior",
+          "points": [
+            [
+              0.841518,
+              0.452566
+            ],
+            [
+              0.81473,
+              0.452489
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.587,
+          "sourceBounds": {
+            "u0": 0.8147,
+            "v0": 0.4525,
+            "u1": 0.8415,
+            "v1": 0.4526
+          }
+        },
+        {
+          "id": "wall-192",
+          "kind": "interior",
+          "points": [
+            [
+              0.889135,
+              0.520269
+            ],
+            [
+              0.915923,
+              0.520331
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.587,
+          "sourceBounds": {
+            "u0": 0.8891,
+            "v0": 0.5203,
+            "u1": 0.9159,
+            "v1": 0.5203
+          }
+        },
+        {
+          "id": "wall-193",
+          "kind": "interior",
+          "points": [
+            [
+              0.390096,
+              0.451128
+            ],
+            [
+              0.36646,
+              0.468112
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.584,
+          "sourceBounds": {
+            "u0": 0.3665,
+            "v0": 0.4511,
+            "u1": 0.3901,
+            "v1": 0.4681
+          }
+        },
+        {
+          "id": "wall-194",
+          "kind": "interior",
+          "points": [
+            [
+              0.75044,
+              0.303928
+            ],
+            [
+              0.725662,
+              0.31594
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.584,
+          "sourceBounds": {
+            "u0": 0.7257,
+            "v0": 0.3039,
+            "u1": 0.7504,
+            "v1": 0.3159
+          }
+        },
+        {
+          "id": "wall-195",
+          "kind": "interior",
+          "points": [
+            [
+              0.371336,
+              0.458366
+            ],
+            [
+              0.345872,
+              0.463221
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.583,
+          "sourceBounds": {
+            "u0": 0.3459,
+            "v0": 0.4584,
+            "u1": 0.3713,
+            "v1": 0.4632
+          }
+        },
+        {
+          "id": "wall-196",
+          "kind": "interior",
+          "points": [
+            [
+              0.438335,
+              0.3351
+            ],
+            [
+              0.41298,
+              0.33882
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.582,
+          "sourceBounds": {
+            "u0": 0.413,
+            "v0": 0.3351,
+            "u1": 0.4383,
+            "v1": 0.3388
+          }
+        },
+        {
+          "id": "wall-197",
+          "kind": "interior",
+          "points": [
+            [
+              0.693495,
+              0.328989
+            ],
+            [
+              0.695858,
+              0.368872
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.582,
+          "sourceBounds": {
+            "u0": 0.6935,
+            "v0": 0.329,
+            "u1": 0.6959,
+            "v1": 0.3689
+          }
+        },
+        {
+          "id": "wall-198",
+          "kind": "interior",
+          "points": [
+            [
+              0.628796,
+              0.330365
+            ],
+            [
+              0.65405,
+              0.327176
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.581,
+          "sourceBounds": {
+            "u0": 0.6288,
+            "v0": 0.3272,
+            "u1": 0.6541,
+            "v1": 0.3304
+          }
+        },
+        {
+          "id": "wall-199",
+          "kind": "interior",
+          "points": [
+            [
+              0.769031,
+              0.457645
+            ],
+            [
+              0.768815,
+              0.417814
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.581,
+          "sourceBounds": {
+            "u0": 0.7688,
+            "v0": 0.4178,
+            "u1": 0.769,
+            "v1": 0.4576
+          }
+        },
+        {
+          "id": "wall-200",
+          "kind": "interior",
+          "points": [
+            [
+              0.916311,
+              0.663632
+            ],
+            [
+              0.916667,
+              0.623813
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.581,
+          "sourceBounds": {
+            "u0": 0.9163,
+            "v0": 0.6238,
+            "u1": 0.9167,
+            "v1": 0.6636
+          }
+        },
+        {
+          "id": "wall-201",
+          "kind": "interior",
+          "points": [
+            [
+              0.814728,
+              0.483117
+            ],
+            [
+              0.84003,
+              0.483243
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.581,
+          "sourceBounds": {
+            "u0": 0.8147,
+            "v0": 0.4831,
+            "u1": 0.84,
+            "v1": 0.4832
+          }
+        },
+        {
+          "id": "wall-202",
+          "kind": "interior",
+          "points": [
+            [
+              0.337086,
+              0.757285
+            ],
+            [
+              0.325512,
+              0.790343
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.576,
+          "sourceBounds": {
+            "u0": 0.3255,
+            "v0": 0.7573,
+            "u1": 0.3371,
+            "v1": 0.7903
+          }
+        },
+        {
+          "id": "wall-203",
+          "kind": "interior",
+          "points": [
+            [
+              0.414345,
+              0.334328
+            ],
+            [
+              0.438231,
+              0.330988
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.576,
+          "sourceBounds": {
+            "u0": 0.4143,
+            "v0": 0.331,
+            "u1": 0.4382,
+            "v1": 0.3343
+          }
+        },
+        {
+          "id": "wall-204",
+          "kind": "interior",
+          "points": [
+            [
+              0.486727,
+              0.347502
+            ],
+            [
+              0.48867,
+              0.385087
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.576,
+          "sourceBounds": {
+            "u0": 0.4867,
+            "v0": 0.3475,
+            "u1": 0.4887,
+            "v1": 0.3851
+          }
+        },
+        {
+          "id": "wall-205",
+          "kind": "interior",
+          "points": [
+            [
+              0.629636,
+              0.370917
+            ],
+            [
+              0.627918,
+              0.333322
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.576,
+          "sourceBounds": {
+            "u0": 0.6279,
+            "v0": 0.3333,
+            "u1": 0.6296,
+            "v1": 0.3709
+          }
+        },
+        {
+          "id": "wall-206",
+          "kind": "interior",
+          "points": [
+            [
+              0.892074,
+              0.547453
+            ],
+            [
+              0.915903,
+              0.548171
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.575,
+          "sourceBounds": {
+            "u0": 0.8921,
+            "v0": 0.5475,
+            "u1": 0.9159,
+            "v1": 0.5482
+          }
+        },
+        {
+          "id": "wall-207",
+          "kind": "exterior",
+          "points": [
+            [
+              0.069703,
+              0.747879
+            ],
+            [
+              0.070131,
+              0.785362
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.575,
+          "sourceBounds": {
+            "u0": 0.0697,
+            "v0": 0.7479,
+            "u1": 0.0701,
+            "v1": 0.7854
+          }
+        },
+        {
+          "id": "wall-208",
+          "kind": "interior",
+          "points": [
+            [
+              0.90746,
+              0.471683
+            ],
+            [
+              0.907364,
+              0.434221
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.575,
+          "sourceBounds": {
+            "u0": 0.9074,
+            "v0": 0.4342,
+            "u1": 0.9075,
+            "v1": 0.4717
+          }
+        },
+        {
+          "id": "wall-209",
+          "kind": "interior",
+          "points": [
+            [
+              0.34445,
+              0.461962
+            ],
+            [
+              0.321551,
+              0.469029
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.573,
+          "sourceBounds": {
+            "u0": 0.3216,
+            "v0": 0.462,
+            "u1": 0.3445,
+            "v1": 0.469
+          }
+        },
+        {
+          "id": "wall-210",
+          "kind": "interior",
+          "points": [
+            [
+              0.238774,
+              0.699959
+            ],
+            [
+              0.26118,
+              0.69673
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.57,
+          "sourceBounds": {
+            "u0": 0.2388,
+            "v0": 0.6967,
+            "u1": 0.2612,
+            "v1": 0.7
+          }
+        },
+        {
+          "id": "wall-211",
+          "kind": "interior",
+          "points": [
+            [
+              0.197148,
+              0.597661
+            ],
+            [
+              0.174741,
+              0.600856
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.57,
+          "sourceBounds": {
+            "u0": 0.1747,
+            "v0": 0.5977,
+            "u1": 0.1971,
+            "v1": 0.6009
+          }
+        },
+        {
+          "id": "wall-212",
+          "kind": "interior",
+          "points": [
+            [
+              0.255225,
+              0.464947
+            ],
+            [
+              0.232815,
+              0.468046
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.57,
+          "sourceBounds": {
+            "u0": 0.2328,
+            "v0": 0.4649,
+            "u1": 0.2552,
+            "v1": 0.468
+          }
+        },
+        {
+          "id": "wall-213",
+          "kind": "interior",
+          "points": [
+            [
+              0.344578,
+              0.39374
+            ],
+            [
+              0.322161,
+              0.396547
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.57,
+          "sourceBounds": {
+            "u0": 0.3222,
+            "v0": 0.3937,
+            "u1": 0.3446,
+            "v1": 0.3965
+          }
+        },
+        {
+          "id": "wall-214",
+          "kind": "interior",
+          "points": [
+            [
+              0.174568,
+              0.368473
+            ],
+            [
+              0.172147,
+              0.333521
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.569,
+          "sourceBounds": {
+            "u0": 0.1721,
+            "v0": 0.3335,
+            "u1": 0.1746,
+            "v1": 0.3685
+          }
+        },
+        {
+          "id": "wall-215",
+          "kind": "interior",
+          "points": [
+            [
+              0.872088,
+              0.474019
+            ],
+            [
+              0.872122,
+              0.438903
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.569,
+          "sourceBounds": {
+            "u0": 0.8721,
+            "v0": 0.4389,
+            "u1": 0.8721,
+            "v1": 0.474
+          }
+        },
+        {
+          "id": "wall-216",
+          "kind": "interior",
+          "points": [
+            [
+              0.772745,
+              0.420177
+            ],
+            [
+              0.77272,
+              0.455292
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.569,
+          "sourceBounds": {
+            "u0": 0.7727,
+            "v0": 0.4202,
+            "u1": 0.7727,
+            "v1": 0.4553
+          }
+        },
+        {
+          "id": "wall-217",
+          "kind": "interior",
+          "points": [
+            [
+              0.897186,
+              0.436563
+            ],
+            [
+              0.897202,
+              0.471677
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.569,
+          "sourceBounds": {
+            "u0": 0.8972,
+            "v0": 0.4366,
+            "u1": 0.8972,
+            "v1": 0.4717
+          }
+        },
+        {
+          "id": "wall-218",
+          "kind": "interior",
+          "points": [
+            [
+              0.91741,
+              0.525929
+            ],
+            [
+              0.895088,
+              0.525958
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.569,
+          "sourceBounds": {
+            "u0": 0.8951,
+            "v0": 0.5259,
+            "u1": 0.9174,
+            "v1": 0.526
+          }
+        },
+        {
+          "id": "wall-219",
+          "kind": "interior",
+          "points": [
+            [
+              0.204087,
+              0.362005
+            ],
+            [
+              0.201775,
+              0.328862
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.565,
+          "sourceBounds": {
+            "u0": 0.2018,
+            "v0": 0.3289,
+            "u1": 0.2041,
+            "v1": 0.362
+          }
+        },
+        {
+          "id": "wall-220",
+          "kind": "interior",
+          "points": [
+            [
+              0.15563,
+              0.530247
+            ],
+            [
+              0.134572,
+              0.532941
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.565,
+          "sourceBounds": {
+            "u0": 0.1346,
+            "v0": 0.5302,
+            "u1": 0.1556,
+            "v1": 0.5329
+          }
+        },
+        {
+          "id": "wall-221",
+          "kind": "interior",
+          "points": [
+            [
+              0.13486,
+              0.338042
+            ],
+            [
+              0.136516,
+              0.371161
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.1349,
+            "v0": 0.338,
+            "u1": 0.1365,
+            "v1": 0.3712
+          }
+        },
+        {
+          "id": "wall-222",
+          "kind": "interior",
+          "points": [
+            [
+              0.771459,
+              0.416504
+            ],
+            [
+              0.792476,
+              0.418335
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.7715,
+            "v0": 0.4165,
+            "u1": 0.7925,
+            "v1": 0.4183
+          }
+        },
+        {
+          "id": "wall-223",
+          "kind": "interior",
+          "points": [
+            [
+              0.490382,
+              0.329441
+            ],
+            [
+              0.511175,
+              0.324351
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.4904,
+            "v0": 0.3244,
+            "u1": 0.5112,
+            "v1": 0.3294
+          }
+        },
+        {
+          "id": "wall-224",
+          "kind": "interior",
+          "points": [
+            [
+              0.252879,
+              0.322009
+            ],
+            [
+              0.255174,
+              0.354898
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.2529,
+            "v0": 0.322,
+            "u1": 0.2552,
+            "v1": 0.3549
+          }
+        },
+        {
+          "id": "wall-225",
+          "kind": "interior",
+          "points": [
+            [
+              0.161504,
+              0.493474
+            ],
+            [
+              0.140581,
+              0.496717
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.1406,
+            "v0": 0.4935,
+            "u1": 0.1615,
+            "v1": 0.4967
+          }
+        },
+        {
+          "id": "wall-226",
+          "kind": "interior",
+          "points": [
+            [
+              0.416428,
+              0.385217
+            ],
+            [
+              0.414372,
+              0.352304
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.4144,
+            "v0": 0.3523,
+            "u1": 0.4164,
+            "v1": 0.3852
+          }
+        },
+        {
+          "id": "wall-227",
+          "kind": "interior",
+          "points": [
+            [
+              0.183732,
+              0.694061
+            ],
+            [
+              0.185681,
+              0.726983
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.1837,
+            "v0": 0.6941,
+            "u1": 0.1857,
+            "v1": 0.727
+          }
+        },
+        {
+          "id": "wall-228",
+          "kind": "interior",
+          "points": [
+            [
+              0.159487,
+              0.368747
+            ],
+            [
+              0.157623,
+              0.33582
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.1576,
+            "v0": 0.3358,
+            "u1": 0.1595,
+            "v1": 0.3687
+          }
+        },
+        {
+          "id": "wall-229",
+          "kind": "interior",
+          "points": [
+            [
+              0.198683,
+              0.69171
+            ],
+            [
+              0.200527,
+              0.724639
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.1987,
+            "v0": 0.6917,
+            "u1": 0.2005,
+            "v1": 0.7246
+          }
+        },
+        {
+          "id": "wall-230",
+          "kind": "interior",
+          "points": [
+            [
+              0.656785,
+              0.291287
+            ],
+            [
+              0.658302,
+              0.324225
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.6568,
+            "v0": 0.2913,
+            "u1": 0.6583,
+            "v1": 0.3242
+          }
+        },
+        {
+          "id": "wall-231",
+          "kind": "interior",
+          "points": [
+            [
+              0.207959,
+              0.724611
+            ],
+            [
+              0.206462,
+              0.691673
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.2065,
+            "v0": 0.6917,
+            "u1": 0.208,
+            "v1": 0.7246
+          }
+        },
+        {
+          "id": "wall-232",
+          "kind": "interior",
+          "points": [
+            [
+              0.193068,
+              0.726947
+            ],
+            [
+              0.191639,
+              0.694009
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.1916,
+            "v0": 0.694,
+            "u1": 0.1931,
+            "v1": 0.7269
+          }
+        },
+        {
+          "id": "wall-233",
+          "kind": "interior",
+          "points": [
+            [
+              0.390417,
+              0.371042
+            ],
+            [
+              0.391781,
+              0.403979
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.3904,
+            "v0": 0.371,
+            "u1": 0.3918,
+            "v1": 0.404
+          }
+        },
+        {
+          "id": "wall-234",
+          "kind": "interior",
+          "points": [
+            [
+              0.164306,
+              0.333581
+            ],
+            [
+              0.165669,
+              0.366517
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.1643,
+            "v0": 0.3336,
+            "u1": 0.1657,
+            "v1": 0.3665
+          }
+        },
+        {
+          "id": "wall-235",
+          "kind": "interior",
+          "points": [
+            [
+              0.209001,
+              0.328762
+            ],
+            [
+              0.21017,
+              0.361692
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.209,
+            "v0": 0.3288,
+            "u1": 0.2102,
+            "v1": 0.3617
+          }
+        },
+        {
+          "id": "wall-236",
+          "kind": "interior",
+          "points": [
+            [
+              0.277478,
+              0.352427
+            ],
+            [
+              0.276892,
+              0.319485
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.2769,
+            "v0": 0.3195,
+            "u1": 0.2775,
+            "v1": 0.3524
+          }
+        },
+        {
+          "id": "wall-237",
+          "kind": "interior",
+          "points": [
+            [
+              0.238802,
+              0.324116
+            ],
+            [
+              0.23961,
+              0.357019
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.2388,
+            "v0": 0.3241,
+            "u1": 0.2396,
+            "v1": 0.357
+          }
+        },
+        {
+          "id": "wall-238",
+          "kind": "interior",
+          "points": [
+            [
+              0.178259,
+              0.729119
+            ],
+            [
+              0.176796,
+              0.696345
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.1768,
+            "v0": 0.6963,
+            "u1": 0.1783,
+            "v1": 0.7291
+          }
+        },
+        {
+          "id": "wall-239",
+          "kind": "interior",
+          "points": [
+            [
+              0.143184,
+              0.548971
+            ],
+            [
+              0.144708,
+              0.581739
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.1432,
+            "v0": 0.549,
+            "u1": 0.1447,
+            "v1": 0.5817
+          }
+        },
+        {
+          "id": "wall-240",
+          "kind": "interior",
+          "points": [
+            [
+              0.49194,
+              0.448856
+            ],
+            [
+              0.471101,
+              0.451052
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.4711,
+            "v0": 0.4489,
+            "u1": 0.4919,
+            "v1": 0.4511
+          }
+        },
+        {
+          "id": "wall-241",
+          "kind": "interior",
+          "points": [
+            [
+              0.390574,
+              0.407455
+            ],
+            [
+              0.369753,
+              0.410046
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.3698,
+            "v0": 0.4075,
+            "u1": 0.3906,
+            "v1": 0.41
+          }
+        },
+        {
+          "id": "wall-242",
+          "kind": "interior",
+          "points": [
+            [
+              0.465122,
+              0.45239
+            ],
+            [
+              0.444305,
+              0.455052
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.4443,
+            "v0": 0.4524,
+            "u1": 0.4651,
+            "v1": 0.4551
+          }
+        },
+        {
+          "id": "wall-243",
+          "kind": "interior",
+          "points": [
+            [
+              0.680774,
+              0.328322
+            ],
+            [
+              0.659959,
+              0.331007
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.66,
+            "v0": 0.3283,
+            "u1": 0.6808,
+            "v1": 0.331
+          }
+        },
+        {
+          "id": "wall-244",
+          "kind": "interior",
+          "points": [
+            [
+              0.263247,
+              0.354556
+            ],
+            [
+              0.2615,
+              0.321819
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.2615,
+            "v0": 0.3218,
+            "u1": 0.2632,
+            "v1": 0.3546
+          }
+        },
+        {
+          "id": "wall-245",
+          "kind": "interior",
+          "points": [
+            [
+              0.481102,
+              0.34297
+            ],
+            [
+              0.482857,
+              0.375706
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.4811,
+            "v0": 0.343,
+            "u1": 0.4829,
+            "v1": 0.3757
+          }
+        },
+        {
+          "id": "wall-246",
+          "kind": "interior",
+          "points": [
+            [
+              0.438384,
+              0.45541
+            ],
+            [
+              0.417585,
+              0.458345
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.4176,
+            "v0": 0.4554,
+            "u1": 0.4384,
+            "v1": 0.4583
+          }
+        },
+        {
+          "id": "wall-247",
+          "kind": "interior",
+          "points": [
+            [
+              0.179422,
+              0.331219
+            ],
+            [
+              0.180391,
+              0.364028
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.1794,
+            "v0": 0.3312,
+            "u1": 0.1804,
+            "v1": 0.364
+          }
+        },
+        {
+          "id": "wall-248",
+          "kind": "interior",
+          "points": [
+            [
+              0.282368,
+              0.317356
+            ],
+            [
+              0.284433,
+              0.350037
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.2824,
+            "v0": 0.3174,
+            "u1": 0.2844,
+            "v1": 0.35
+          }
+        },
+        {
+          "id": "wall-249",
+          "kind": "interior",
+          "points": [
+            [
+              0.130018,
+              0.373153
+            ],
+            [
+              0.127898,
+              0.340483
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.564,
+          "sourceBounds": {
+            "u0": 0.1279,
+            "v0": 0.3405,
+            "u1": 0.13,
+            "v1": 0.3732
+          }
+        },
+        {
+          "id": "wall-250",
+          "kind": "interior",
+          "points": [
+            [
+              0.247782,
+              0.356975
+            ],
+            [
+              0.247156,
+              0.324163
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.563,
+          "sourceBounds": {
+            "u0": 0.2472,
+            "v0": 0.3242,
+            "u1": 0.2478,
+            "v1": 0.357
+          }
+        },
+        {
+          "id": "wall-251",
+          "kind": "interior",
+          "points": [
+            [
+              0.234093,
+              0.359091
+            ],
+            [
+              0.231627,
+              0.326502
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.563,
+          "sourceBounds": {
+            "u0": 0.2316,
+            "v0": 0.3265,
+            "u1": 0.2341,
+            "v1": 0.3591
+          }
+        },
+        {
+          "id": "wall-252",
+          "kind": "interior",
+          "points": [
+            [
+              0.87208,
+              0.434223
+            ],
+            [
+              0.872079,
+              0.401451
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.563,
+          "sourceBounds": {
+            "u0": 0.8721,
+            "v0": 0.4015,
+            "u1": 0.8721,
+            "v1": 0.4342
+          }
+        },
+        {
+          "id": "wall-253",
+          "kind": "interior",
+          "points": [
+            [
+              0.898065,
+              0.612667
+            ],
+            [
+              0.877232,
+              0.612656
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.563,
+          "sourceBounds": {
+            "u0": 0.8772,
+            "v0": 0.6127,
+            "u1": 0.8981,
+            "v1": 0.6127
+          }
+        },
+        {
+          "id": "wall-254",
+          "kind": "interior",
+          "points": [
+            [
+              0.370066,
+              0.472695
+            ],
+            [
+              0.389137,
+              0.459971
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.563,
+          "sourceBounds": {
+            "u0": 0.3701,
+            "v0": 0.46,
+            "u1": 0.3891,
+            "v1": 0.4727
+          }
+        },
+        {
+          "id": "wall-255",
+          "kind": "interior",
+          "points": [
+            [
+              0.576614,
+              0.249147
+            ],
+            [
+              0.556962,
+              0.25647
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.561,
+          "sourceBounds": {
+            "u0": 0.557,
+            "v0": 0.2491,
+            "u1": 0.5766,
+            "v1": 0.2565
+          }
+        },
+        {
+          "id": "wall-256",
+          "kind": "interior",
+          "points": [
+            [
+              0.388922,
+              0.463952
+            ],
+            [
+              0.370934,
+              0.477567
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.56,
+          "sourceBounds": {
+            "u0": 0.3709,
+            "v0": 0.464,
+            "u1": 0.3889,
+            "v1": 0.4776
+          }
+        },
+        {
+          "id": "wall-257",
+          "kind": "interior",
+          "points": [
+            [
+              0.646683,
+              0.252397
+            ],
+            [
+              0.627085,
+              0.249151
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.559,
+          "sourceBounds": {
+            "u0": 0.6271,
+            "v0": 0.2492,
+            "u1": 0.6467,
+            "v1": 0.2524
+          }
+        },
+        {
+          "id": "wall-258",
+          "kind": "interior",
+          "points": [
+            [
+              0.189025,
+              0.364274
+            ],
+            [
+              0.187462,
+              0.333479
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.559,
+          "sourceBounds": {
+            "u0": 0.1875,
+            "v0": 0.3335,
+            "u1": 0.189,
+            "v1": 0.3643
+          }
+        },
+        {
+          "id": "wall-259",
+          "kind": "interior",
+          "points": [
+            [
+              0.49627,
+              0.445767
+            ],
+            [
+              0.497615,
+              0.476535
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.4963,
+            "v0": 0.4458,
+            "u1": 0.4976,
+            "v1": 0.4765
+          }
+        },
+        {
+          "id": "wall-260",
+          "kind": "interior",
+          "points": [
+            [
+              0.370404,
+              0.773476
+            ],
+            [
+              0.368065,
+              0.804028
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.3681,
+            "v0": 0.7735,
+            "u1": 0.3704,
+            "v1": 0.804
+          }
+        },
+        {
+          "id": "wall-261",
+          "kind": "interior",
+          "points": [
+            [
+              0.474192,
+              0.375661
+            ],
+            [
+              0.472016,
+              0.345089
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.472,
+            "v0": 0.3451,
+            "u1": 0.4742,
+            "v1": 0.3757
+          }
+        },
+        {
+          "id": "wall-262",
+          "kind": "interior",
+          "points": [
+            [
+              0.423188,
+              0.352323
+            ],
+            [
+              0.425207,
+              0.38291
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.4232,
+            "v0": 0.3523,
+            "u1": 0.4252,
+            "v1": 0.3829
+          }
+        },
+        {
+          "id": "wall-263",
+          "kind": "interior",
+          "points": [
+            [
+              0.662927,
+              0.363673
+            ],
+            [
+              0.682382,
+              0.360864
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.6629,
+            "v0": 0.3609,
+            "u1": 0.6824,
+            "v1": 0.3637
+          }
+        },
+        {
+          "id": "wall-264",
+          "kind": "interior",
+          "points": [
+            [
+              0.213588,
+              0.691707
+            ],
+            [
+              0.215311,
+              0.722312
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.2136,
+            "v0": 0.6917,
+            "u1": 0.2153,
+            "v1": 0.7223
+          }
+        },
+        {
+          "id": "wall-265",
+          "kind": "interior",
+          "points": [
+            [
+              0.226212,
+              0.689266
+            ],
+            [
+              0.227935,
+              0.719871
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.2262,
+            "v0": 0.6893,
+            "u1": 0.2279,
+            "v1": 0.7199
+          }
+        },
+        {
+          "id": "wall-266",
+          "kind": "interior",
+          "points": [
+            [
+              0.193845,
+              0.333412
+            ],
+            [
+              0.195532,
+              0.364019
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.1938,
+            "v0": 0.3334,
+            "u1": 0.1955,
+            "v1": 0.364
+          }
+        },
+        {
+          "id": "wall-267",
+          "kind": "interior",
+          "points": [
+            [
+              0.268118,
+              0.321749
+            ],
+            [
+              0.269525,
+              0.352358
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.2681,
+            "v0": 0.3217,
+            "u1": 0.2695,
+            "v1": 0.3524
+          }
+        },
+        {
+          "id": "wall-268",
+          "kind": "interior",
+          "points": [
+            [
+              0.632265,
+              0.338032
+            ],
+            [
+              0.63357,
+              0.368639
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.6323,
+            "v0": 0.338,
+            "u1": 0.6336,
+            "v1": 0.3686
+          }
+        },
+        {
+          "id": "wall-269",
+          "kind": "interior",
+          "points": [
+            [
+              0.175075,
+              0.546555
+            ],
+            [
+              0.176607,
+              0.57698
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.1751,
+            "v0": 0.5466,
+            "u1": 0.1766,
+            "v1": 0.577
+          }
+        },
+        {
+          "id": "wall-270",
+          "kind": "interior",
+          "points": [
+            [
+              0.17038,
+              0.523031
+            ],
+            [
+              0.189729,
+              0.520773
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.1704,
+            "v0": 0.5208,
+            "u1": 0.1897,
+            "v1": 0.523
+          }
+        },
+        {
+          "id": "wall-271",
+          "kind": "interior",
+          "points": [
+            [
+              0.636095,
+              0.36504
+            ],
+            [
+              0.655435,
+              0.362602
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.6361,
+            "v0": 0.3626,
+            "u1": 0.6554,
+            "v1": 0.365
+          }
+        },
+        {
+          "id": "wall-272",
+          "kind": "interior",
+          "points": [
+            [
+              0.655154,
+              0.324249
+            ],
+            [
+              0.653582,
+              0.293829
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.6536,
+            "v0": 0.2938,
+            "u1": 0.6552,
+            "v1": 0.3242
+          }
+        },
+        {
+          "id": "wall-273",
+          "kind": "interior",
+          "points": [
+            [
+              0.659947,
+              0.326103
+            ],
+            [
+              0.679281,
+              0.323559
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.6599,
+            "v0": 0.3236,
+            "u1": 0.6793,
+            "v1": 0.3261
+          }
+        },
+        {
+          "id": "wall-274",
+          "kind": "interior",
+          "points": [
+            [
+              0.15008,
+              0.579284
+            ],
+            [
+              0.148458,
+              0.548871
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.1485,
+            "v0": 0.5489,
+            "u1": 0.1501,
+            "v1": 0.5793
+          }
+        },
+        {
+          "id": "wall-275",
+          "kind": "interior",
+          "points": [
+            [
+              0.309407,
+              0.3803
+            ],
+            [
+              0.311049,
+              0.41071
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.3094,
+            "v0": 0.3803,
+            "u1": 0.311,
+            "v1": 0.4107
+          }
+        },
+        {
+          "id": "wall-276",
+          "kind": "interior",
+          "points": [
+            [
+              0.173363,
+              0.595729
+            ],
+            [
+              0.192723,
+              0.593765
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.1734,
+            "v0": 0.5938,
+            "u1": 0.1927,
+            "v1": 0.5957
+          }
+        },
+        {
+          "id": "wall-277",
+          "kind": "interior",
+          "points": [
+            [
+              0.204613,
+              0.665964
+            ],
+            [
+              0.204148,
+              0.635495
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.558,
+          "sourceBounds": {
+            "u0": 0.2041,
+            "v0": 0.6355,
+            "u1": 0.2046,
+            "v1": 0.666
+          }
+        },
+        {
+          "id": "wall-278",
+          "kind": "interior",
+          "points": [
+            [
+              0.843292,
+              0.544246
+            ],
+            [
+              0.843484,
+              0.513795
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.557,
+          "sourceBounds": {
+            "u0": 0.8433,
+            "v0": 0.5138,
+            "u1": 0.8435,
+            "v1": 0.5442
+          }
+        },
+        {
+          "id": "wall-279",
+          "kind": "interior",
+          "points": [
+            [
+              0.871289,
+              0.612852
+            ],
+            [
+              0.851932,
+              0.612566
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.557,
+          "sourceBounds": {
+            "u0": 0.8519,
+            "v0": 0.6126,
+            "u1": 0.8713,
+            "v1": 0.6129
+          }
+        },
+        {
+          "id": "wall-280",
+          "kind": "interior",
+          "points": [
+            [
+              0.877229,
+              0.66292
+            ],
+            [
+              0.896584,
+              0.662687
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.557,
+          "sourceBounds": {
+            "u0": 0.8772,
+            "v0": 0.6627,
+            "u1": 0.8966,
+            "v1": 0.6629
+          }
+        },
+        {
+          "id": "wall-281",
+          "kind": "interior",
+          "points": [
+            [
+              0.851931,
+              0.662904
+            ],
+            [
+              0.871286,
+              0.662687
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.557,
+          "sourceBounds": {
+            "u0": 0.8519,
+            "v0": 0.6627,
+            "u1": 0.8713,
+            "v1": 0.6629
+          }
+        },
+        {
+          "id": "wall-282",
+          "kind": "interior",
+          "points": [
+            [
+              0.414182,
+              0.488086
+            ],
+            [
+              0.413022,
+              0.457765
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.557,
+          "sourceBounds": {
+            "u0": 0.413,
+            "v0": 0.4578,
+            "u1": 0.4142,
+            "v1": 0.4881
+          }
+        },
+        {
+          "id": "wall-283",
+          "kind": "interior",
+          "points": [
+            [
+              0.747821,
+              0.436459
+            ],
+            [
+              0.732969,
+              0.417676
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.556,
+          "sourceBounds": {
+            "u0": 0.733,
+            "v0": 0.4177,
+            "u1": 0.7478,
+            "v1": 0.4365
+          }
+        },
+        {
+          "id": "wall-284",
+          "kind": "interior",
+          "points": [
+            [
+              0.269618,
+              0.628087
+            ],
+            [
+              0.271569,
+              0.656603
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.553,
+          "sourceBounds": {
+            "u0": 0.2696,
+            "v0": 0.6281,
+            "u1": 0.2716,
+            "v1": 0.6566
+          }
+        },
+        {
+          "id": "wall-285",
+          "kind": "interior",
+          "points": [
+            [
+              0.149471,
+              0.335684
+            ],
+            [
+              0.151309,
+              0.364193
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.553,
+          "sourceBounds": {
+            "u0": 0.1495,
+            "v0": 0.3357,
+            "u1": 0.1513,
+            "v1": 0.3642
+          }
+        },
+        {
+          "id": "wall-286",
+          "kind": "interior",
+          "points": [
+            [
+              0.186872,
+              0.490508
+            ],
+            [
+              0.168782,
+              0.492636
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.553,
+          "sourceBounds": {
+            "u0": 0.1688,
+            "v0": 0.4905,
+            "u1": 0.1869,
+            "v1": 0.4926
+          }
+        },
+        {
+          "id": "wall-287",
+          "kind": "interior",
+          "points": [
+            [
+              0.560131,
+              0.298969
+            ],
+            [
+              0.578089,
+              0.295636
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.5601,
+            "v0": 0.2956,
+            "u1": 0.5781,
+            "v1": 0.299
+          }
+        },
+        {
+          "id": "wall-288",
+          "kind": "interior",
+          "points": [
+            [
+              0.513982,
+              0.351225
+            ],
+            [
+              0.49636,
+              0.357533
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.4964,
+            "v0": 0.3512,
+            "u1": 0.514,
+            "v1": 0.3575
+          }
+        },
+        {
+          "id": "wall-289",
+          "kind": "interior",
+          "points": [
+            [
+              0.921106,
+              0.495019
+            ],
+            [
+              0.920139,
+              0.523404
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.9201,
+            "v0": 0.495,
+            "u1": 0.9211,
+            "v1": 0.5234
+          }
+        },
+        {
+          "id": "wall-290",
+          "kind": "interior",
+          "points": [
+            [
+              0.209801,
+              0.469252
+            ],
+            [
+              0.211117,
+              0.497533
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.2098,
+            "v0": 0.4693,
+            "u1": 0.2111,
+            "v1": 0.4975
+          }
+        },
+        {
+          "id": "wall-291",
+          "kind": "interior",
+          "points": [
+            [
+              0.750959,
+              0.279706
+            ],
+            [
+              0.752148,
+              0.307982
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.751,
+            "v0": 0.2797,
+            "u1": 0.7521,
+            "v1": 0.308
+          }
+        },
+        {
+          "id": "wall-292",
+          "kind": "interior",
+          "points": [
+            [
+              0.074123,
+              0.778407
+            ],
+            [
+              0.073198,
+              0.750151
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.0732,
+            "v0": 0.7502,
+            "u1": 0.0741,
+            "v1": 0.7784
+          }
+        },
+        {
+          "id": "wall-293",
+          "kind": "interior",
+          "points": [
+            [
+              0.417247,
+              0.354656
+            ],
+            [
+              0.418748,
+              0.382745
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.4172,
+            "v0": 0.3547,
+            "u1": 0.4187,
+            "v1": 0.3827
+          }
+        },
+        {
+          "id": "wall-294",
+          "kind": "interior",
+          "points": [
+            [
+              0.388854,
+              0.399152
+            ],
+            [
+              0.387203,
+              0.371085
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.3872,
+            "v0": 0.3711,
+            "u1": 0.3889,
+            "v1": 0.3992
+          }
+        },
+        {
+          "id": "wall-295",
+          "kind": "interior",
+          "points": [
+            [
+              0.206112,
+              0.394669
+            ],
+            [
+              0.188238,
+              0.396637
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.1882,
+            "v0": 0.3947,
+            "u1": 0.2061,
+            "v1": 0.3966
+          }
+        },
+        {
+          "id": "wall-296",
+          "kind": "interior",
+          "points": [
+            [
+              0.415934,
+              0.397124
+            ],
+            [
+              0.433821,
+              0.39573
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.4159,
+            "v0": 0.3957,
+            "u1": 0.4338,
+            "v1": 0.3971
+          }
+        },
+        {
+          "id": "wall-297",
+          "kind": "interior",
+          "points": [
+            [
+              0.734844,
+              0.412247
+            ],
+            [
+              0.748737,
+              0.430006
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.7348,
+            "v0": 0.4122,
+            "u1": 0.7487,
+            "v1": 0.43
+          }
+        },
+        {
+          "id": "wall-298",
+          "kind": "interior",
+          "points": [
+            [
+              0.440608,
+              0.483517
+            ],
+            [
+              0.438085,
+              0.455659
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.4381,
+            "v0": 0.4557,
+            "u1": 0.4406,
+            "v1": 0.4835
+          }
+        },
+        {
+          "id": "wall-299",
+          "kind": "interior",
+          "points": [
+            [
+              0.444175,
+              0.455243
+            ],
+            [
+              0.444539,
+              0.483369
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.4442,
+            "v0": 0.4552,
+            "u1": 0.4445,
+            "v1": 0.4834
+          }
+        },
+        {
+          "id": "wall-300",
+          "kind": "interior",
+          "points": [
+            [
+              0.19186,
+              0.471658
+            ],
+            [
+              0.192184,
+              0.499781
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.552,
+          "sourceBounds": {
+            "u0": 0.1919,
+            "v0": 0.4717,
+            "u1": 0.1922,
+            "v1": 0.4998
+          }
+        },
+        {
+          "id": "wall-301",
+          "kind": "interior",
+          "points": [
+            [
+              0.774552,
+              0.457241
+            ],
+            [
+              0.792419,
+              0.457032
+            ]
+          ],
+          "thicknessMeters": 0.18,
+          "heightMeters": 3.0,
+          "source": "raster",
+          "confidence": 0.551,
+          "sourceBounds": {
+            "u0": 0.7746,
+            "v0": 0.457,
+            "u1": 0.7924,
+            "v1": 0.4572
+          }
+        }
+      ],
+      "spaces": [
+        {
+          "id": "space-1",
+          "kind": "room",
+          "label": "an",
+          "polygon": [
+            [
+              0.390476,
+              0.297753
+            ],
+            [
+              0.177381,
+              0.2603
+            ],
+            [
+              0.145238,
+              0.348315
+            ],
+            [
+              0.142857,
+              0.367041
+            ],
+            [
+              0.146429,
+              0.383895
+            ],
+            [
+              0.138095,
+              0.393258
+            ],
+            [
+              0.134524,
+              0.389513
+            ],
+            [
+              0.128571,
+              0.395131
+            ],
+            [
+              0.107143,
+              0.453184
+            ],
+            [
+              0.079762,
+              0.642322
+            ],
+            [
+              0.089286,
+              0.674157
+            ],
+            [
+              0.128571,
+              0.741573
+            ],
+            [
+              0.15,
+              0.705993
+            ],
+            [
+              0.153571,
+              0.705993
+            ],
+            [
+              0.164286,
+              0.67603
+            ],
+            [
+              0.17381,
+              0.666667
+            ],
+            [
+              0.217857,
+              0.588015
+            ],
+            [
+              0.261905,
+              0.582397
+            ],
+            [
+              0.258333,
+              0.516854
+            ],
+            [
+              0.277381,
+              0.485019
+            ],
+            [
+              0.282143,
+              0.488764
+            ],
+            [
+              0.282143,
+              0.475655
+            ],
+            [
+              0.322619,
+              0.406367
+            ],
+            [
+              0.320238,
+              0.400749
+            ],
+            [
+              0.319048,
+              0.410112
+            ],
+            [
+              0.311905,
+              0.40824
+            ],
+            [
+              0.310714,
+              0.38015
+            ],
+            [
+              0.340476,
+              0.374532
+            ],
+            [
+              0.355952,
+              0.359551
+            ],
+            [
+              0.353571,
+              0.35206
+            ],
+            [
+              0.359524,
+              0.342697
+            ],
+            [
+              0.369048,
+              0.342697
+            ],
+            [
+              0.371429,
+              0.35206
+            ],
+            [
+              0.384524,
+              0.350187
+            ],
+            [
+              0.384524,
+              0.344569
+            ],
+            [
+              0.377381,
+              0.342697
+            ],
+            [
+              0.380952,
+              0.337079
+            ],
+            [
+              0.37381,
+              0.318352
+            ],
+            [
+              0.380952,
+              0.305243
+            ],
+            [
+              0.382143,
+              0.316479
+            ],
+            [
+              0.389286,
+              0.308989
+            ],
+            [
+              0.395238,
+              0.314607
+            ]
+          ],
+          "confidence": 0.6008742421865463,
+          "sourceBounds": {
+            "u0": 0.1806,
+            "v0": 0.5466,
+            "u1": 0.1894,
+            "v1": 0.581
+          }
+        },
+        {
+          "id": "space-2",
+          "kind": "room",
+          "label": "EF",
+          "polygon": [
+            [
+              0.544048,
+              0.479401
+            ],
+            [
+              0.479762,
+              0.368914
+            ],
+            [
+              0.477381,
+              0.372659
+            ],
+            [
+              0.47619,
+              0.363296
+            ],
+            [
+              0.433333,
+              0.290262
+            ],
+            [
+              0.409524,
+              0.297753
+            ],
+            [
+              0.389286,
+              0.29588
+            ],
+            [
+              0.395238,
+              0.303371
+            ],
+            [
+              0.396429,
+              0.314607
+            ],
+            [
+              0.389286,
+              0.310861
+            ],
+            [
+              0.382143,
+              0.318352
+            ],
+            [
+              0.380952,
+              0.307116
+            ],
+            [
+              0.375,
+              0.318352
+            ],
+            [
+              0.382143,
+              0.337079
+            ],
+            [
+              0.378571,
+              0.342697
+            ],
+            [
+              0.384524,
+              0.342697
+            ],
+            [
+              0.384524,
+              0.35206
+            ],
+            [
+              0.371429,
+              0.353933
+            ],
+            [
+              0.369048,
+              0.344569
+            ],
+            [
+              0.359524,
+              0.344569
+            ],
+            [
+              0.354762,
+              0.35206
+            ],
+            [
+              0.357143,
+              0.359551
+            ],
+            [
+              0.340476,
+              0.376404
+            ],
+            [
+              0.311905,
+              0.38015
+            ],
+            [
+              0.313095,
+              0.40824
+            ],
+            [
+              0.319048,
+              0.40824
+            ],
+            [
+              0.320238,
+              0.398876
+            ],
+            [
+              0.32381,
+              0.406367
+            ],
+            [
+              0.283333,
+              0.475655
+            ],
+            [
+              0.283333,
+              0.488764
+            ],
+            [
+              0.277381,
+              0.486891
+            ],
+            [
+              0.259524,
+              0.516854
+            ],
+            [
+              0.263095,
+              0.582397
+            ],
+            [
+              0.217857,
+              0.589888
+            ],
+            [
+              0.175,
+              0.666667
+            ],
+            [
+              0.165476,
+              0.67603
+            ],
+            [
+              0.154762,
+              0.705993
+            ],
+            [
+              0.129762,
+              0.7397
+            ],
+            [
+              0.130952,
+              0.750936
+            ],
+            [
+              0.140476,
+              0.773408
+            ],
+            [
+              0.140476,
+              0.782772
+            ],
+            [
+              0.288095,
+              0.855805
+            ],
+            [
+              0.296429,
+              0.844569
+            ],
+            [
+              0.314286,
+              0.794007
+            ],
+            [
+              0.328571,
+              0.782772
+            ],
+            [
+              0.339286,
+              0.756554
+            ],
+            [
+              0.35119,
+              0.764045
+            ],
+            [
+              0.358333,
+              0.7603
+            ],
+            [
+              0.330952,
+              0.741573
+            ],
+            [
+              0.322619,
+              0.544944
+            ],
+            [
+              0.352381,
+              0.529963
+            ],
+            [
+              0.397619,
+              0.518727
+            ],
+            [
+              0.42381,
+              0.518727
+            ],
+            [
+              0.434524,
+              0.526217
+            ],
+            [
+              0.436905,
+              0.518727
+            ],
+            [
+              0.525,
+              0.518727
+            ]
+          ],
+          "confidence": 0.5795687953631083,
+          "sourceBounds": {
+            "u0": 0.23,
+            "v0": 0.6135,
+            "u1": 0.245,
+            "v1": 0.6666
+          }
+        }
+      ],
+      "doors": [],
+      "shafts": [],
+      "elevators": [],
+      "staircases": [],
+      "labels": [
+        {
+          "id": "label-1",
+          "text": "10",
+          "kind": "room",
+          "center": [
+            0.28,
+            0.44684
+          ],
+          "bbox": {
+            "u0": 0.27125,
+            "v0": 0.433567,
+            "u1": 0.28875,
+            "v1": 0.460112
+          },
+          "confidence": 0.525
+        },
+        {
+          "id": "label-2",
+          "text": "an",
+          "kind": "room",
+          "center": [
+            0.185,
+            0.563834
+          ],
+          "bbox": {
+            "u0": 0.180625,
+            "v0": 0.546629,
+            "u1": 0.189375,
+            "v1": 0.581039
+          },
+          "confidence": 0.6035
+        },
+        {
+          "id": "label-3",
+          "text": "EF",
+          "kind": "room",
+          "center": [
+            0.2375,
+            0.640028
+          ],
+          "bbox": {
+            "u0": 0.23,
+            "v0": 0.613483,
+            "u1": 0.245,
+            "v1": 0.666573
+          },
+          "confidence": 0.5183
+        },
+        {
+          "id": "label-4",
+          "text": "10",
+          "kind": "room",
+          "center": [
+            0.18625,
+            0.636096
+          ],
+          "bbox": {
+            "u0": 0.175,
+            "v0": 0.622331,
+            "u1": 0.1975,
+            "v1": 0.64986
+          },
+          "confidence": 0.5947
+        }
+      ],
+      "recognition": {
+        "overallConfidence": 0.59,
+        "warnings": [
+          {
+            "code": "NO_SCALE",
+            "message": "未检测到可靠比例/尺寸链，导出的米制尺寸为演示默认值，已在坐标系统中标记 scaleKnown=false。",
+            "severity": "warn",
+            "confidence": 0.3
+          },
+          {
+            "code": "LOW_RESOLUTION",
+            "message": "图像短边低于 600px，文字和小符号可能不可靠。",
+            "severity": "warn",
+            "confidence": 0.25
+          },
+          {
+            "code": "PARSER_FALLBACK_MANUAL",
+            "message": "未找到电梯/梯门候选；请人工标记或上传带图例的图纸。",
+            "severity": "warn",
+            "confidence": 0.3
+          },
+          {
+            "code": "PARSER_FALLBACK_MANUAL",
+            "message": "本轮为自动识别草稿；墙体、房间和电梯候选均需在校对界面确认，不能直接发布。",
+            "severity": "info",
+            "confidence": 0.5
+          }
+        ]
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "code": "NO_SCALE",
+      "message": "未检测到可靠比例/尺寸链，导出的米制尺寸为演示默认值，已在坐标系统中标记 scaleKnown=false。",
+      "severity": "warn",
+      "confidence": 0.3
+    },
+    {
+      "code": "LOW_RESOLUTION",
+      "message": "图像短边低于 600px，文字和小符号可能不可靠。",
+      "severity": "warn",
+      "confidence": 0.25
+    },
+    {
+      "code": "PARSER_FALLBACK_MANUAL",
+      "message": "未找到电梯/梯门候选；请人工标记或上传带图例的图纸。",
+      "severity": "warn",
+      "confidence": 0.3
+    },
+    {
+      "code": "PARSER_FALLBACK_MANUAL",
+      "message": "本轮为自动识别草稿；墙体、房间和电梯候选均需在校对界面确认，不能直接发布。",
+      "severity": "info",
+      "confidence": 0.5
+    }
+  ]
+}

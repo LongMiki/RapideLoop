@@ -1,0 +1,26 @@
+{
+  "fileName": "liwan-house-skew-lowres.png",
+  "durationSeconds": 0.85,
+  "dimensions": [
+    595,
+    446
+  ],
+  "sourceKind": "scan",
+  "ocrCount": 15,
+  "wallCount": 148,
+  "spaceCount": 8,
+  "spaceMethod": "marker_watershed",
+  "labelsKeptAsRoomSeeds": [
+    "Room",
+    "Room",
+    "Room",
+    "Room",
+    "LIWAN",
+    "Room",
+    "Portico",
+    "Portico"
+  ],
+  "elevatorCandidates": [],
+  "status": "points_missing",
+  "overallConfidence": 0.59
+}

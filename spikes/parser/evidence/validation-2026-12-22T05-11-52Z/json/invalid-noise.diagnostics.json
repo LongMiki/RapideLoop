@@ -1,0 +1,17 @@
+{
+  "fileName": "invalid-noise.png",
+  "durationSeconds": 0.415,
+  "dimensions": [
+    620,
+    420
+  ],
+  "sourceKind": "raster",
+  "ocrCount": 0,
+  "wallCount": 0,
+  "spaceCount": 0,
+  "spaceMethod": "marker_watershed",
+  "labelsKeptAsRoomSeeds": [],
+  "elevatorCandidates": [],
+  "status": "recognition_failed",
+  "overallConfidence": 0.12
+}

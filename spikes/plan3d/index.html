@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RapideLoop · Plan ↔ 3D · Phase 0 validation</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/shared/design-tokens.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/plan3d/node_modules/three/build/three.module.js",
+      "three/addons/": "/plan3d/node_modules/three/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body data-mode="plan" data-theme="light">
+  <div id="stage" aria-label="RapideLoop 3D 平面舞台"></div>
+
+  <header class="hud-top">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <strong>RapideLoop</strong>
+        <small>Phase 0 · plan ↔ 3D validation</small>
+      </div>
+    </div>
+    <div class="top-inline">
+      <span class="geometry-badge">同一几何 · 同一场景</span>
+      <div class="mode-switch" role="group" aria-label="视图模式">
+        <button type="button" data-mode="plan" aria-pressed="true">平面</button>
+        <button type="button" data-mode="3d" aria-pressed="false">立体</button>
+      </div>
+      <button type="button" class="reset-button" data-action="reset">重置视角</button>
+    </div>
+  </header>
+
+  <aside class="hud-panel info-panel" aria-label="楼层与识别信息">
+    <div class="panel-kicker">FLOOR / TWIN</div>
+    <h1>3F <span>演示楼层</span></h1>
+    <p class="panel-lead">平面和立体共用同一个 Three.js 场景、同一组几何和同一个选中状态。</p>
+    <dl class="metrics">
+      <div><dt>房间与走廊</dt><dd id="metric-spaces">—</dd></div>
+      <div><dt>墙段</dt><dd id="metric-walls">—</dd></div>
+      <div><dt>梯门 / 井道</dt><dd id="metric-elevators">—</dd></div>
+      <div><dt>演示尺寸</dt><dd id="metric-size">—</dd></div>
+    </dl>
+    <div class="legend" aria-label="图层图例">
+      <span><i class="swatch room"></i>房间</span>
+      <span><i class="swatch corridor"></i>连廊</span>
+      <span><i class="swatch wall"></i>墙体</span>
+      <span><i class="swatch shaft"></i>井道</span>
+    </div>
+  </aside>
+
+  <aside class="hud-panel selection-panel" aria-label="选中状态">
+    <div class="panel-kicker">SELECTED</div>
+    <strong id="selected-name">梯门 A</strong>
+    <p>选中状态在平面 ↔ 立体的切换中保持。</p>
+    <div class="door-buttons" role="group" aria-label="选择梯门">
+      <button type="button" data-door="door-a" aria-pressed="true">梯门 A</button>
+      <button type="button" data-door="door-b" aria-pressed="false">梯门 B</button>
+    </div>
+    <p class="panel-note" id="transition-note" role="status" aria-live="polite">切换到立体时：墙体高度 0 → 3m，镜头平滑倾斜。</p>
+  </aside>
+
+  <div class="hud-hint">
+    <span class="hint-dot"></span>
+    <span id="control-hint">平面：拖动平移 · 滚轮缩放</span>
+  </div>
+
+  <div class="hud-metrics" aria-label="过渡与性能">
+    <span id="mode-readout">PLAN</span>
+    <span class="sep">/</span>
+    <span id="fps-readout">READY</span>
+  </div>
+
+  <noscript>需要启用 JavaScript 才能查看 Three.js 验证。</noscript>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

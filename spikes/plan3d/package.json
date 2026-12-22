@@ -1,0 +1,13 @@
+{
+  "name": "rapideloop-plan3d-spike",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Phase 0 Three.js validation: one TwinFloor geometry switches smoothly between plan and 3D.",
+  "scripts": {
+    "start": "node serve.cjs",
+    "check": "node check-plan3d.cjs"
+  },
+  "dependencies": {
+    "three": "^0.181.0"
+  }
+}

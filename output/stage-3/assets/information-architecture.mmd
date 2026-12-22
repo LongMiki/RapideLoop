@@ -1,0 +1,13 @@
+flowchart TD
+  ROOT[电梯困人事件处置] --> WORK[事件工作台]
+  ROOT --> HISTORY[历史事件]
+  WORK --> QUEUE[事件队列：全部 / 我的 / 待认领]
+  QUEUE --> DETAIL[稳定事件工作区]
+  DETAIL --> CONFIRM[事件确认：位置 / 来源 / 认领]
+  DETAIL --> CONTACT[联系记录：联系人 / 反馈 / 接单]
+  DETAIL --> PROGRESS[进展跟踪：到场 / 人员结果 / 交接]
+  DETAIL --> VERIFY[结果核验：依据 / 接管 / 关闭]
+  DETAIL --> TIMELINE[时间线：历史事实 / 追加更正]
+  CONFIRM --> AUX[折叠辅助：示意地图 / 设备资料]
+  HISTORY --> SEARCH[按关键词与状态查找]
+  SEARCH --> TIMELINE

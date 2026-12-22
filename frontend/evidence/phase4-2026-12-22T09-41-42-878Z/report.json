@@ -1,0 +1,339 @@
+{
+  "startedAt": "2026-12-22T09:41:42.878Z",
+  "base": "http://127.0.0.1:4173/app/",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "checks": [
+    {
+      "name": "通用识别 worker 在线",
+      "passed": true,
+      "detail": "{\"ok\":true,\"worker\":{\"status\":\"ok\",\"service\":\"rapidloop-floorplan-worker\",\"apiVersion\":\"0.1.0\",\"parser\":{\"id\":\"rl-floorplan-worker\",\"version\":\"0.2.0\"},\"python\":{\"version\":\"3.13.5\",\"implementation\":\"CPython\",\"executable\":\"D:\\\\anaconda3\\\\python.exe\"},\"features\":{\"raster\":true,\"ocr\":true,\"svg\":true,\"svg_paths\":true,\"pdf\":true,\"pdf_vector\":true,\"dxf\":false,\"dxf_dependency_present\":false,\"ifc\":false,\"ifc_dependency_present\":false,\"staircases\":true,\"preprocessing\":true,\"perspective_correction\":true,\"skew_correction\":true},\"optionalDependencies\":{\"rapidocr_onnxruntime\":{\"available\":true,\"distribution\":\"rapidocr-onnxruntime\",\"version\":\"1.2.3\",\"purpose\":\"OCR\",\"required\":true},\"onnxruntime\":{\"available\":true,\"distribution\":\"onnxruntime\",\"version\":\"1.32.0\",\"purpose\":\"OCR runtime\",\"required\":true},\"cv2\":{\"available\":true,\"distribution\":\"opencv-python\",\"version\":\"5.1.0.95\",\"purpose\":\"computer vision\",\"required\":true},\"numpy\":{\"available\":true,\"distribution\":\"numpy\",\"version\":\"2.1.3\",\"purpose\":\"numeric\",\"required\":true},\"skimage\":{\"available\":true,\"distribution\":\"scikit-image\",\"version\":\"0.25.0\",\"purpose\":\"segmentation\",\"required\":true},\"scipy\":{\"available\":true,\"distribution\":\"scipy\",\"version\":\"1.15.3\",\"purpose\":\"scientific\",\"required\":true},\"fastapi\":{\"available\":true,\"distribution\":\"fastapi\",\"version\":\"0.136.3\",\"purpose\":\"HTTP\",\"required\":true},\"uvicorn\":{\"available\":true,\"distribution\":\"uvicorn\",\"version\":\"0.48.0\",\"purpose\":\"HTTP\",\"required\":true},\"pydantic\":{\"available\":true,\"distribution\":\"pydantic\",\"version\":\"2.10.3\",\"purpose\":\"HTTP\",\"required\":true},\"multipart\":{\"available\":true,\"distribution\":\"python-multipart\",\"version\":\"0.0.37\",\"purpose\":\"HTTP form uploads\",\"required\":true},\"pymupdf\":{\"available\":true,\"distribution\":\"pymupdf\",\"version\":\"1.28.2\",\"purpose\":\"PDF\",\"required\":false},\"svgpathtools\":{\"available\":true,\"distribution\":\"svgpathtools\",\"version\":\"1.8.0\",\"purpose\":\"SVG path parsing\",\"required\":false},\"ezdxf\":{\"available\":false,\"distribution\":\"ezdxf\",\"version\":null,\"purpose\":\"DXF (optional)\",\"required\":false},\"ifcopenshell\":{\"available\":false,\"distribution\":\"ifcopenshell\",\"version\":null,\"purpose\":\"IFC (optional)\",\"required\":false},\"PIL\":{\"available\":true,\"distribution\":\"Pillow\",\"version\":\"12.1.1\",\"purpose\":\"raster decode\",\"required\":true}},\"supportedFormats\":{\"raster\":[\"png\",\"jpeg\",\"webp\",\"bmp\",\"tiff\"],\"vector\":[\"svg\",\"pdf\"],\"dependency_gated\":[\"dxf\",\"ifc\"]},\"defaultPort\":8790},\"url\":\"http://127.0.0.1:8790\"}"
+    },
+    {
+      "name": "worker 接口声明 Raster/Vector 能力",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "测试前重置地图状态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "真实图档样例列表包含扫描件与矢量",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "通用上传接口接受 3F 正常图",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "通用识别正常图返回 200 ok",
+      "passed": true,
+      "detail": "\"ok\""
+    },
+    {
+      "name": "通用识别输出完整 TwinFloor 拆分",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "通用识别保留来源/近似/对齐提示",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "通用识别输出候选绑定且不自动写入 deviceId",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "通用识别包含可解释警告与比例分类",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "同一字节改名后仍被内容识别",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "改名不改变几何哈希（内容驱动）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "识别成功但无梯门返回 422 点位缺失",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "点位缺失保留房间结构、手动校对和失败分类",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "旧“识别失败”文件名不决定结果（内容与正常图相同）",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "结构无法识别返回 422 而非静默成功",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "识别失败分类包含 structure_missing 且无几何",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "通用管线对非图内容返回可解释不支持",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "固定回归上传校验仍保留",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "真实扫描件进入 needs_review 并返回 4 个电梯候选",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "真实扫描件仍提示比例未确认",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SVG 走直接矢量解析",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "多页 PDF 返回多个楼层草稿并保持可解释状态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "OCR 编号与设备台账生成优先候选",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "候选映射不自动写入已确认 deviceId",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "浏览器链路前再次重置",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "本地 PNG 自动进入通用 worker 管线",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "导入工作区显示完整拆分计数",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "导入缩略图、候选、3D 预览和检查器同屏",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "未人工确认时保存草稿被阻止",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "导入阶段显示坐标对齐与比例警告",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "人工确认候选绑定后允许保存",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "通用识别发布后明确接入主场景",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "发布后主场景显示 3F worker 几何",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "3F 来源标注与坐标需确认同时可见",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "worker 3F 标签已过滤示例标题",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "楼宇列表已包含 3F",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "worker 3F 设备可被搜索并真实聚焦",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "已发布 3F 不再显示地图未发布",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "worker 3F 备注写入共享状态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "worker 3F 真实旋转",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "worker 3F 真实缩放",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "worker 3F 真实平移",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "3F 平面模式为窄视场近正俯视且保留选中/备注",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "3F 立体切换保留备注",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "worker 3F 进入全楼堆叠并保留备注",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "全楼视图同时显示 1F/2F/3F 与坐标警告",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "通用失败分类在 UI 进入人工标记",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "点位缺失保留 6 个空间候选且无梯门",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "人工标记新增梯门但 worker 模式不自动绑定",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "不支持内容在 UI 显示明确失败而非成功",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "浏览器链路无页面异常",
+      "passed": true,
+      "detail": "[]"
+    }
+  ],
+  "measurements": {
+    "worker": {
+      "parser": "rl-floorplan-worker",
+      "version": "0.2.0",
+      "features": {
+        "raster": true,
+        "ocr": true,
+        "svg": true,
+        "svg_paths": true,
+        "pdf": true,
+        "pdf_vector": true,
+        "dxf": false,
+        "dxf_dependency_present": false,
+        "ifc": false,
+        "ifc_dependency_present": false,
+        "staircases": true,
+        "preprocessing": true,
+        "perspective_correction": true,
+        "skew_correction": true
+      }
+    },
+    "normal": {
+      "walls": 162,
+      "spaces": 6,
+      "doors": 2,
+      "elevators": 2,
+      "geometryHash": "2d64b1de117223ae5f73612e28e0ea031fde4545abb8bec26fe0efdc73f1e651",
+      "failureTypes": [
+        "scale_unconfirmed"
+      ]
+    },
+    "missing": {
+      "code": "POINTS_MISSING",
+      "failureTypes": [
+        "points_missing",
+        "elevator_candidate_missing",
+        "scale_unconfirmed"
+      ]
+    },
+    "vector": {
+      "shapes": 6,
+      "source": "vector"
+    },
+    "multiPagePdf": {
+      "floorDraftCount": 2
+    },
+    "main3F": {
+      "floor": "3F",
+      "mode": "3d"
+    },
+    "plan3F": {
+      "fov": 12,
+      "elevationT": 0.015
+    }
+  },
+  "screenshots": [
+    "01-worker-review.png",
+    "02-worker-published.png",
+    "03-main-3f.png",
+    "04-3f-plan.png",
+    "05-3f-all-floors.png",
+    "06-worker-manual-mark.png",
+    "07-worker-unsupported.png"
+  ],
+  "errors": [],
+  "expectedNetworkStatuses": [
+    415,
+    422
+  ]
+}

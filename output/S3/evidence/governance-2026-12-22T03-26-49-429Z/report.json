@@ -1,0 +1,23 @@
+{
+  "browser": "160.0.4443.27",
+  "api": [
+    "重启前基线：配置为默认值，审计为空，演练未开始，只读访客可读取配置",
+    "只读访客无法保存配置或启动演练，403 明确返回身份与 changed:false，数据保持不变",
+    "保存配置记录操作人、园区、前后值与时间；相同幂等键重放不重复记录，非法值不写入",
+    "地图管理员保存同样写入审计，操作人按服务端角色映射记录",
+    "告警演练独立于配置、审计与图档，开始/结束不改变三者",
+    "只读访客的图档可见范围不含草稿，值班与管理员可见草稿",
+    "值班/访客的上传、分析、草稿、提交、审批和发布均被服务端拒绝；已审批草稿与发布版本不变",
+    "重启后配置与审计保留；图档草稿/发布状态按初始地图样本重置，演练状态不持久化",
+    "重启后重新走通上传、分析、草稿、提交、审批、发布与导出，3F 发布 v1"
+  ],
+  "passed": [],
+  "shots": [
+    "permissions-duty.png",
+    "publish-guard-denied.png",
+    "permissions-viewer.png"
+  ],
+  "errors": [
+    "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1 !== 0\n\n    at D:\\Documents\\2026春\\RadiLoop\\output\\S3\\check-governance.cjs:276:12"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "startedAt": "2026-12-22T14:59:59.105Z",
+  "base": "http://127.0.0.1:4173/app/",
+  "checks": [
+    {
+      "name": "监控首屏展示四级告警响应带",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "四级告警各自带有不同形状与提醒方式",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "队列四条告警按等级显示形状和响应动作",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "初始未选中时没有救援路线",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "最高优先级 CTA 进入 03 号客梯救援流程",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "救援路线示意从门厅到 03 号客梯",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "一级救援流程有五步且已完成四步",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "二级重要告警使用风险核实流程",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "二级使用 2F 门厅到 07 号客梯的核实路线",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "三级关注告警使用巡检流程",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "三级使用入户门厅到 01 号客梯的巡检路线",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "四级记录告警使用静默维保流程且不绘制救援路线",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "四级告警仍显示知悉记录动作",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "右上最高优先级 CTA 可从四级快速回到一级救援",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1280×720 告警响应带无横向溢出",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "深色主题下四级响应带仍可读且无横向溢出",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "告警响应走查期间无页面异常",
+      "passed": true,
+      "detail": "[]"
+    }
+  ],
+  "measurements": {
+    "levels": [
+      {
+        "level": "1",
+        "text": "Ⅰ 紧急强制提醒1",
+        "glyph": true,
+        "active": false
+      },
+      {
+        "level": "2",
+        "text": "Ⅱ 重要弹窗提醒1",
+        "glyph": true,
+        "active": false
+      },
+      {
+        "level": "3",
+        "text": "Ⅲ 关注应用内提示1",
+        "glyph": true,
+        "active": false
+      },
+      {
+        "level": "4",
+        "text": "Ⅳ 记录静默记录1",
+        "glyph": true,
+        "active": false
+      }
+    ],
+    "level1": {
+      "active": true,
+      "flow": "困人救援",
+      "current": "verify",
+      "route": "救援路线 · 入户门厅 → 03 号客梯\n示意路线 · ETA 待核验\n立即确认、上报值班长并派单；关闭前必须二次确认。"
+    }
+  },
+  "screenshots": [
+    "01-monitor-1440-four-levels.png",
+    "02-level1-rescue-1440.png",
+    "03-level4-maintenance.png",
+    "04-level1-rescue-1280.png",
+    "05-level1-dark.png"
+  ],
+  "errors": []
+}

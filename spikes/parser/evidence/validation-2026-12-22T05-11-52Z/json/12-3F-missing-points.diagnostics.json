@@ -1,0 +1,26 @@
+{
+  "fileName": "12-3F-missing-points.png",
+  "durationSeconds": 1.183,
+  "dimensions": [
+    1600,
+    900
+  ],
+  "sourceKind": "raster",
+  "ocrCount": 11,
+  "wallCount": 132,
+  "spaceCount": 6,
+  "spaceMethod": "color_fill",
+  "labelsKeptAsRoomSeeds": [
+    "设备间",
+    "候梯厅北",
+    "办公区A",
+    "点位缺失样例",
+    "候梯厅",
+    "3F公共连廊",
+    "会议区",
+    "办公区B"
+  ],
+  "elevatorCandidates": [],
+  "status": "points_missing",
+  "overallConfidence": 0.67
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "A bar down one side of a rounded box. Use a full border, a background tint, or a leading icon or label instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "D:\\Documents\\2026春\\RadiLoop\\frontend\\src\\styles\\phase2.css",
+    "line": 589,
+    "snippet": ".dense-table tbody tr.is-active — inset box-shadow 2px stripe on a row or cell (left edge)"
+  }
+]

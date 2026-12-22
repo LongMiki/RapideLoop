@@ -1,0 +1,824 @@
+{
+  "generatedAt": "2026-12-22T05:12:14.219634+00:00",
+  "scope": "RapideLoop Phase 0 raster PNG/scan parser spike",
+  "parser": "rl-floorplan-cv 0.1.0",
+  "elapsedSeconds": 21.36,
+  "results": [
+    {
+      "file": "liwan-house.png",
+      "license": "Public domain",
+      "status": "points_missing",
+      "note": "",
+      "diagnostics": {
+        "fileName": "liwan-house.png",
+        "durationSeconds": 1.423,
+        "dimensions": [
+          960,
+          720
+        ],
+        "sourceKind": "scan",
+        "ocrCount": 14,
+        "wallCount": 168,
+        "spaceCount": 8,
+        "spaceMethod": "marker_watershed",
+        "labelsKeptAsRoomSeeds": [
+          "Room",
+          "Room",
+          "Room",
+          "Room",
+          "LIWAN",
+          "Room",
+          "Portico",
+          "Portico"
+        ],
+        "elevatorCandidates": [],
+        "status": "points_missing",
+        "overallConfidence": 0.67
+      },
+      "licenseFromManifest": "Public domain",
+      "parserOutput": "json/liwan-house.json",
+      "overlay": "overlay/liwan-house-overlay.png",
+      "plan": "plan/liwan-house-plan.png",
+      "sourceSha256": "faafa8ca05269a856b01baac04186a67d5ec4c843a6b3c5dc010aba222b452d0",
+      "sourceKind": "scan"
+    },
+    {
+      "file": "liwan-house-skew-lowres.png",
+      "license": "Public domain",
+      "status": "points_missing",
+      "note": "",
+      "diagnostics": {
+        "fileName": "liwan-house-skew-lowres.png",
+        "durationSeconds": 0.85,
+        "dimensions": [
+          595,
+          446
+        ],
+        "sourceKind": "scan",
+        "ocrCount": 15,
+        "wallCount": 148,
+        "spaceCount": 8,
+        "spaceMethod": "marker_watershed",
+        "labelsKeptAsRoomSeeds": [
+          "Room",
+          "Room",
+          "Room",
+          "Room",
+          "LIWAN",
+          "Room",
+          "Portico",
+          "Portico"
+        ],
+        "elevatorCandidates": [],
+        "status": "points_missing",
+        "overallConfidence": 0.59
+      },
+      "licenseFromManifest": "Public domain",
+      "parserOutput": "json/liwan-house-skew-lowres.json",
+      "overlay": "overlay/liwan-house-skew-lowres-overlay.png",
+      "plan": "plan/liwan-house-skew-lowres-plan.png",
+      "sourceSha256": "3443c18aec1287850339c5e995933c429f12a9a0fb909d2bc917bbbc3a529bec",
+      "sourceKind": "scan"
+    },
+    {
+      "file": "wh2-floor-plan.png",
+      "license": "CC BY-SA 3.0",
+      "status": "points_missing",
+      "note": "",
+      "diagnostics": {
+        "fileName": "wh2-floor-plan.png",
+        "durationSeconds": 2.011,
+        "dimensions": [
+          975,
+          638
+        ],
+        "sourceKind": "raster",
+        "ocrCount": 40,
+        "wallCount": 493,
+        "spaceCount": 19,
+        "spaceMethod": "marker_watershed",
+        "labelsKeptAsRoomSeeds": [
+          "COSMETOLOGY ROOM",
+          "HALL",
+          "QUEEN'S SITTING",
+          "QUEEN'S BEDROOM",
+          "PRESIDENT'S DINING ROOM",
+          "KITCHEN",
+          "BEDROOM",
+          "BEDROOM",
+          "CENTERHALL",
+          "SITTINGHALL",
+          "SITTING HALL",
+          "LANDING",
+          "PRESIDENTS BEDROOM",
+          "PRIVATE SITTING ROOM",
+          "LINCOLN BEDROOM",
+          "TREATY ROOM",
+          "YELLOW OVAL ROOM",
+          "LINCOLN SITTING",
+          "DRESSING ROOM"
+        ],
+        "elevatorCandidates": [],
+        "status": "points_missing",
+        "overallConfidence": 0.67
+      },
+      "licenseFromManifest": "CC BY-SA 3.0",
+      "parserOutput": "json/wh2-floor-plan.json",
+      "overlay": "overlay/wh2-floor-plan-overlay.png",
+      "plan": "plan/wh2-floor-plan-plan.png",
+      "sourceSha256": "536cdac8143c0bc6da854a6583383ce67e414067da08f38d896c0883589c17c4",
+      "sourceKind": "raster"
+    },
+    {
+      "file": "wh2-floor-plan-lowres.png",
+      "license": "CC BY-SA 3.0",
+      "status": "points_missing",
+      "note": "",
+      "diagnostics": {
+        "fileName": "wh2-floor-plan-lowres.png",
+        "durationSeconds": 1.473,
+        "dimensions": [
+          536,
+          350
+        ],
+        "sourceKind": "raster",
+        "ocrCount": 38,
+        "wallCount": 164,
+        "spaceCount": 19,
+        "spaceMethod": "marker_watershed",
+        "labelsKeptAsRoomSeeds": [
+          "COSMETOLOGY ROOM",
+          "QUEEN'S BEDROOM",
+          "QUEEN'S SITTING",
+          "PRESIDENTS DINING ROOM",
+          "KITCHEI",
+          "BEDROOM",
+          "BEDROOM",
+          "CENTER HALL",
+          "SITTING HALL",
+          "SITTING HALL",
+          "LANDING",
+          "PRESIDENTS BEDROOM",
+          "PRIVATE SITTING ROOM",
+          "TREATY ROOM",
+          "MOTTEX OVAL ROOM",
+          "LINCOLN SITTING",
+          "DRESSING ROOM",
+          "BEDROOM",
+          "TRUMA"
+        ],
+        "elevatorCandidates": [],
+        "status": "points_missing",
+        "overallConfidence": 0.59
+      },
+      "licenseFromManifest": "CC BY-SA 3.0",
+      "parserOutput": "json/wh2-floor-plan-lowres.json",
+      "overlay": "overlay/wh2-floor-plan-lowres-overlay.png",
+      "plan": "plan/wh2-floor-plan-lowres-plan.png",
+      "sourceSha256": "894b1f95f4eaf807d355b546a7de9dda102c5cea5a8129527c236b13b17c1f7c",
+      "sourceKind": "raster"
+    },
+    {
+      "file": "jewelers-building.png",
+      "license": "Public domain",
+      "status": "needs_review",
+      "note": "",
+      "diagnostics": {
+        "fileName": "jewelers-building.png",
+        "durationSeconds": 2.862,
+        "dimensions": [
+          826,
+          717
+        ],
+        "sourceKind": "scan",
+        "ocrCount": 12,
+        "wallCount": 500,
+        "spaceCount": 3,
+        "spaceMethod": "marker_watershed",
+        "labelsKeptAsRoomSeeds": [
+          "STORE",
+          "STORE",
+          "SQ.V"
+        ],
+        "elevatorCandidates": [
+          {
+            "id": "elev-1",
+            "type": "x_symbol",
+            "centerPx": [
+              422.7,
+              351.9
+            ],
+            "boxPx": [
+              363.2,
+              327.9,
+              119.0,
+              48.1
+            ],
+            "label": "电梯候选",
+            "labelScore": null,
+            "confidence": 0.36
+          },
+          {
+            "id": "elev-2",
+            "type": "x_symbol",
+            "centerPx": [
+              420.6,
+              271.7
+            ],
+            "boxPx": [
+              362.7,
+              247.6,
+              115.9,
+              48.2
+            ],
+            "label": "电梯候选",
+            "labelScore": null,
+            "confidence": 0.36
+          },
+          {
+            "id": "elev-3",
+            "type": "x_symbol",
+            "centerPx": [
+              422.4,
+              110.5
+            ],
+            "boxPx": [
+              363.3,
+              86.9,
+              118.3,
+              47.0
+            ],
+            "label": "ELKTOR",
+            "labelScore": 0.512,
+            "confidence": 0.82
+          },
+          {
+            "id": "elev-4",
+            "type": "x_symbol",
+            "centerPx": [
+              421.9,
+              191.0
+            ],
+            "boxPx": [
+              365.6,
+              167.8,
+              112.6,
+              46.4
+            ],
+            "label": "电梯候选",
+            "labelScore": null,
+            "confidence": 0.36
+          }
+        ],
+        "status": "needs_review",
+        "overallConfidence": 0.77
+      },
+      "licenseFromManifest": "Public domain",
+      "parserOutput": "json/jewelers-building.json",
+      "overlay": "overlay/jewelers-building-overlay.png",
+      "plan": "plan/jewelers-building-plan.png",
+      "sourceSha256": "e6cf77fe32a0a1000254cc376a1e43afb2b415f2d5fee1fbb717e4492d1ee17c",
+      "sourceKind": "scan"
+    },
+    {
+      "file": "jewelers-building-lowcontrast.png",
+      "license": "Public domain",
+      "status": "needs_review",
+      "note": "",
+      "diagnostics": {
+        "fileName": "jewelers-building-lowcontrast.png",
+        "durationSeconds": 2.617,
+        "dimensions": [
+          826,
+          717
+        ],
+        "sourceKind": "scan",
+        "ocrCount": 13,
+        "wallCount": 500,
+        "spaceCount": 3,
+        "spaceMethod": "marker_watershed",
+        "labelsKeptAsRoomSeeds": [
+          "STORE",
+          "STORE",
+          "S7 $Q.PT"
+        ],
+        "elevatorCandidates": [
+          {
+            "id": "elev-1",
+            "type": "x_symbol",
+            "centerPx": [
+              422.4,
+              110.5
+            ],
+            "boxPx": [
+              363.3,
+              86.9,
+              118.3,
+              47.4
+            ],
+            "label": "电梯候选",
+            "labelScore": null,
+            "confidence": 0.36
+          },
+          {
+            "id": "elev-2",
+            "type": "x_symbol",
+            "centerPx": [
+              422.3,
+              352.0
+            ],
+            "boxPx": [
+              363.2,
+              328.4,
+              118.2,
+              47.2
+            ],
+            "label": "电梯候选",
+            "labelScore": null,
+            "confidence": 0.36
+          },
+          {
+            "id": "elev-3",
+            "type": "x_symbol",
+            "centerPx": [
+              420.8,
+              272.0
+            ],
+            "boxPx": [
+              362.6,
+              248.1,
+              116.4,
+              47.6
+            ],
+            "label": "电梯候选",
+            "labelScore": null,
+            "confidence": 0.36
+          },
+          {
+            "id": "elev-4",
+            "type": "x_symbol",
+            "centerPx": [
+              416.3,
+              190.4
+            ],
+            "boxPx": [
+              360.2,
+              166.3,
+              112.3,
+              48.2
+            ],
+            "label": "电梯候选",
+            "labelScore": null,
+            "confidence": 0.36
+          }
+        ],
+        "status": "needs_review",
+        "overallConfidence": 0.77
+      },
+      "licenseFromManifest": "Public domain",
+      "parserOutput": "json/jewelers-building-lowcontrast.json",
+      "overlay": "overlay/jewelers-building-lowcontrast-overlay.png",
+      "plan": "plan/jewelers-building-lowcontrast-plan.png",
+      "sourceSha256": "29f27d5a947a5323e33af41b7a16554f72b76c28b22548588dd62c53b3a8be7d",
+      "sourceKind": "scan"
+    },
+    {
+      "file": "floor-plan-5.png",
+      "license": "CC BY-SA 4.0",
+      "status": "points_missing",
+      "note": "",
+      "diagnostics": {
+        "fileName": "floor-plan-5.png",
+        "durationSeconds": 2.973,
+        "dimensions": [
+          2336,
+          922
+        ],
+        "sourceKind": "scan",
+        "ocrCount": 14,
+        "wallCount": 468,
+        "spaceCount": 0,
+        "spaceMethod": "marker_watershed",
+        "labelsKeptAsRoomSeeds": [],
+        "elevatorCandidates": [],
+        "status": "points_missing",
+        "overallConfidence": 0.37
+      },
+      "licenseFromManifest": "CC BY-SA 4.0",
+      "parserOutput": "json/floor-plan-5.json",
+      "overlay": "overlay/floor-plan-5-overlay.png",
+      "plan": "plan/floor-plan-5-plan.png",
+      "sourceSha256": "1f4b230816826ce6b4da2492e21cced8148a214b9af8085f168d2ae26814f2d0",
+      "sourceKind": "scan"
+    },
+    {
+      "file": "floor-plan-5-no-legend.png",
+      "license": "CC BY-SA 4.0",
+      "status": "points_missing",
+      "note": "",
+      "diagnostics": {
+        "fileName": "floor-plan-5-no-legend.png",
+        "durationSeconds": 1.154,
+        "dimensions": [
+          840,
+          534
+        ],
+        "sourceKind": "scan",
+        "ocrCount": 4,
+        "wallCount": 301,
+        "spaceCount": 2,
+        "spaceMethod": "marker_watershed",
+        "labelsKeptAsRoomSeeds": [
+          "an",
+          "EF"
+        ],
+        "elevatorCandidates": [],
+        "status": "points_missing",
+        "overallConfidence": 0.59
+      },
+      "licenseFromManifest": "CC BY-SA 4.0",
+      "parserOutput": "json/floor-plan-5-no-legend.json",
+      "overlay": "overlay/floor-plan-5-no-legend-overlay.png",
+      "plan": "plan/floor-plan-5-no-legend-plan.png",
+      "sourceSha256": "f82711a08a1c080583e3b4a14ce62504a8514af4179b01c8b0befe2b38d2a0b5",
+      "sourceKind": "scan"
+    },
+    {
+      "file": "12-3F-normal.png",
+      "license": "Project fixture / screenshot",
+      "status": "ok",
+      "note": "",
+      "diagnostics": {
+        "fileName": "12-3F-normal.png",
+        "durationSeconds": 1.293,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "sourceKind": "raster",
+        "ocrCount": 12,
+        "wallCount": 162,
+        "spaceCount": 6,
+        "spaceMethod": "color_fill",
+        "labelsKeptAsRoomSeeds": [
+          "设备间",
+          "候梯厅北",
+          "办公区A",
+          "候梯厅",
+          "3F公共连廊",
+          "办公区B",
+          "会议区"
+        ],
+        "elevatorCandidates": [
+          {
+            "id": "elev-1",
+            "type": "dark_symbol",
+            "centerPx": [
+              560.5,
+              430.5
+            ],
+            "boxPx": [
+              488,
+              360,
+              145,
+              141
+            ],
+            "label": "梯门A",
+            "labelScore": 0.726,
+            "confidence": 0.82
+          },
+          {
+            "id": "elev-2",
+            "type": "dark_symbol",
+            "centerPx": [
+              1040.5,
+              430.5
+            ],
+            "boxPx": [
+              968,
+              360,
+              145,
+              141
+            ],
+            "label": "梯门B",
+            "labelScore": 0.749,
+            "confidence": 0.82
+          }
+        ],
+        "status": "ok",
+        "overallConfidence": 0.85
+      },
+      "licenseFromManifest": "Project fixture",
+      "parserOutput": "json/12-3F-normal.json",
+      "overlay": "overlay/12-3F-normal-overlay.png",
+      "plan": "plan/12-3F-normal-plan.png",
+      "sourceSha256": "6782c8eae03874d0641711b900c47194c86b2ef02aa7e9bd31ab4f6a7c4e02bb",
+      "sourceKind": "raster"
+    },
+    {
+      "file": "12-3F-missing-points.png",
+      "license": "Project fixture / screenshot",
+      "status": "points_missing",
+      "note": "",
+      "diagnostics": {
+        "fileName": "12-3F-missing-points.png",
+        "durationSeconds": 1.183,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "sourceKind": "raster",
+        "ocrCount": 11,
+        "wallCount": 132,
+        "spaceCount": 6,
+        "spaceMethod": "color_fill",
+        "labelsKeptAsRoomSeeds": [
+          "设备间",
+          "候梯厅北",
+          "办公区A",
+          "点位缺失样例",
+          "候梯厅",
+          "3F公共连廊",
+          "会议区",
+          "办公区B"
+        ],
+        "elevatorCandidates": [],
+        "status": "points_missing",
+        "overallConfidence": 0.67
+      },
+      "licenseFromManifest": "Project fixture",
+      "parserOutput": "json/12-3F-missing-points.json",
+      "overlay": "overlay/12-3F-missing-points-overlay.png",
+      "plan": "plan/12-3F-missing-points-plan.png",
+      "sourceSha256": "30cd6ae9d44ed76b63c246b7d9c399afda7c63b6a79685c4c93f6048f3c7a4d1",
+      "sourceKind": "raster"
+    },
+    {
+      "file": "12-3F-recognition-failed.png",
+      "license": "Project fixture / screenshot",
+      "status": "ok",
+      "note": "",
+      "diagnostics": {
+        "fileName": "12-3F-recognition-failed.png",
+        "durationSeconds": 0.855,
+        "dimensions": [
+          1600,
+          900
+        ],
+        "sourceKind": "raster",
+        "ocrCount": 12,
+        "wallCount": 162,
+        "spaceCount": 6,
+        "spaceMethod": "color_fill",
+        "labelsKeptAsRoomSeeds": [
+          "设备间",
+          "候梯厅北",
+          "办公区A",
+          "候梯厅",
+          "3F公共连廊",
+          "办公区B",
+          "会议区"
+        ],
+        "elevatorCandidates": [
+          {
+            "id": "elev-1",
+            "type": "dark_symbol",
+            "centerPx": [
+              560.5,
+              430.5
+            ],
+            "boxPx": [
+              488,
+              360,
+              145,
+              141
+            ],
+            "label": "梯门A",
+            "labelScore": 0.726,
+            "confidence": 0.82
+          },
+          {
+            "id": "elev-2",
+            "type": "dark_symbol",
+            "centerPx": [
+              1040.5,
+              430.5
+            ],
+            "boxPx": [
+              968,
+              360,
+              145,
+              141
+            ],
+            "label": "梯门B",
+            "labelScore": 0.749,
+            "confidence": 0.82
+          }
+        ],
+        "status": "ok",
+        "overallConfidence": 0.85
+      },
+      "licenseFromManifest": "Project fixture",
+      "parserOutput": "json/12-3F-recognition-failed.json",
+      "overlay": "overlay/12-3F-recognition-failed-overlay.png",
+      "plan": "plan/12-3F-recognition-failed-plan.png",
+      "sourceSha256": "6782c8eae03874d0641711b900c47194c86b2ef02aa7e9bd31ab4f6a7c4e02bb",
+      "sourceKind": "raster"
+    },
+    {
+      "file": "not-a-floorplan-ui.png",
+      "license": "Project fixture / screenshot",
+      "status": "needs_review",
+      "note": "",
+      "diagnostics": {
+        "fileName": "not-a-floorplan-ui.png",
+        "durationSeconds": 1.75,
+        "dimensions": [
+          960,
+          540
+        ],
+        "sourceKind": "raster",
+        "ocrCount": 44,
+        "wallCount": 367,
+        "spaceCount": 3,
+        "spaceMethod": "color_fill",
+        "labelsKeptAsRoomSeeds": [
+          "用户XYZ",
+          "预览路线",
+          "设备管理",
+          "日志管理",
+          "数据分析",
+          "权限管理",
+          "系统设置",
+          "派单救援",
+          "语音安抚",
+          "设备管理 电码编号",
+          "遂行方向",
+          "运行保障",
+          "已安全运行",
+          "本月放陷：0 本月维修：5 股售微线：2 收售宽线：22",
+          "上行",
+          "安全系效",
+          "平面",
+          "IF",
+          "入口"
+        ],
+        "elevatorCandidates": [
+          {
+            "id": "elev-1",
+            "type": "label_only",
+            "centerPx": [
+              158.7,
+              23.7
+            ],
+            "boxPx": [
+              139.5,
+              14.2,
+              38.4,
+              18.9
+            ],
+            "label": "RapideLoop电梯告警系统",
+            "labelScore": 0.89,
+            "confidence": 0.44
+          },
+          {
+            "id": "elev-2",
+            "type": "label_only",
+            "centerPx": [
+              88.5,
+              89.4
+            ],
+            "boxPx": [
+              69.3,
+              80.0,
+              38.4,
+              18.9
+            ],
+            "label": "电梯首页",
+            "labelScore": 0.799,
+            "confidence": 0.44
+          },
+          {
+            "id": "elev-3",
+            "type": "label_only",
+            "centerPx": [
+              45.3,
+              347.4
+            ],
+            "boxPx": [
+              26.1,
+              337.9,
+              38.4,
+              18.9
+            ],
+            "label": "电梯总览",
+            "labelScore": 0.717,
+            "confidence": 0.44
+          }
+        ],
+        "status": "needs_review",
+        "overallConfidence": 0.77
+      },
+      "licenseFromManifest": "Project screenshot",
+      "parserOutput": "json/not-a-floorplan-ui.json",
+      "overlay": "overlay/not-a-floorplan-ui-overlay.png",
+      "plan": "plan/not-a-floorplan-ui-plan.png",
+      "sourceSha256": "9e172ecdb701ae708eb51ed338fa7bed5972eaf8e51881a2eab13c6b8b24398b",
+      "sourceKind": "raster"
+    },
+    {
+      "file": "invalid-noise.png",
+      "license": "Project fixture / screenshot",
+      "status": "recognition_failed",
+      "note": "",
+      "diagnostics": {
+        "fileName": "invalid-noise.png",
+        "durationSeconds": 0.415,
+        "dimensions": [
+          620,
+          420
+        ],
+        "sourceKind": "raster",
+        "ocrCount": 0,
+        "wallCount": 0,
+        "spaceCount": 0,
+        "spaceMethod": "marker_watershed",
+        "labelsKeptAsRoomSeeds": [],
+        "elevatorCandidates": [],
+        "status": "recognition_failed",
+        "overallConfidence": 0.12
+      },
+      "licenseFromManifest": "Project fixture",
+      "parserOutput": "json/invalid-noise.json",
+      "overlay": "overlay/invalid-noise-overlay.png",
+      "plan": "plan/invalid-noise-plan.png",
+      "sourceSha256": "24f9e71d4754647e26b7723edf2527ee4af7b2f893625fdfba0f8b4273f04d18",
+      "sourceKind": "raster"
+    }
+  ],
+  "duplicateIdentityCheck": {
+    "normalSha": "6782c8eae03874d0641711b900c47194c86b2ef02aa7e9bd31ab4f6a7c4e02bb",
+    "failedSha": "6782c8eae03874d0641711b900c47194c86b2ef02aa7e9bd31ab4f6a7c4e02bb",
+    "sameContent": true,
+    "sameStatus": true,
+    "sameSpaceCount": true,
+    "sameElevatorCount": true,
+    "note": "The old fixed-sample parser used the filename to return RECOGNITION_FAILED; that is not a content-based recognition result."
+  },
+  "checks": [
+    {
+      "file": "liwan-house.png",
+      "pass": true,
+      "description": "real irregular historical B/W plan has structure and no lift candidates"
+    },
+    {
+      "file": "liwan-house.png",
+      "pass": true,
+      "description": "marker-seeded rooms/porticos were found"
+    },
+    {
+      "file": "wh2-floor-plan.png",
+      "pass": true,
+      "description": "real colored plan produces room candidates"
+    },
+    {
+      "file": "jewelers-building.png",
+      "pass": true,
+      "description": "real scanned plan finds the elevator bank"
+    },
+    {
+      "file": "jewelers-building.png",
+      "pass": true,
+      "description": "elevator candidates came from crossing-line symbols, not filename"
+    },
+    {
+      "file": "12-3F-normal.png",
+      "pass": true,
+      "description": "demo has two lift-door candidates"
+    },
+    {
+      "file": "12-3F-missing-points.png",
+      "pass": true,
+      "description": "demo without lift doors yields no elevator candidates"
+    },
+    {
+      "file": "invalid-noise.png",
+      "pass": true,
+      "description": "non-plan noise is not accepted as a publishable map"
+    },
+    {
+      "file": "not-a-floorplan-ui.png",
+      "pass": true,
+      "description": "UI screenshot is not accepted as a clean recognition result"
+    }
+  ],
+  "limitations": [
+    "This is a deterministic CV/OCR baseline, not a production semantic parser.",
+    "No filename or fixed-sample answer is used; identical bytes must yield equivalent results.",
+    "Scale is not detected in this baseline; metric fields remain marked scaleKnown=false.",
+    "Room regions are candidate polygons from color fills or marker-based watershed and require review.",
+    "Elevator X-symbols and dark door rectangles are heuristic candidates; labels and device binding need review.",
+    "Arbitrary low-quality photos can fail; failure must be explainable, not silently accepted.",
+    "Vector PDF/SVG/DXF/IFC and multi-page PDF are in the target stack but are outside this specific raster spike."
+  ]
+}

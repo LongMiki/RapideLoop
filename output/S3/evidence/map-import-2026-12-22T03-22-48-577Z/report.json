@@ -1,0 +1,51 @@
+{
+  "browser": "160.0.4443.27",
+  "api": [
+    "注册表按 buildingId + floorId 返回 4 层，1F/2F 已发布 v1，3F/4F 待发布",
+    "服务端按扩展名、内容类型和文件签名拒绝不支持的文件",
+    "上传使用幂等键重放，返回同一 importId 与原图版本",
+    "草稿要求归一化坐标、有效点位与同楼层设备绑定；路线状态固定待核验、ETA 为 null",
+    "提交审批与审批分步；值班账号审批被服务端拒绝，地图管理员审批通过",
+    "发布前校验 baseVersion 与管理员身份；相同幂等键重放不重复升版，不同请求内容被拒绝",
+    "导出包含 buildingId、floorId、版本、原图版本、归一化坐标与设备绑定，不产生有效路线或 ETA",
+    "识别失败与点位缺失分别返回 RECOGNITION_FAILED / POINTS_MISSING，并保留手工校对入口",
+    "非法版本冲突拒绝发布；已发布 v1 与基于 v0 的草稿均保留；PDF 校验与固定预览可用",
+    "冲突后管理员复核并重新保存、审批，基于最新版本发布成功",
+    "地图服务未修改 16 台设备与日志契约数据"
+  ],
+  "passed": [
+    "楼宇地图入口可打开 596px 面板；默认目标为 12 号楼 3F；当班告警仍为 4 条",
+    "PDF/PNG 固定样例完成模拟上传进度、分析和坐标配置，进入人工校对",
+    "平面、示意立体与标记共用同一组归一化点位坐标；标记模式可新增并删除手工点位",
+    "保存草稿、提交审批、管理员审批、无权限拒绝、版本冲突、复核后重新审批并发布 v2",
+    "发布后可预览并下载导出包：含原图版本、坐标、梯门绑定，路线与 ETA 为待核验空值",
+    "发布后主监控仍只挂真实 1F/2F 演示图；楼宇入口可回看已发布 v2",
+    "浏览器端拦截不支持的文件并保留范围、允许重新选择",
+    "上传中断后保留旧发布 v2，可重试同一样例并恢复分析",
+    "结构识别失败保留图档与手工校对入口，可进入标记模式补点",
+    "点位缺失进入手工标记；无点位与未绑定设备均阻止保存草稿",
+    "刷新与服务恢复后可从「继续已有草稿」进入 v2 草稿；新上传失败后旧草稿仍可打开",
+    "切楼、打开导入面板再关闭、进入后台并返回后，恢复 2F、EL-1207 与值守备注",
+    "地图服务 API 与浏览器断言期间未捕获页面异常"
+  ],
+  "shots": [
+    "scope.png",
+    "upload-progress.png",
+    "review-plan.png",
+    "review-stereo.png",
+    "review-mark.png",
+    "draft.png",
+    "permission-required.png",
+    "version-conflict.png",
+    "published.png",
+    "export-preview.png",
+    "building-published.png",
+    "error-unsupported.png",
+    "error-upload-interrupted.png",
+    "error-recognition.png",
+    "error-points-missing.png",
+    "draft-resumed.png",
+    "context-restored.png"
+  ],
+  "errors": []
+}

@@ -1,0 +1,500 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-22",
+  "parser": {
+    "id": "rl-floorplan-worker",
+    "version": "0.2.0"
+  },
+  "description": "Golden expectations for the Phase 4 generic content-only worker. check_worker.py matches each case by the SHA-256 of the input bytes, never by file name. Counts are ranges so library-level OCR/CV noise does not make the suite brittle; statuses, failure types, invariants and the normalized geometry contract are asserted strictly.",
+  "paths": {
+    "samples": "spikes/parser/samples",
+    "fixtures": "worker/fixtures",
+    "phase0Evidence": "spikes/parser/evidence/validation-2026-12-22T05-11-52Z/report.json"
+  },
+  "contract": {
+    "schemaVersion": "0.1.0",
+    "coordinateSystem": "All geometry uses Point2 {u,v} normalized to the EXIF-oriented source image (u right, v down, 0..1).",
+    "provenance": "TwinFloor.provenance.source is raster or vector; precision is approximate or vector.",
+    "alignment": "Worker drafts without a shared registration reference emit alignment.status=needs_confirmation; no alignment transform is invented.",
+    "statusSemantics": "ok/needs_review/points_missing/recognition_failed/unsupported. failureType is null for ok; failureTypes lists all applicable failure/caveat classes, including non-blocking scale_unconfirmed.",
+    "warningCodes": "The frozen contract codes are kept. STAIR_CANDIDATE_UNCONFIRMED is an additive extension used only for unverified staircase candidates."
+  },
+  "phase0Baseline": {
+    "source": "spikes/parser/evidence/validation-2026-12-22T05-11-52Z/report.json",
+    "note": "Phase 0 raster-only baseline. Wall-space-elevator counts are preserved except where explicit preprocessing (deskew, CLAHE) changes them; those deltas are documented per case. Staircases were empty in Phase 0 and are new in the worker.",
+    "items": {
+      "liwan-house.png": {"status": "points_missing", "walls": 168, "spaces": 8, "elevatorCandidates": 0},
+      "liwan-house-skew-lowres.png": {"status": "points_missing", "walls": 148, "spaces": 8, "elevatorCandidates": 0},
+      "wh2-floor-plan.png": {"status": "points_missing", "walls": 493, "spaces": 19, "elevatorCandidates": 0},
+      "wh2-floor-plan-lowres.png": {"status": "points_missing", "walls": 164, "spaces": 19, "elevatorCandidates": 0},
+      "jewelers-building.png": {"status": "needs_review", "walls": 500, "spaces": 3, "elevatorCandidates": 4},
+      "jewelers-building-lowcontrast.png": {"status": "needs_review", "walls": 500, "spaces": 3, "elevatorCandidates": 4},
+      "floor-plan-5.png": {"status": "points_missing", "walls": 468, "spaces": 0, "elevatorCandidates": 0},
+      "floor-plan-5-no-legend.png": {"status": "points_missing", "walls": 301, "spaces": 2, "elevatorCandidates": 0},
+      "12-3F-normal.png": {"status": "ok", "walls": 162, "spaces": 6, "elevatorCandidates": 2},
+      "12-3F-missing-points.png": {"status": "points_missing", "walls": 132, "spaces": 6, "elevatorCandidates": 0},
+      "12-3F-recognition-failed.png": {"status": "ok", "walls": 162, "spaces": 6, "elevatorCandidates": 2},
+      "not-a-floorplan-ui.png": {"status": "needs_review", "walls": 367, "spaces": 3, "elevatorCandidates": 3},
+      "invalid-noise.png": {"status": "recognition_failed", "walls": 0, "spaces": 0, "elevatorCandidates": 0},
+      "vector-3f-demo.svg": null,
+      "multi-floor-two-page.pdf": null
+    }
+  },
+  "cases": [
+    {
+      "id": "3f-normal-duplicate",
+      "sha256": "6782c8eae03874d0641711b900c47194c86b2ef02aa7e9bd31ab4f6a7c4e02bb",
+      "fixtures": [
+        "spikes/parser/samples/12-3F-normal.png",
+        "spikes/parser/samples/12-3F-recognition-failed.png"
+      ],
+      "scope": {"building_id": "12", "floor_id": "3F", "floor_name": "3F", "level": 3},
+      "expected": {
+        "status": "ok",
+        "failureType": null,
+        "failureTypes": ["scale_unconfirmed"],
+        "floorCount": 1,
+        "sourceKind": "raster",
+        "floor": {
+          "walls": {"min": 150, "max": 175},
+          "spaces": {"min": 5, "max": 7},
+          "doors": {"min": 2, "max": 2},
+          "shafts": {"min": 2, "max": 2},
+          "elevators": {"min": 2, "max": 2},
+          "staircases": {"min": 0, "max": 0},
+          "overallConfidence": {"min": 0.80, "max": 0.90},
+          "spaceMethod": "color_fill",
+          "provenanceSource": "raster",
+          "precision": "approximate",
+          "alignmentStatus": "needs_confirmation"
+        },
+        "warningsMustInclude": ["NO_SCALE", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["LOW_RESOLUTION", "TEXT_UNREADABLE", "ROOM_UNRESOLVED", "ELEVATOR_CANDIDATE_UNCONFIRMED", "SKEW_DETECTED"],
+        "preprocessingApplied": []
+      },
+      "why": "Authored clean 3F fixture: six colour-fill spaces and two labelled lift doors. Phase 0 walls/spaces/elevators (162/6/2) are preserved. The byte-identical 'recognition-failed' filename must produce the same geometry; the old fixed-sample Node adapter's filename rule is intentionally not reproduced."
+    },
+    {
+      "id": "3f-missing-points",
+      "sha256": "30cd6ae9d44ed76b63c246b7d9c399afda7c63b6a79685c4c93f6048f3c7a4d1",
+      "fixtures": ["spikes/parser/samples/12-3F-missing-points.png"],
+      "scope": {"building_id": "12", "floor_id": "3F", "floor_name": "3F", "level": 3},
+      "expected": {
+        "status": "points_missing",
+        "failureType": "points_missing",
+        "failureTypes": ["points_missing", "elevator_candidate_missing", "scale_unconfirmed"],
+        "floorCount": 1,
+        "sourceKind": "raster",
+        "floor": {
+          "walls": {"min": 125, "max": 140},
+          "spaces": {"min": 5, "max": 7},
+          "doors": {"min": 0, "max": 0},
+          "shafts": {"min": 0, "max": 0},
+          "elevators": {"min": 0, "max": 0},
+          "staircases": {"min": 0, "max": 0},
+          "overallConfidence": {"min": 0.60, "max": 0.75},
+          "spaceMethod": "color_fill",
+          "provenanceSource": "raster",
+          "precision": "approximate",
+          "alignmentStatus": "needs_confirmation"
+        },
+        "warningsMustInclude": ["NO_SCALE", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["ROOM_UNRESOLVED", "TEXT_UNREADABLE"],
+        "preprocessingApplied": []
+      },
+      "why": "Same plan with the lift-door point symbols removed. Structure remains, but no elevator/shaft/door candidate is invented; status and primary failure become points_missing and elevator_candidate_missing."
+    },
+    {
+      "id": "liwan-house",
+      "sha256": "faafa8ca05269a856b01baac04186a67d5ec4c843a6b3c5dc010aba222b452d0",
+      "fixtures": ["spikes/parser/samples/liwan-house.png"],
+      "scope": {"building_id": "12", "floor_id": "1F", "floor_name": "1F", "level": 1},
+      "expected": {
+        "status": "points_missing",
+        "failureType": "points_missing",
+        "failureTypes": ["points_missing", "elevator_candidate_missing", "scale_unconfirmed"],
+        "floorCount": 1,
+        "sourceKind": "scan",
+        "floor": {
+          "walls": {"min": 155, "max": 180},
+          "spaces": {"min": 7, "max": 9},
+          "elevators": {"min": 0, "max": 0},
+          "staircases": {"min": 0, "max": 0},
+          "overallConfidence": {"min": 0.60, "max": 0.75},
+          "spaceMethod": "marker_watershed",
+          "provenanceSource": "raster",
+          "precision": "approximate",
+          "alignmentStatus": "needs_confirmation"
+        },
+        "warningsMustInclude": ["NO_SCALE", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["ROOM_UNRESOLVED", "LOW_RESOLUTION", "TEXT_UNREADABLE"],
+        "preprocessingApplied": ["resolution_scaling"]
+      },
+      "why": "Real historical black-line plan. Wall/space counts match Phase 0 and no lift candidate is fabricated. A reliable scale is absent, so scale_unconfirmed remains a non-blocking failure type."
+    },
+    {
+      "id": "liwan-house-skew-lowres",
+      "sha256": "3443c18aec1287850339c5e995933c429f12a9a0fb909d2bc917bbbc3a529bec",
+      "fixtures": ["spikes/parser/samples/liwan-house-skew-lowres.png"],
+      "scope": {"building_id": "12", "floor_id": "1F", "floor_name": "1F", "level": 1},
+      "expected": {
+        "status": "points_missing",
+        "failureType": "points_missing",
+        "failureTypes": ["points_missing", "elevator_candidate_missing", "scale_unconfirmed"],
+        "floorCount": 1,
+        "sourceKind": "scan",
+        "floor": {
+          "walls": {"min": 140, "max": 170},
+          "spaces": {"min": 7, "max": 9},
+          "elevators": {"min": 0, "max": 0},
+          "staircases": {"min": 0, "max": 0},
+          "overallConfidence": {"min": 0.50, "max": 0.68},
+          "spaceMethod": "marker_watershed",
+          "provenanceSource": "raster",
+          "precision": "approximate",
+          "alignmentStatus": "needs_confirmation"
+        },
+        "warningsMustInclude": ["NO_SCALE", "LOW_RESOLUTION", "SKEW_DETECTED", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["ROOM_UNRESOLVED", "TEXT_UNREADABLE"],
+        "preprocessingApplied": ["resolution_scaling", "skew_deskew"]
+      },
+      "why": "The 3.8-degree rotated, low-resolution Liwan variant exercises low-res OCR scaling and confidence-gated deskew. Spaces stay at 8 and no lifts are fabricated. Deskew changes the LSD wall count from Phase 0's 148 to roughly 154 (within the asserted range); SKEW_DETECTED and the preprocessing steps make that visible rather than silent."
+    },
+    {
+      "id": "wh2-floor-plan",
+      "sha256": "536cdac8143c0bc6da854a6583383ce67e414067da08f38d896c0883589c17c4",
+      "fixtures": ["spikes/parser/samples/wh2-floor-plan.png"],
+      "scope": {"building_id": "12", "floor_id": "2F", "floor_name": "2F", "level": 2},
+      "expected": {
+        "status": "points_missing",
+        "failureType": "points_missing",
+        "failureTypes": ["points_missing", "elevator_candidate_missing", "scale_unconfirmed"],
+        "floorCount": 1,
+        "sourceKind": "raster",
+        "floor": {
+          "walls": {"min": 470, "max": 510},
+          "spaces": {"min": 18, "max": 20},
+          "elevators": {"min": 0, "max": 0},
+          "staircases": {"min": 1, "max": 1},
+          "overallConfidence": {"min": 0.60, "max": 0.75},
+          "spaceMethod": "marker_watershed",
+          "provenanceSource": "raster",
+          "precision": "approximate",
+          "alignmentStatus": "needs_confirmation"
+        },
+        "warningsMustInclude": ["NO_SCALE", "STAIR_CANDIDATE_UNCONFIRMED", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["ROOM_UNRESOLVED", "TEXT_UNREADABLE", "ELEVATOR_CANDIDATE_UNCONFIRMED"],
+        "preprocessingApplied": ["resolution_scaling"]
+      },
+      "why": "White House 2F: wall/space counts match Phase 0. A new conservative staircase candidate is produced from the 'STAIR' OCR labels plus a regularly spaced group of parallel step-line segments (confidence about 0.54) and is explicitly marked unconfirmed. No elevator candidate is invented. Resolution scaling here is OCR-only; geometry is unchanged."
+    },
+    {
+      "id": "wh2-floor-plan-lowres",
+      "sha256": "894b1f95f4eaf807d355b546a7de9dda102c5cea5a8129527c236b13b17c1f7c",
+      "fixtures": ["spikes/parser/samples/wh2-floor-plan-lowres.png"],
+      "scope": {"building_id": "12", "floor_id": "2F", "floor_name": "2F", "level": 2},
+      "expected": {
+        "status": "points_missing",
+        "failureType": "points_missing",
+        "failureTypes": ["points_missing", "elevator_candidate_missing", "scale_unconfirmed"],
+        "floorCount": 1,
+        "sourceKind": "raster",
+        "floor": {
+          "walls": {"min": 155, "max": 175},
+          "spaces": {"min": 18, "max": 20},
+          "elevators": {"min": 0, "max": 0},
+          "staircases": {"min": 1, "max": 1},
+          "overallConfidence": {"min": 0.50, "max": 0.68},
+          "spaceMethod": "marker_watershed",
+          "provenanceSource": "raster",
+          "precision": "approximate",
+          "alignmentStatus": "needs_confirmation"
+        },
+        "warningsMustInclude": ["NO_SCALE", "LOW_RESOLUTION", "STAIR_CANDIDATE_UNCONFIRMED", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["ROOM_UNRESOLVED", "TEXT_UNREADABLE", "ELEVATOR_CANDIDATE_UNCONFIRMED"],
+        "preprocessingApplied": ["resolution_scaling"]
+      },
+      "why": "Low-resolution/blurred White House variant. OCR-only upscaling keeps the Phase 0 geometry (164 walls, 19 spaces) where full-image upscaling produced 500 walls and false lift candidates in an earlier prototype. A low-confidence staircase candidate and LOW_RESOLUTION warning are retained for review."
+    },
+    {
+      "id": "jewelers-building",
+      "sha256": "e6cf77fe32a0a1000254cc376a1e43afb2b415f2d5fee1fbb717e4492d1ee17c",
+      "fixtures": ["spikes/parser/samples/jewelers-building.png"],
+      "scope": {"building_id": "12", "floor_id": "1F", "floor_name": "1F", "level": 1},
+      "expected": {
+        "status": "needs_review",
+        "failureType": "scale_unconfirmed",
+        "failureTypes": ["scale_unconfirmed"],
+        "floorCount": 1,
+        "sourceKind": "scan",
+        "floor": {
+          "walls": {"min": 495, "max": 505},
+          "spaces": {"min": 2, "max": 4},
+          "elevators": {"min": 4, "max": 4},
+          "staircases": {"min": 0, "max": 0},
+          "overallConfidence": {"min": 0.70, "max": 0.82},
+          "spaceMethod": "marker_watershed",
+          "provenanceSource": "raster",
+          "precision": "approximate",
+          "alignmentStatus": "needs_confirmation"
+        },
+        "warningsMustInclude": ["NO_SCALE", "ELEVATOR_CANDIDATE_UNCONFIRMED", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["ROOM_UNRESOLVED", "TEXT_UNREADABLE"],
+        "preprocessingApplied": ["resolution_scaling"]
+      },
+      "why": "Real scanned Jewelers Building plan: four elevator-bank candidates come from crossing diagonal X symbols, not the filename. At least one lacks a reliable OCR name, so the draft stays needs_review. failureType is scale_unconfirmed because that is the only listed failure class that applies; the unconfirmed-lift warning drives the status."
+    },
+    {
+      "id": "jewelers-building-lowcontrast",
+      "sha256": "29f27d5a947a5323e33af41b7a16554f72b76c28b22548588dd62c53b3a8be7d",
+      "fixtures": ["spikes/parser/samples/jewelers-building-lowcontrast.png"],
+      "scope": {"building_id": "12", "floor_id": "1F", "floor_name": "1F", "level": 1},
+      "expected": {
+        "status": "needs_review",
+        "failureType": "scale_unconfirmed",
+        "failureTypes": ["scale_unconfirmed"],
+        "floorCount": 1,
+        "sourceKind": "scan",
+        "floor": {
+          "walls": {"min": 490, "max": 510},
+          "spaces": {"min": 2, "max": 4},
+          "elevators": {"min": 4, "max": 4},
+          "staircases": {"min": 0, "max": 0},
+          "overallConfidence": {"min": 0.70, "max": 0.82},
+          "spaceMethod": "marker_watershed",
+          "provenanceSource": "raster",
+          "precision": "approximate",
+          "alignmentStatus": "needs_confirmation"
+        },
+        "warningsMustInclude": ["NO_SCALE", "ELEVATOR_CANDIDATE_UNCONFIRMED", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["ROOM_UNRESOLVED", "TEXT_UNREADABLE"],
+        "preprocessingApplied": ["contrast_clahe", "resolution_scaling"]
+      },
+      "why": "Low-contrast Jewelers variant triggers the contrast gate (p99<246, range<215, p1>25) and LAB-L CLAHE. All four lift candidates survive; the wall count moves by one (499 vs Phase 0's 500), which is visible via preprocessing and the range."
+    },
+    {
+      "id": "floor-plan-5",
+      "sha256": "1f4b230816826ce6b4da2492e21cced8148a214b9af8085f168d2ae26814f2d0",
+      "fixtures": ["spikes/parser/samples/floor-plan-5.png"],
+      "scope": {"building_id": "12", "floor_id": "3F", "floor_name": "3F", "level": 3},
+      "expected": {
+        "status": "points_missing",
+        "failureType": "points_missing",
+        "failureTypes": ["points_missing", "elevator_candidate_missing", "scale_unconfirmed"],
+        "floorCount": 1,
+        "sourceKind": "scan",
+        "floor": {
+          "walls": {"min": 450, "max": 485},
+          "spaces": {"min": 0, "max": 0},
+          "elevators": {"min": 0, "max": 0},
+          "staircases": {"min": 0, "max": 0},
+          "overallConfidence": {"min": 0.30, "max": 0.45},
+          "spaceMethod": "marker_watershed",
+          "provenanceSource": "raster",
+          "precision": "approximate",
+          "alignmentStatus": "needs_confirmation"
+        },
+        "warningsMustInclude": ["NO_SCALE", "ROOM_UNRESOLVED", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["TEXT_UNREADABLE"],
+        "preprocessingApplied": []
+      },
+      "why": "Dense library plan: the OCR room-seed filter yields no rooms under the conservative baseline, so ROOM_UNRESOLVED is correct. The worker must not fabricate elevation points. Known Phase 0 limitation, preserved."
+    },
+    {
+      "id": "floor-plan-5-no-legend",
+      "sha256": "f82711a08a1c080583e3b4a14ce62504a8514af4179b01c8b0befe2b38d2a0b5",
+      "fixtures": ["spikes/parser/samples/floor-plan-5-no-legend.png"],
+      "scope": {"building_id": "12", "floor_id": "3F", "floor_name": "3F", "level": 3},
+      "expected": {
+        "status": "points_missing",
+        "failureType": "points_missing",
+        "failureTypes": ["points_missing", "elevator_candidate_missing", "scale_unconfirmed"],
+        "floorCount": 1,
+        "sourceKind": "scan",
+        "floor": {
+          "walls": {"min": 290, "max": 315},
+          "spaces": {"min": 2, "max": 2},
+          "elevators": {"min": 0, "max": 0},
+          "staircases": {"min": 0, "max": 0},
+          "overallConfidence": {"min": 0.50, "max": 0.68},
+          "spaceMethod": "marker_watershed",
+          "provenanceSource": "raster",
+          "precision": "approximate",
+          "alignmentStatus": "needs_confirmation"
+        },
+        "warningsMustInclude": ["NO_SCALE", "LOW_RESOLUTION", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["ROOM_UNRESOLVED"],
+        "preprocessingApplied": ["resolution_scaling"]
+      },
+      "why": "Cropped, legend-less low-resolution variant. Geometry counts match Phase 0; the low-resolution warning explains the missing legend/text context."
+    },
+    {
+      "id": "not-a-floorplan-ui",
+      "sha256": "9e172ecdb701ae708eb51ed338fa7bed5972eaf8e51881a2eab13c6b8b24398b",
+      "fixtures": ["spikes/parser/samples/not-a-floorplan-ui.png"],
+      "scope": {"building_id": "12", "floor_id": "1F", "floor_name": "1F", "level": 1},
+      "expected": {
+        "status": "needs_review",
+        "failureType": "scale_unconfirmed",
+        "failureTypes": ["scale_unconfirmed"],
+        "floorCount": 1,
+        "sourceKind": "raster",
+        "floor": {
+          "walls": {"min": 350, "max": 380},
+          "spaces": {"min": 2, "max": 4},
+          "elevators": {"min": 2, "max": 4},
+          "staircases": {"min": 0, "max": 0},
+          "overallConfidence": {"min": 0.70, "max": 0.82},
+          "spaceMethod": "color_fill",
+          "provenanceSource": "raster",
+          "precision": "approximate",
+          "alignmentStatus": "needs_confirmation"
+        },
+        "warningsMustInclude": ["NO_SCALE", "LOW_RESOLUTION", "ELEVATOR_LABEL_UNREADABLE", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["ROOM_UNRESOLVED"],
+        "preprocessingApplied": ["resolution_scaling"]
+      },
+      "why": "Negative UI screenshot. The baseline still cannot reject it outright, but it must never be status ok; it keeps low-confidence lift candidates and explicit label-unreadable/low-resolution warnings. Known Phase 0 limitation; a semantic non-plan classifier remains future work."
+    },
+    {
+      "id": "invalid-noise",
+      "sha256": "24f9e71d4754647e26b7723edf2527ee4af7b2f893625fdfba0f8b4273f04d18",
+      "fixtures": ["spikes/parser/samples/invalid-noise.png"],
+      "scope": {"building_id": "12", "floor_id": "1F", "floor_name": "1F", "level": 1},
+      "expected": {
+        "status": "recognition_failed",
+        "failureType": "recognition_failed",
+        "failureTypes": ["recognition_failed", "structure_missing", "scale_unconfirmed"],
+        "floorCount": 1,
+        "sourceKind": "raster",
+        "floor": {
+          "walls": {"min": 0, "max": 0},
+          "spaces": {"min": 0, "max": 0},
+          "elevators": {"min": 0, "max": 0},
+          "staircases": {"min": 0, "max": 0},
+          "overallConfidence": {"min": 0.05, "max": 0.25},
+          "provenanceSource": "raster",
+          "precision": "approximate",
+          "alignmentStatus": "needs_confirmation"
+        },
+        "warningsMustInclude": ["NO_SCALE", "LOW_RESOLUTION", "ROOM_UNRESOLVED", "TEXT_UNREADABLE", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["SKEW_DETECTED"],
+        "preprocessingApplied": ["denoise", "contrast_clahe", "resolution_scaling"]
+      },
+      "why": "Generated noise is not a floor plan. The worker must return recognition_failed with structure_missing rather than points_missing or a silent success. Denoise/CLAHE may run on the noisy content, but no walls, rooms, labels or candidates may be invented."
+    },
+    {
+      "id": "vector-3f-demo",
+      "sha256": "1d3111be3b893f311984c7b99a833547cd70ea3454079e6402b925aa75978f67",
+      "fixtures": ["spikes/parser/samples/vector-3f-demo.svg"],
+      "scope": {"building_id": "12", "floor_id": "3F", "floor_name": "3F", "level": 3},
+      "expected": {
+        "status": "ok",
+        "failureType": null,
+        "failureTypes": ["scale_unconfirmed"],
+        "floorCount": 1,
+        "sourceKind": "vector",
+        "floor": {
+          "walls": {"min": 8, "max": 12},
+          "spaces": {"min": 6, "max": 6},
+          "doors": {"min": 2, "max": 2},
+          "shafts": {"min": 2, "max": 2},
+          "elevators": {"min": 2, "max": 2},
+          "staircases": {"min": 0, "max": 0},
+          "labels": {"min": 8, "max": 8},
+          "overallConfidence": {"min": 0.90, "max": 0.96},
+          "provenanceSource": "vector",
+          "precision": "vector",
+          "alignmentStatus": "needs_confirmation",
+          "spaceLabels": ["Meeting", "Office A", "Office B", "Public Corridor", "Service", "Waiting Hall"],
+          "elevatorLabels": ["Lift A", "Lift B"]
+        },
+        "warningsMustInclude": ["NO_SCALE", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["UNSUPPORTED_OBJECT", "CURVE_APPROXIMATED", "ROOM_UNRESOLVED", "TEXT_UNREADABLE", "ELEVATOR_LABEL_UNREADABLE", "STAIR_CANDIDATE_UNCONFIRMED"],
+        "preprocessingApplied": []
+      },
+      "why": "Authored SVG: direct parsing of rect/path/line/text yields six labelled spaces (five rooms + corridor), ten merged wall segments, two Lift door pairs and eight labels. Vector provenance/precision are used and no raster OCR is involved. Physical scale is still unconfirmed, so the failureTypes array keeps that non-blocking caveat."
+    },
+    {
+      "id": "multi-floor-two-page",
+      "sha256": "0bfca6aaf80c90fcfe5dea26f32dcda8b6f0571fb01520dc71dafc9038a96d51",
+      "fixtures": ["spikes/parser/samples/multi-floor-two-page.pdf"],
+      "scope": {"building_id": "12", "floor_id": "2F", "floor_name": "2F", "level": 2},
+      "expected": {
+        "status": "points_missing",
+        "failureType": "points_missing",
+        "failureTypes": ["points_missing", "elevator_candidate_missing", "scale_unconfirmed"],
+        "floorCount": 2,
+        "sourceKind": "raster",
+        "pages": [
+          {"page": 1, "usedVector": false, "status": "points_missing"},
+          {"page": 2, "usedVector": false, "status": "points_missing"}
+        ],
+        "floors": [
+          {
+            "id": "2F",
+            "name": "2F",
+            "level": 2,
+            "sourcePage": 1,
+            "walls": {"min": 150, "max": 180},
+            "spaces": {"min": 7, "max": 9},
+            "elevators": {"min": 0, "max": 0},
+            "staircases": {"min": 0, "max": 0},
+            "overallConfidence": {"min": 0.60, "max": 0.75},
+            "provenanceSource": "raster",
+            "precision": "approximate",
+            "alignmentStatus": "needs_confirmation"
+          },
+          {
+            "id": "2F-p2",
+            "name": "2F (page 2)",
+            "level": 3,
+            "sourcePage": 2,
+            "walls": {"min": 475, "max": 505},
+            "spaces": {"min": 18, "max": 20},
+            "elevators": {"min": 0, "max": 0},
+            "staircases": {"min": 0, "max": 1},
+            "overallConfidence": {"min": 0.60, "max": 0.75},
+            "provenanceSource": "raster",
+            "precision": "approximate",
+            "alignmentStatus": "needs_confirmation"
+          }
+        ],
+        "warningsMustInclude": ["NO_SCALE", "PARSER_FALLBACK_MANUAL"],
+        "warningsMustNotInclude": ["ROOM_UNRESOLVED"],
+        "pagePreprocessingApplied": [["resolution_scaling"], ["resolution_scaling"]]
+      },
+      "why": "The PDF has two pages, each containing a page image and no meaningful vector drawings; both pages are rasterized and parsed. Page 1 keeps the requested floor identity; page 2 gets deterministic placeholder id/name and level+1 for review mapping (documented worker convention). Neither page is dropped. Page 2's stair detection differs from the standalone wh2 render because the PDF render is one pixel-layer different; conservative no-geometry stair warnings are kept."
+    }
+  ],
+  "invarianceChecks": [
+    {
+      "id": "normal-vs-failed-name",
+      "sameBytesFixtures": [
+        "spikes/parser/samples/12-3F-normal.png",
+        "spikes/parser/samples/12-3F-recognition-failed.png"
+      ],
+      "caseId": "3f-normal-duplicate",
+      "note": "Byte-identical inputs under different names must yield the same geometryHash, status, counts and warnings. source.fileName may differ."
+    },
+    {
+      "id": "renamed-3f-bin",
+      "fixture": "worker/fixtures/renamed-3f.bin",
+      "caseId": "3f-normal-duplicate",
+      "note": "Identical bytes with a .bin extension must be sniffed as PNG and produce the same geometryHash as the normal fixture."
+    },
+    {
+      "id": "renamed-noise-dat",
+      "fixture": "worker/fixtures/renamed-noise.dat",
+      "caseId": "invalid-noise",
+      "note": "Identical noise bytes with a .dat extension must still be recognized as a failed floor plan, not dispatched by extension."
+    },
+    {
+      "id": "runtime-renamed-3f",
+      "fixture": "spikes/parser/samples/12-3F-normal.png",
+      "caseId": "3f-normal-duplicate",
+      "extensions": [".txt", ".jpg", ".webp"],
+      "note": "check_worker creates temporary copies of this fixture with misleading extensions and asserts the same content-sniffed result."
+    }
+  ]
+}

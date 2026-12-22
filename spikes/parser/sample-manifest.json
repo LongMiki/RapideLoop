@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "0.1.0",
+  "dataset": "Phase 0 real/irregular floor-plan validation set",
+  "generatedAt": "2026-12-22",
+  "items": [
+    {
+      "id": "liwan-house",
+      "file": "liwan-house.png",
+      "kind": "real_scan_clean",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "expected": "irregular historical house, black-line structure, room labels"
+    },
+    {
+      "id": "wh2-floor-plan",
+      "file": "wh2-floor-plan.png",
+      "kind": "real_color_plan",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "expected": "colored rooms, thick walls, labels, oval room"
+    },
+    {
+      "id": "jewelers-building",
+      "file": "jewelers-building.png",
+      "kind": "real_scanned_plan",
+      "source": "Wikimedia Commons",
+      "license": "Public domain",
+      "expected": "low-resolution scan with elevator bank and hatching"
+    },
+    {
+      "id": "floor-plan-5",
+      "file": "floor-plan-5.png",
+      "kind": "real_color_plan",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "expected": "irregular modern library plan, furniture, legend, dense symbols"
+    },
+    {
+      "id": "12-3f-normal",
+      "file": "12-3F-normal.png",
+      "kind": "authored_fixture",
+      "source": "RapideLoop",
+      "license": "Project fixture",
+      "expected": "clean demo plan with two lift doors"
+    },
+    {
+      "id": "12-3f-missing-points",
+      "file": "12-3F-missing-points.png",
+      "kind": "authored_fixture",
+      "source": "RapideLoop",
+      "license": "Project fixture",
+      "expected": "same plan without lift door points"
+    },
+    {
+      "id": "12-3f-recognition-failed",
+      "file": "12-3F-recognition-failed.png",
+      "kind": "duplicate_identity",
+      "source": "RapideLoop",
+      "license": "Project fixture",
+      "expected": "byte-identical to 12-3F-normal.png; generic parser must not use the filename to fake failure"
+    },
+    {
+      "id": "vector-3f-demo",
+      "file": "vector-3f-demo.svg",
+      "kind": "authored_vector",
+      "source": "RapideLoop",
+      "license": "Project fixture",
+      "expected": "vector rooms, corridor, two lift doors"
+    },
+    {
+      "id": "liwan-house-skew-lowres",
+      "file": "liwan-house-skew-lowres.png",
+      "kind": "stress_variant",
+      "source": "derived from Liwan House",
+      "license": "Public domain",
+      "expected": "skewed, low-resolution, noisy"
+    },
+    {
+      "id": "wh2-lowres",
+      "file": "wh2-floor-plan-lowres.png",
+      "kind": "stress_variant",
+      "source": "derived from WH2FloorPlan",
+      "license": "CC BY-SA 3.0",
+      "expected": "low-resolution, blurred"
+    },
+    {
+      "id": "floor-plan-5-no-legend",
+      "file": "floor-plan-5-no-legend.png",
+      "kind": "stress_variant",
+      "source": "derived from Floor plan 5",
+      "license": "CC BY-SA 4.0",
+      "expected": "missing legend, cropped, low-resolution"
+    },
+    {
+      "id": "jewelers-lowcontrast",
+      "file": "jewelers-building-lowcontrast.png",
+      "kind": "stress_variant",
+      "source": "derived from Jewelers Building plan",
+      "license": "Public domain",
+      "expected": "low contrast scan"
+    },
+    {
+      "id": "not-a-floorplan-ui",
+      "file": "not-a-floorplan-ui.png",
+      "kind": "negative",
+      "source": "RapideLoop UI screenshot",
+      "license": "Project screenshot",
+      "expected": "should fail as not a floor plan"
+    },
+    {
+      "id": "invalid-noise",
+      "file": "invalid-noise.png",
+      "kind": "negative",
+      "source": "generated noise",
+      "license": "Project fixture",
+      "expected": "should fail as not a floor plan"
+    },
+    {
+      "id": "multi-floor-two-page",
+      "file": "multi-floor-two-page.pdf",
+      "kind": "multi_floor",
+      "source": "Liwan House + WH2FloorPlan",
+      "license": "Public domain + CC BY-SA 3.0",
+      "expected": "two pages, one floor per page"
+    }
+  ],
+  "notes": [
+    "The first four files are real published floor plans; all labels are from the source images.",
+    "Stress variants are derived and are intentionally distorted.",
+    "The real plans' licenses and source links are recorded in SOURCES.md."
+  ]
+}

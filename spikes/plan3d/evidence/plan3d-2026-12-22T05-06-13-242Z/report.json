@@ -1,0 +1,475 @@
+{
+  "generatedAt": "2026-12-22T05:06:13.242Z",
+  "browser": "160.0.4443.27",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "environment": {
+    "url": "http://127.0.0.1:9687/plan3d/",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "engine": "Three.js (installed from package.json)",
+    "design": "clean 3F TwinFloor fixture; scale from the visible 5 m bar"
+  },
+  "checks": [
+    {
+      "name": "initial mode is plan",
+      "pass": true,
+      "detail": "plan"
+    },
+    {
+      "name": "initial scene has one floors geometry set",
+      "pass": true,
+      "detail": {
+        "spaces": 6,
+        "walls": 30,
+        "doors": 2,
+        "shafts": 2
+      }
+    },
+    {
+      "name": "initial plan walls are compressed",
+      "pass": true,
+      "detail": {
+        "wallScale": 0.015,
+        "elevationT": 0
+      }
+    },
+    {
+      "name": "initial selection is door-a",
+      "pass": true,
+      "detail": "door-a"
+    },
+    {
+      "name": "map click selects lift B",
+      "pass": true,
+      "detail": "door-b"
+    },
+    {
+      "name": "HUD selector selects lift A",
+      "pass": true,
+      "detail": "door-a"
+    },
+    {
+      "name": "first plan→3d switch completes",
+      "pass": true,
+      "detail": {
+        "mode": "3d",
+        "elevationT": 1,
+        "wallScale": 1
+      }
+    },
+    {
+      "name": "first plan→3d controls enabled",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "first plan→3d lasts about 620 ms",
+      "pass": true,
+      "detail": 623
+    },
+    {
+      "name": "first plan→3d has no dropped-frame spike",
+      "pass": true,
+      "detail": 5.7
+    },
+    {
+      "name": "selection survives plan→3d",
+      "pass": true,
+      "detail": "door-a"
+    },
+    {
+      "name": "geometry survives plan→3d",
+      "pass": true,
+      "detail": {
+        "geometryHash": "afa6c16e",
+        "sceneUuid": "923dd897-4247-41ac-8463-e9dafd424acf"
+      }
+    },
+    {
+      "name": "same scene graph after 3D switch",
+      "pass": true,
+      "detail": {
+        "sentinel": "kept-same-scene",
+        "sceneUuid": "923dd897-4247-41ac-8463-e9dafd424acf"
+      }
+    },
+    {
+      "name": "3D→plan returns to compressed walls",
+      "pass": true,
+      "detail": {
+        "mode": "plan",
+        "elevationT": 0,
+        "wallScale": 0.015
+      }
+    },
+    {
+      "name": "warm plan→3d remains smooth",
+      "pass": true,
+      "detail": {
+        "mode": "3d",
+        "durationMs": 625,
+        "requestedDurationMs": 620,
+        "frameCount": 114,
+        "avgFrameIntervalMs": 5.53,
+        "maxFrameIntervalMs": 5.7,
+        "fps": 181,
+        "interrupted": false,
+        "fromMode": "plan"
+      }
+    },
+    {
+      "name": "3D left-drag orbits the camera",
+      "pass": true,
+      "detail": {
+        "before": [
+          25.999999999999996,
+          25,
+          34
+        ],
+        "after": [
+          -18.021483705711788,
+          38.13211693272463,
+          26.392285747536118
+        ],
+        "cameraMoved": 46.56
+      }
+    },
+    {
+      "name": "HUD selector selects lift B while in 3D",
+      "pass": true,
+      "detail": "door-b"
+    },
+    {
+      "name": "selection survives 3D→plan",
+      "pass": true,
+      "detail": "door-b"
+    },
+    {
+      "name": "body mode and aria state follow switch",
+      "pass": true,
+      "detail": "plan"
+    },
+    {
+      "name": "plan drag pans the camera",
+      "pass": true,
+      "detail": {
+        "before": [
+          0,
+          54.03543063008788,
+          0.55
+        ],
+        "afterPan": [
+          -3.2175000000000002,
+          54.03543063008788,
+          -1.2196250000000002
+        ],
+        "afterZoom": [
+          -3.2175000000000002,
+          39.23777591990054,
+          -1.2196250000000002
+        ]
+      }
+    },
+    {
+      "name": "plan wheel zooms the camera",
+      "pass": true,
+      "detail": {
+        "before": [
+          0,
+          54.03543063008788,
+          0.55
+        ],
+        "afterPan": [
+          -3.2175000000000002,
+          54.03543063008788,
+          -1.2196250000000002
+        ],
+        "afterZoom": [
+          -3.2175000000000002,
+          39.23777591990054,
+          -1.2196250000000002
+        ]
+      }
+    },
+    {
+      "name": "reset returns plan camera home",
+      "pass": true,
+      "detail": [
+        0,
+        54.03543063008788,
+        0.55
+      ]
+    },
+    {
+      "name": "user pointer interrupts the transition",
+      "pass": true,
+      "detail": {
+        "mode": "3d",
+        "durationMs": 150,
+        "requestedDurationMs": 620,
+        "frameCount": 28,
+        "avgFrameIntervalMs": 5.5,
+        "maxFrameIntervalMs": 5.7,
+        "fps": 182,
+        "interrupted": true,
+        "fromMode": "plan"
+      }
+    },
+    {
+      "name": "interrupted target reaches 3D",
+      "pass": true,
+      "detail": {
+        "mode": "3d",
+        "elevationT": 1
+      }
+    },
+    {
+      "name": "prefers-reduced-motion is detected",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "reduced-motion switch is immediate",
+      "pass": true,
+      "detail": {
+        "mode": "3d",
+        "durationMs": 0,
+        "requestedDurationMs": 0,
+        "frameCount": 1,
+        "avgFrameIntervalMs": 0,
+        "maxFrameIntervalMs": 0,
+        "fps": null,
+        "interrupted": false,
+        "fromMode": "plan"
+      }
+    },
+    {
+      "name": "reduced-motion still enables 3D controls",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "geometry hash never changes during the session",
+      "pass": true,
+      "detail": "afa6c16e"
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "no browser console errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "transitions": [
+    {
+      "name": "plan→3d (first)",
+      "mode": "3d",
+      "durationMs": 623,
+      "requestedDurationMs": 620,
+      "frameCount": 114,
+      "avgFrameIntervalMs": 5.51,
+      "maxFrameIntervalMs": 5.7,
+      "fps": 181,
+      "interrupted": false,
+      "fromMode": "plan"
+    },
+    {
+      "name": "plan→3d (warm)",
+      "mode": "3d",
+      "durationMs": 625,
+      "requestedDurationMs": 620,
+      "frameCount": 114,
+      "avgFrameIntervalMs": 5.53,
+      "maxFrameIntervalMs": 5.7,
+      "fps": 181,
+      "interrupted": false,
+      "fromMode": "plan"
+    }
+  ],
+  "interactions": {
+    "orbit": {
+      "before": [
+        25.999999999999996,
+        25,
+        34
+      ],
+      "after": [
+        -18.021483705711788,
+        38.13211693272463,
+        26.392285747536118
+      ],
+      "cameraMoved": 46.56
+    },
+    "plan": {
+      "before": [
+        0,
+        54.03543063008788,
+        0.55
+      ],
+      "afterPan": [
+        -3.2175000000000002,
+        54.03543063008788,
+        -1.2196250000000002
+      ],
+      "afterZoom": [
+        -3.2175000000000002,
+        39.23777591990054,
+        -1.2196250000000002
+      ]
+    },
+    "interrupt": {
+      "mode": "3d",
+      "durationMs": 150,
+      "requestedDurationMs": 620,
+      "frameCount": 28,
+      "avgFrameIntervalMs": 5.5,
+      "maxFrameIntervalMs": 5.7,
+      "fps": 182,
+      "interrupted": true,
+      "fromMode": "plan"
+    }
+  },
+  "reducedMotion": {
+    "mediaMatches": true,
+    "initialMode": "plan",
+    "finalMode": "3d",
+    "lastTransition": {
+      "mode": "3d",
+      "durationMs": 0,
+      "requestedDurationMs": 0,
+      "frameCount": 1,
+      "avgFrameIntervalMs": 0,
+      "maxFrameIntervalMs": 0,
+      "fps": null,
+      "interrupted": false,
+      "fromMode": "plan"
+    }
+  },
+  "pageErrors": [],
+  "consoleErrors": [],
+  "screenshots": [
+    "01-plan.png",
+    "02-plan-selected-b.png",
+    "03-3d.png",
+    "04-3d-orbit.png",
+    "05-3d-selected-b.png",
+    "06-plan-selected-b.png",
+    "07-plan-pan-zoom.png",
+    "08-reduced-motion-3d.png",
+    "09-transition-mid.png"
+  ],
+  "notes": [
+    "This spike uses a clean 3F TwinFloor fixture (6 spaces, 30 walls, 2 lift doors); it intentionally does not use the imperfect Phase 0 PNG parser output, so camera/geometry behavior is isolated.",
+    "Plan and 3D share one WebGL scene, one wall group and one set of room meshes. Switching animates camera, wall height and labels; it does not rebuild the scene.",
+    "The selected lift and all geometry IDs survive every mode switch.",
+    "Headless Edge exposes a high requestAnimationFrame cadence on this machine; transition FPS is therefore reported as observed, not as a claim about a specific display refresh rate.",
+    "Video capture was not generated because the installed Playwright runtime lacks its ffmpeg helper; the runnable page is the primary interactive evidence."
+  ],
+  "loadMs": 596,
+  "initial": {
+    "mode": "plan",
+    "selectedId": "door-a",
+    "elevationT": 0,
+    "wallScale": 0.015,
+    "camera": {
+      "position": [
+        0,
+        54.03543063008788,
+        0.549999999999635
+      ],
+      "quaternion": [
+        -0.7034991188270567,
+        0,
+        0,
+        0.7106961304309701
+      ],
+      "fov": 30,
+      "target": [
+        0,
+        1,
+        0
+      ]
+    },
+    "counts": {
+      "spaces": 6,
+      "walls": 30,
+      "doors": 2,
+      "shafts": 2
+    },
+    "geometryHash": "afa6c16e",
+    "sceneUuid": "923dd897-4247-41ac-8463-e9dafd424acf",
+    "transitioning": false,
+    "controlsEnabled": false,
+    "lastTransition": null
+  },
+  "sceneIdentityBefore": {
+    "sceneUuid": "923dd897-4247-41ac-8463-e9dafd424acf",
+    "wallMeshes": 30,
+    "wallChildren": 60
+  },
+  "sceneIdentityAfter3d": {
+    "sentinel": "kept-same-scene",
+    "sceneUuid": "923dd897-4247-41ac-8463-e9dafd424acf"
+  },
+  "longTasks": [],
+  "finalState": {
+    "mode": "3d",
+    "selectedId": "door-b",
+    "elevationT": 1,
+    "wallScale": 1,
+    "camera": {
+      "position": [
+        25.96903932544239,
+        25.0096590541545,
+        34.01675283127984
+      ],
+      "quaternion": [
+        -0.24197352098563868,
+        0.30964840351832346,
+        0.08180657824843066,
+        0.9159008489436231
+      ],
+      "fov": 38,
+      "target": [
+        0,
+        0.7,
+        0
+      ]
+    },
+    "counts": {
+      "spaces": 6,
+      "walls": 30,
+      "doors": 2,
+      "shafts": 2
+    },
+    "geometryHash": "afa6c16e",
+    "sceneUuid": "923dd897-4247-41ac-8463-e9dafd424acf",
+    "transitioning": false,
+    "controlsEnabled": true,
+    "lastTransition": {
+      "mode": "3d",
+      "durationMs": 150,
+      "requestedDurationMs": 620,
+      "frameCount": 28,
+      "avgFrameIntervalMs": 5.5,
+      "maxFrameIntervalMs": 5.7,
+      "fps": 182,
+      "interrupted": true,
+      "fromMode": "plan"
+    }
+  },
+  "summary": {
+    "checksPassed": 30,
+    "checksTotal": 30,
+    "failed": []
+  }
+}

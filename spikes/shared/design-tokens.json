@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "0.1.0",
+  "name": "RapideLoop Twin / Operations",
+  "color": {
+    "light": {
+      "bg": "#F3F0EA",
+      "bgElevated": "#FBFAF7",
+      "panel": "#FFFEFC",
+      "surface": "#F8F6F1",
+      "surfaceAlt": "#EEF1F7",
+      "ink": "#1D2438",
+      "inkMuted": "#59657B",
+      "inkSubtle": "#7D879B",
+      "line": "#DCE1E7",
+      "lineStrong": "#C3CCD9",
+      "brand": "#4B55BF",
+      "action": "#4A53BF",
+      "focus": "#4B55BF",
+      "wash": "#E9EBFC",
+      "danger": "#A63252",
+      "attention": "#865616",
+      "info": "#275995",
+      "success": "#215F50",
+      "severity": {
+        "I": "#A63252",
+        "II": "#865616",
+        "III": "#275995",
+        "IV": "#215F50"
+      },
+      "status": {
+        "online": "#215F50",
+        "offline": "#7D8799",
+        "unknown": "#8D96A8",
+        "maintenance": "#865616"
+      },
+      "map": {
+        "canvas": "#EDEBE5",
+        "grid": "#DCE1E7",
+        "floor": "#E4EAF6",
+        "floorAlt": "#F1F4FA",
+        "wall": "#FBF9F3",
+        "wallStroke": "#B1BDD1",
+        "wallShade": "#C8D1E2",
+        "glass": "#C9DFF7",
+        "shaft": "#2D3A66",
+        "shaftStroke": "#5C6FA8",
+        "planLine": "#455A83",
+        "roomFill": "#F4F7FC",
+        "selected": "#4B55BF",
+        "hover": "#7B86E8",
+        "calm": "#A9B5C9"
+      }
+    },
+    "dark": {
+      "bg": "#161A26",
+      "bgElevated": "#1D2331",
+      "panel": "#232A3A",
+      "surface": "#1C2230",
+      "surfaceAlt": "#283146",
+      "ink": "#F1F3FA",
+      "inkMuted": "#B5BED2",
+      "inkSubtle": "#8F9BB3",
+      "line": "#384257",
+      "lineStrong": "#4E5B75",
+      "brand": "#A8B2FF",
+      "action": "#A8B1FF",
+      "focus": "#A8B2FF",
+      "wash": "#343E62",
+      "danger": "#FF9FB4",
+      "attention": "#F5C77E",
+      "info": "#9BC7FC",
+      "success": "#8DE0C3",
+      "severity": {
+        "I": "#FF9FB4",
+        "II": "#F5C77E",
+        "III": "#9BC7FC",
+        "IV": "#8DE0C3"
+      },
+      "status": {
+        "online": "#8DE0C3",
+        "offline": "#8E98AD",
+        "unknown": "#7E889E",
+        "maintenance": "#F5C77E"
+      },
+      "map": {
+        "canvas": "#101520",
+        "grid": "#263047",
+        "floor": "#27324E",
+        "floorAlt": "#303C5A",
+        "wall": "#D9E1F1",
+        "wallStroke": "#A5B2CC",
+        "wallShade": "#182136",
+        "glass": "#516C96",
+        "shaft": "#A9B7FF",
+        "shaftStroke": "#D8DEFF",
+        "planLine": "#9FB0D5",
+        "roomFill": "#1F2A45",
+        "selected": "#A8B2FF",
+        "hover": "#D0D6FF",
+        "calm": "#697897"
+      }
+    }
+  },
+  "font": {
+    "ui": "\"Inter\", \"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", system-ui, sans-serif",
+    "mono": "\"JetBrains Mono\", \"SFMono-Regular\", Consolas, monospace",
+    "scale": {
+      "micro": 11,
+      "caption": 12,
+      "body": 13,
+      "bodyLarge": 14,
+      "titleSmall": 16,
+      "title": 20,
+      "displaySmall": 28,
+      "display": 36
+    },
+    "weight": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "lineHeight": {
+      "tight": 1.15,
+      "normal": 1.45,
+      "relaxed": 1.6
+    }
+  },
+  "space": {
+    "0": 0,
+    "1": 4,
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "5": 20,
+    "6": 24,
+    "8": 32,
+    "10": 40,
+    "12": 48,
+    "16": 64
+  },
+  "radius": {
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "pill": 999
+  },
+  "shadow": {
+    "level0": "none",
+    "level1": "0 1px 2px rgba(24, 32, 56, 0.06)",
+    "level2": "0 6px 18px rgba(24, 32, 56, 0.10)",
+    "level3": "0 18px 48px rgba(24, 32, 56, 0.18)"
+  },
+  "motion": {
+    "duration": {
+      "micro": 90,
+      "fast": 140,
+      "base": 180,
+      "panel": 260,
+      "floor": 450,
+      "cameraFocus": 560,
+      "plan3d": 620
+    },
+    "easing": {
+      "standard": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "enter": "cubic-bezier(0.2, 0.9, 0.2, 1)",
+      "exit": "cubic-bezier(0.4, 0, 1, 1)",
+      "linear": "linear"
+    },
+    "rules": [
+      "Only transform/opacity for UI animation; never animate layout dimensions.",
+      "Camera and wall extrusion use requestAnimationFrame, not per-frame React renders.",
+      "User interaction immediately interrupts automatic camera transitions.",
+      "prefers-reduced-motion disables non-essential motion and shortens essential transitions.",
+      "Only severity I uses a slow ambient pulse; no other constant animation."
+    ]
+  },
+  "layout": {
+    "topBarHeight": 64,
+    "railWidth": 64,
+    "inspectorWidth": 360,
+    "timelineHeight": 148,
+    "maxContentWidth": 1440,
+    "safeArea": 24,
+    "gridBase": 4
+  },
+  "z": {
+    "scene": 0,
+    "sceneOverlay": 5,
+    "hud": 10,
+    "inspector": 20,
+    "command": 30,
+    "modal": 40,
+    "toast": 50
+  }
+}

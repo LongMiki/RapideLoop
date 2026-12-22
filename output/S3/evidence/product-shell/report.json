@@ -1,0 +1,38 @@
+{
+  "browser": "160.0.4443.27",
+  "passed": [
+    "六页 × 两尺寸 × 两主题，图层与图标加载、地图控件碰撞和命中、控件名称、页面宽度；1280×720 浅色逐控件 Tab",
+    "键盘打开导航、Escape 取消并还焦、Tab/Enter 进入设备；分页；返回恢复楼层、设备及输入",
+    "从地图菜单进入全部五条后台路由，每次返回保留 2F 设备备注",
+    "设备表在受限宽度内独立横向滚动",
+    "权限不足有反馈、筛选交接、统计空态返回",
+    "契约读取失败、重试恢复、刷新保留主题"
+  ],
+  "shots": [
+    "1440x810-light-monitor.png",
+    "1440x810-light-devices.png",
+    "1440x810-light-logs.png",
+    "1440x810-light-analysis.png",
+    "1440x810-light-permissions.png",
+    "1440x810-light-settings.png",
+    "1440x810-dark-monitor.png",
+    "1440x810-dark-devices.png",
+    "1440x810-dark-logs.png",
+    "1440x810-dark-analysis.png",
+    "1440x810-dark-permissions.png",
+    "1440x810-dark-settings.png",
+    "1280x720-light-monitor.png",
+    "1280x720-light-devices.png",
+    "1280x720-light-logs.png",
+    "1280x720-light-analysis.png",
+    "1280x720-light-permissions.png",
+    "1280x720-light-settings.png",
+    "1280x720-dark-monitor.png",
+    "1280x720-dark-devices.png",
+    "1280x720-dark-logs.png",
+    "1280x720-dark-analysis.png",
+    "1280x720-dark-permissions.png",
+    "1280x720-dark-settings.png"
+  ],
+  "errors": []
+}

@@ -1,0 +1,90 @@
+{
+  "fileName": "jewelers-building.png",
+  "durationSeconds": 2.862,
+  "dimensions": [
+    826,
+    717
+  ],
+  "sourceKind": "scan",
+  "ocrCount": 12,
+  "wallCount": 500,
+  "spaceCount": 3,
+  "spaceMethod": "marker_watershed",
+  "labelsKeptAsRoomSeeds": [
+    "STORE",
+    "STORE",
+    "SQ.V"
+  ],
+  "elevatorCandidates": [
+    {
+      "id": "elev-1",
+      "type": "x_symbol",
+      "centerPx": [
+        422.7,
+        351.9
+      ],
+      "boxPx": [
+        363.2,
+        327.9,
+        119.0,
+        48.1
+      ],
+      "label": "电梯候选",
+      "labelScore": null,
+      "confidence": 0.36
+    },
+    {
+      "id": "elev-2",
+      "type": "x_symbol",
+      "centerPx": [
+        420.6,
+        271.7
+      ],
+      "boxPx": [
+        362.7,
+        247.6,
+        115.9,
+        48.2
+      ],
+      "label": "电梯候选",
+      "labelScore": null,
+      "confidence": 0.36
+    },
+    {
+      "id": "elev-3",
+      "type": "x_symbol",
+      "centerPx": [
+        422.4,
+        110.5
+      ],
+      "boxPx": [
+        363.3,
+        86.9,
+        118.3,
+        47.0
+      ],
+      "label": "ELKTOR",
+      "labelScore": 0.512,
+      "confidence": 0.82
+    },
+    {
+      "id": "elev-4",
+      "type": "x_symbol",
+      "centerPx": [
+        421.9,
+        191.0
+      ],
+      "boxPx": [
+        365.6,
+        167.8,
+        112.6,
+        46.4
+      ],
+      "label": "电梯候选",
+      "labelScore": null,
+      "confidence": 0.36
+    }
+  ],
+  "status": "needs_review",
+  "overallConfidence": 0.77
+}

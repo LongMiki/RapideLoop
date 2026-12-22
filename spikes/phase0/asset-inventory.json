@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "0.1.0",
+  "generatedAt": "2026-12-22",
+  "scope": "RapideLoop Phase 0 asset inventory for the GitHub showcase (not a production deployment)",
+  "sourceAvailability": {
+    "1F": {
+      "available": [
+        "Figma-exported SVG map layers referenced by output/S3/product/cartography.js",
+        "high-fidelity PNG screenshots under 高保真/",
+        "existing Node demo fixtures and published map samples"
+      ],
+      "notAvailable": ["PDF", "DWG", "DXF", "IFC", "original CAD/vector floor plan"],
+      "conclusion": "Only approximate geometry can be built from the existing SVG/screenshot assets; no true CAD-grade 3D source."
+    },
+    "2F": {
+      "available": [
+        "Figma-exported SVG map layers referenced by output/S3/product/cartography.js",
+        "high-fidelity PNG screenshots under 高保真/"
+      ],
+      "notAvailable": ["PDF", "DWG", "DXF", "IFC", "original CAD/vector floor plan"],
+      "conclusion": "Only approximate geometry can be built; multi-floor alignment must be declared approximate."
+    },
+    "3F": {
+      "available": [
+        "authored fixed fixtures under output/S3/product/samples/",
+        "Phase 0 raster samples under spikes/parser/samples/"
+      ],
+      "notAvailable": ["original CAD/IFC for the authored fixture"],
+      "conclusion": "Fixed demo fixture is sufficient for interaction validation; it is not a real building source."
+    },
+    "4F": {
+      "available": ["existing Node demo fixture data"],
+      "notAvailable": ["map layers", "CAD/IFC"],
+      "conclusion": "No floor-plan geometry asset in Phase 0."
+    },
+    "multiFloor": {
+      "available": ["spikes/parser/samples/multi-floor-two-page.pdf (Liwan House + WH2, two pages)"],
+      "notAvailable": ["original multi-floor CAD/IFC", "aligned inter-floor geometry"],
+      "conclusion": "Multi-floor source remains sampled only; vertical alignment is unverified."
+    }
+  },
+  "assets": [
+    {
+      "id": "figma-map-layers",
+      "kind": "vector_svg",
+      "path": "output/S3/product/assets/",
+      "sourceFile": "output/S3/product/cartography.js",
+      "mapModes": ["overview", "night", "second", "plan"],
+      "uniqueMapLayerSvgs": 13,
+      "uniqueRingSvgs": 6,
+      "uniqueIconSvgs": 10,
+      "totalSvgFilesInFolder": 55,
+      "referenceFrame": "1440x810",
+      "evidence": "cartography.js mode entries; all 4 modes use 4 layers each, with 046a24f946dae1c3.svg shared by overview/second/plan and dd210a817753c078.svg shared by overview/second"
+    },
+    {
+      "id": "high-fidelity-screenshots",
+      "kind": "png_reference",
+      "path": "高保真/",
+      "count": 27,
+      "evidence": "27 PNG files, including monitor states, rescue flow, maps and backend pages"
+    },
+    {
+      "id": "3f-fixed-samples",
+      "kind": "project_fixture",
+      "path": "output/S3/product/samples/",
+      "pngs": ["12-3F-normal.png", "12-3F-missing-points.png", "12-3F-recognition-failed.png"],
+      "pdfs": ["12-3F-normal.pdf", "12-3F-missing-points.pdf"],
+      "unsupported": ["12-3F-unsupported.txt"],
+      "importantFinding": "12-3F-normal.png and 12-3F-recognition-failed.png are byte-identical (SHA-256 6782c8eae03874d0641711b900c47194c86b2ef02aa7e9bd31ab4f6a7c4e02bb). The old fixed parser used the filename to return a recognition-failed state; the new content-based spike returns equivalent results for both."
+    },
+    {
+      "id": "parser-sample-set",
+      "kind": "raster_and_fixture_samples",
+      "path": "spikes/parser/samples/",
+      "manifest": "spikes/parser/sample-manifest.json",
+      "sources": "spikes/parser/samples/SOURCES.md",
+      "items": [
+        "liwan-house.png (public domain)",
+        "wh2-floor-plan.png (CC BY-SA 3.0)",
+        "jewelers-building.png (public domain)",
+        "floor-plan-5.png (CC BY-SA 4.0)",
+        "liwan-house-skew-lowres.png (derived, same license)",
+        "wh2-floor-plan-lowres.png (derived, same license)",
+        "floor-plan-5-no-legend.png (derived, same license)",
+        "jewelers-building-lowcontrast.png (derived, same license)",
+        "not-a-floorplan-ui.png (project screenshot)",
+        "invalid-noise.png (project fixture)",
+        "12-3F-normal.png, 12-3F-missing-points.png, 12-3F-recognition-failed.png (project fixtures)",
+        "vector-3f-demo.svg (project fixture; outside this raster spike)",
+        "multi-floor-two-page.pdf (derived from public-domain/CC sources; outside this raster spike)"
+      ]
+    },
+    {
+      "id": "optional-segmentation-model",
+      "kind": "model_weights",
+      "path": "spikes/parser/models/best.safetensors",
+      "sizeBytes": 97851168,
+      "source": "https://github.com/Yytsi/floorplan-to-3d",
+      "license": "MIT (repository), Copyright (c) 2026 Tuukka Yildirim",
+      "trainedOn": "CubiCasa5K, ResNet34-UNet, 4 classes (floor/wall/door/window)",
+      "phase0Result": "Evaluated for research only: useful on some emblematic scans, unreliable on Liwan/WH2/3F due to domain shift; not used by parse_floorplan.py or its acceptance checks.",
+      "redistributionNote": "If the weights are committed to a public repository, retain the MIT license notice. The final demo may instead download them on demand or exclude them."
+    }
+  ],
+  "frozenContracts": {
+    "twinModel": "spikes/shared/twin-contracts.ts",
+    "designTokens": ["spikes/shared/design-tokens.json", "spikes/shared/design-tokens.css"],
+    "phase0Report": "docs/交接/11_RapideLoop-Phase0技术验证与冻结记录.md"
+  },
+  "validationEvidence": {
+    "parser": "spikes/parser/evidence/validation-2026-12-22T05-11-52Z/",
+    "plan3d": "spikes/plan3d/evidence/plan3d-2026-12-22T05-06-13-242Z/",
+    "currentBaseline": "spikes/phase0/evidence/baseline-2026-12-22T04-38-20-271Z/report.json"
+  }
+}

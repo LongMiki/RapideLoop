@@ -1,0 +1,196 @@
+{
+  "startedAt": "2026-12-22T14:59:46.688Z",
+  "base": "http://127.0.0.1:4173/app/",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "overflow": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "theme": "light",
+      "overflow": 0
+    }
+  ],
+  "checks": [
+    {
+      "name": "视觉走查前重置地图状态",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "最终走查图档可上传",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "最终走查图档可识别",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "最终走查草稿保存成功",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "最终走查草稿提交成功",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "最终走查审批成功",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "最终走查发布 3F v1 成功",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1440×900 主场景读取已发布 3F",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1440×900 无横向溢出",
+      "passed": true,
+      "detail": "{\"width\":1440,\"height\":900}"
+    },
+    {
+      "name": "3D 活动页目标帧率达到 60fps",
+      "passed": true,
+      "detail": "180"
+    },
+    {
+      "name": "1440×900 深色主题切换正常",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1440×900 深色主题无横向溢出",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "深色主题 3D 帧率达到 60fps",
+      "passed": true,
+      "detail": "180"
+    },
+    {
+      "name": "1280×720 无横向溢出且 3D 画布仍可用",
+      "passed": true,
+      "detail": "{\"overflow\":0,\"viewport\":{\"width\":1280,\"height\":720},\"canvas\":true,\"fps\":180}"
+    },
+    {
+      "name": "主题与尺寸切换不整页重绘",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "搜索到相机开始移动 <100ms",
+      "passed": true,
+      "detail": "22.600000001490116"
+    },
+    {
+      "name": "聚焦完成 <800ms",
+      "passed": true,
+      "detail": "563"
+    },
+    {
+      "name": "聚焦动画维持 60fps 目标",
+      "passed": true,
+      "detail": "160"
+    },
+    {
+      "name": "搜索聚焦不整页重绘",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "键盘搜索后进入 2F 设备检查器",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "搜索完成后会话线程无页面异常",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "键盘 Tab 焦点可见",
+      "passed": true,
+      "detail": "{\"tag\":\"A\",\"label\":\"RapideLoop 总览\",\"outlineStyle\":\"solid\",\"outlineWidth\":\"2px\"}"
+    },
+    {
+      "name": "浏览器减少动态模式已生效",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "减少动态时聚焦直接落位",
+      "passed": true,
+      "detail": "{\"requestedDurationMs\":0,\"durationMs\":0}"
+    }
+  ],
+  "measurements": {
+    "setup": {
+      "importId": "imp-420ed56a-17f1-4181-8c62-17dc579d9651",
+      "doors": [
+        {
+          "id": "door-1",
+          "deviceId": "EL-1209"
+        },
+        {
+          "id": "door-2",
+          "deviceId": "EL-1210"
+        }
+      ]
+    },
+    "initial": {
+      "floorId": "3F",
+      "mode": "3d",
+      "source": "通用 CV/OCR 识别\n立体 · 栅格 · 近似重建\n坐标需确认",
+      "fps": 180,
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "pageOverflow": 0
+    },
+    "searchFocus": {
+      "cameraStartMs": 22.6,
+      "durationMs": 563,
+      "fps": 160,
+      "rollingFps": 180
+    },
+    "keyboardFocus": {
+      "tag": "A",
+      "label": "RapideLoop 总览",
+      "outlineStyle": "solid",
+      "outlineWidth": "2px"
+    },
+    "reducedMotion": {
+      "requestedDurationMs": 0,
+      "durationMs": 0
+    }
+  },
+  "screenshots": [
+    "01-monitor-3f-1440-light.png",
+    "02-monitor-3f-1440-dark.png",
+    "03-monitor-3f-1280-light.png",
+    "04-monitor-search-focus-1207.png",
+    "05-monitor-reduced-focus.png"
+  ],
+  "errors": []
+}

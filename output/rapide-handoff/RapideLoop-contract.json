@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "product": "RapideLoop",
+  "synthetic": true,
+  "figma": {
+    "fileKey": "2ppBinu5rzad0MHYzMNaPr",
+    "pageId": "1530:865",
+    "monitor": "1530:2298",
+    "devicePage": "1561:15048",
+    "devicePage2": "1568:15673",
+    "logPage": "1561:15347",
+    "logPage2": "1568:15836",
+    "analysisPage": "1561:15604",
+    "analysisEmpty": "1568:15972",
+    "analysisError": "1575:15766",
+    "permissions": "1561:15891",
+    "settings": "1561:16041",
+    "severityScenarios": "1568:17037",
+    "severity1DismissConfirm": "1568:17077",
+    "importProgress": "1568:17169",
+    "importAnalyzing": "1575:15694",
+    "importConflict": "1568:17214"
+  },
+  "acceptance": [
+    {"id":"ASSET-01","given":"默认设备快照","when":"切换到离线并回到全部","then":"离线 3 台；全部两页共 16 台；当前遥测缺失保持空值"},
+    {"id":"AUDIT-01","given":"默认日志","when":"翻页并筛选交接","then":"两页共 16 条；交接筛选显示 WX-104；派单和接单回执详情分开"},
+    {"id":"ANA-01","given":"现有模拟周期","when":"切换周期、无数据范围与请求失败","then":"构成与趋势合计相同；空态可返回；请求失败可重试"},
+    {"id":"SEV-01","given":"到达一级告警","when":"选择关闭","then":"先展示二次确认；确认关闭后原处置与认领状态不发生变化"},
+    {"id":"SEV-02","given":"到达二级告警","when":"收起提示","then":"直接收起且事件仍可从队列打开"},
+    {"id":"SEV-03","given":"正在编辑处置表单","when":"到达三级或四级提示","then":"原输入不变、焦点保持；主动点详情后确认；四级静音"},
+    {"id":"DISP-01","given":"已派单但对方无明确回执","when":"检查下一步","then":"保持待接单；没有人员核验或必要接管时不能结束"},
+    {"id":"MAP-01","given":"导入当前楼层图档","when":"模拟无效文件、上传中断或结构识别失败","then":"分别提供换图、重试和手工校对，保留原发布版"},
+    {"id":"MAP-02","given":"草稿绑定完成","when":"值班尝试发布或管理员遇到版本冲突","then":"拒绝发布；已发布版本与草稿保留；管理员仍可复核后重试"},
+    {"id":"SYS-01","given":"配置修改已填写","when":"取消或保存失败","then":"已生效的偏好保留，失败可返回并重试"}
+  ],
+  "themes": {
+    "default": "light",
+    "tokens": {
+      "paper": {
+        "light": "#F4F1EC",
+        "dark": "#161A26"
+      },
+      "ink": {
+        "light": "#1D2438",
+        "dark": "#F1F3FA"
+      },
+      "brand": {
+        "light": "#4B55BF",
+        "dark": "#A8B2FF"
+      },
+      "action": {
+        "light": "#4A53BF",
+        "dark": "#A8B1FF"
+      },
+      "red": {
+        "light": "#A63252",
+        "dark": "#FF9FB4"
+      },
+      "amber": {
+        "light": "#865616",
+        "dark": "#F5C77E"
+      },
+      "blue": {
+        "light": "#275995",
+        "dark": "#9BC7FC"
+      },
+      "green": {
+        "light": "#215F50",
+        "dark": "#8DE0C3"
+      }
+    }
+  },
+  "severity": [
+    {
+      "level": 1,
+      "kind": "blocking",
+      "event": "电梯困人",
+      "surface": "modal",
+      "arrival": "auto",
+      "dismiss": "confirm",
+      "detailAck": "required",
+      "soundProfile": "rapid",
+      "sourceMotion": "whole-screen flash",
+      "implementationMotion": "steady perimeter with single unintrusive entry transition",
+      "mobile": "blocking_confirm",
+      "mobileHaptics": "strong_continuous"
+    },
+    {
+      "level": 2,
+      "kind": "interruptive",
+      "event": "夹人风险",
+      "surface": "modal_dismissible",
+      "arrival": "auto",
+      "dismiss": "direct",
+      "detailAck": "optional",
+      "soundProfile": "medium",
+      "sourceMotion": "popup flash",
+      "implementationMotion": "one brief panel emphasis; reduced motion uses steady outline",
+      "mobile": "top_banner",
+      "mobileHaptics": "medium_intermittent"
+    },
+    {
+      "level": 3,
+      "kind": "notification",
+      "event": "电源异常",
+      "surface": "non_modal_toast",
+      "arrival": "non_interruptive",
+      "dismiss": "direct",
+      "detailAck": "user_enters_then_confirms",
+      "soundProfile": "slow",
+      "implementationMotion": "none",
+      "mobile": "top_banner",
+      "mobileHaptics": "light_continuous"
+    },
+    {
+      "level": 4,
+      "kind": "notification",
+      "event": "维保过期",
+      "surface": "non_modal_toast",
+      "arrival": "non_interruptive",
+      "dismiss": "direct",
+      "detailAck": "user_enters_then_confirms",
+      "soundProfile": "mute",
+      "implementationMotion": "none",
+      "mobile": "top_banner",
+      "mobileHaptics": "none"
+    }
+  ],
+  "invariants": [
+    "告警确认与认领、明确接单、到场、人员核实、设备处置、接管和归档各自留痕",
+    "低级提示不抢焦点，高级提示出现时保存当前输入和楼层",
+    "地图发布按 buildingId + floorId + baseVersion 校验，授权由服务端判定，失败后保留之前发布版及草稿",
+    "未回传遥测保持 null，不渲染为 0，离线清除当前运行值",
+    "楼层平面/剖面、设备点位、路线节点共享楼层坐标并保留图档版本"
+  ],
+  "mapStates": [
+    "select_scope",
+    "select_file",
+    "invalid_file",
+    "uploading",
+    "upload_failed",
+    "analyzing",
+    "recognition_failed",
+    "review",
+    "marking",
+    "draft",
+    "publish_permission_required",
+    "publish_confirm",
+    "publish_conflict",
+    "published",
+    "export_preview"
+  ],
+  "incidentStates": [
+    "unclaimed",
+    "coordination",
+    "pending_receipt",
+    "refused",
+    "accepted",
+    "arrived",
+    "verification",
+    "blocked_close",
+    "archived"
+  ],
+  "fixtures": {
+    "schemaVersion": 1,
+    "synthetic": true,
+    "scope": "云栖园区 / 12 号楼",
+    "snapshotTime": "10:30",
+    "metrics": {
+      "devices": 16,
+      "online": 13,
+      "offline": 3
+    },
+    "severitySemantics": {
+      "1": "red",
+      "2": "amber",
+      "3": "blue",
+      "4": "green"
+    },
+    "devices": [
+      {
+        "id": "EL-1203",
+        "label": "03 号客梯",
+        "building": "12",
+        "floor": "1F",
+        "location": "5 单元候梯厅",
+        "connectivity": "online",
+        "severity": 1,
+        "direction": "静止",
+        "loadKg": null,
+        "mapPublished": true
+      },
+      {
+        "id": "EL-1207",
+        "label": "07 号客梯",
+        "building": "12",
+        "floor": "2F",
+        "location": "东侧客梯厅",
+        "connectivity": "online",
+        "severity": 2,
+        "direction": "待复核",
+        "loadKg": null,
+        "mapPublished": true
+      },
+      {
+        "id": "EL-1201",
+        "label": "01 号客梯",
+        "building": "12",
+        "floor": "1F",
+        "location": "西侧连廊",
+        "connectivity": "online",
+        "severity": 3,
+        "direction": "待复核",
+        "loadKg": null,
+        "mapPublished": true
+      },
+      {
+        "id": "EL-1206",
+        "label": "06 号客梯",
+        "building": "12",
+        "floor": "2F",
+        "location": "东侧客梯厅",
+        "connectivity": "online",
+        "severity": 4,
+        "direction": "静止",
+        "loadKg": null,
+        "mapPublished": true
+      },
+      {
+        "id": "EL-1204",
+        "label": "04 号客梯",
+        "building": "12",
+        "floor": "1F",
+        "location": "值班间旁",
+        "connectivity": "online",
+        "severity": null,
+        "direction": "上行",
+        "loadKg": 420,
+        "mapPublished": true
+      },
+      {
+        "id": "EL-1202",
+        "label": "02 号客梯",
+        "building": "12",
+        "floor": "2F",
+        "location": "西侧连廊",
+        "connectivity": "offline",
+        "severity": null,
+        "direction": null,
+        "loadKg": null,
+        "mapPublished": true
+      },
+      {
+        "id": "EL-1205",
+        "label": "05 号客梯",
+        "building": "12",
+        "floor": "1F",
+        "location": "中央客梯区",
+        "connectivity": "online",
+        "severity": null,
+        "direction": "下行",
+        "loadKg": 328,
+        "mapPublished": true
+      },
+      {
+        "id": "EL-1208",
+        "label": "08 号客梯",
+        "building": "12",
+        "floor": "2F",
+        "location": "楼梯间旁",
+        "connectivity": "online",
+        "severity": 2,
+        "direction": "静止",
+        "loadKg": null,
+        "mapPublished": true
+      },
+      {
+        "id": "EL-1209",
+        "label": "09 号客梯",
+        "building": "12",
+        "floor": "3F",
+        "location": "北侧候梯厅",
+        "connectivity": "online",
+        "severity": null,
+        "direction": "上行",
+        "loadKg": 315,
+        "mapPublished": false
+      },
+      {
+        "id": "EL-1210",
+        "label": "10 号客梯",
+        "building": "12",
+        "floor": "3F",
+        "location": "北侧候梯厅",
+        "connectivity": "offline",
+        "severity": null,
+        "direction": null,
+        "loadKg": null,
+        "mapPublished": false
+      },
+      {
+        "id": "EL-1211",
+        "label": "11 号客梯",
+        "building": "12",
+        "floor": "3F",
+        "location": "南侧候梯厅",
+        "connectivity": "online",
+        "severity": 3,
+        "direction": "静止",
+        "loadKg": null,
+        "mapPublished": false
+      },
+      {
+        "id": "EL-1212",
+        "label": "12 号客梯",
+        "building": "12",
+        "floor": "3F",
+        "location": "南侧候梯厅",
+        "connectivity": "online",
+        "severity": null,
+        "direction": "下行",
+        "loadKg": 291,
+        "mapPublished": false
+      },
+      {
+        "id": "EL-1213",
+        "label": "13 号客梯",
+        "building": "12",
+        "floor": "4F",
+        "location": "东侧候梯厅",
+        "connectivity": "online",
+        "severity": 4,
+        "direction": "静止",
+        "loadKg": null,
+        "mapPublished": false
+      },
+      {
+        "id": "EL-1214",
+        "label": "14 号客梯",
+        "building": "12",
+        "floor": "4F",
+        "location": "东侧候梯厅",
+        "connectivity": "offline",
+        "severity": null,
+        "direction": null,
+        "loadKg": null,
+        "mapPublished": false
+      },
+      {
+        "id": "EL-1215",
+        "label": "15 号客梯",
+        "building": "12",
+        "floor": "4F",
+        "location": "西侧候梯厅",
+        "connectivity": "online",
+        "severity": null,
+        "direction": "上行",
+        "loadKg": 365,
+        "mapPublished": false
+      },
+      {
+        "id": "EL-1216",
+        "label": "16 号客梯",
+        "building": "12",
+        "floor": "4F",
+        "location": "西侧候梯厅",
+        "connectivity": "online",
+        "severity": null,
+        "direction": "下行",
+        "loadKg": 410,
+        "mapPublished": false
+      }
+    ],
+    "eventRows": [
+      {
+        "key": "audit-01",
+        "time": "10:24",
+        "id": "RL-039",
+        "deviceId": "EL-1213",
+        "title": "维保提醒",
+        "status": "已记录",
+        "severity": 4
+      },
+      {
+        "key": "audit-02",
+        "time": "10:16",
+        "id": "RL-038",
+        "deviceId": "EL-1211",
+        "title": "监测异常",
+        "status": "待核验",
+        "severity": 3
+      },
+      {
+        "key": "audit-03",
+        "time": "10:08",
+        "id": "RL-037",
+        "deviceId": "EL-1208",
+        "title": "门区异常",
+        "status": "已记录",
+        "severity": 2
+      },
+      {
+        "key": "audit-04",
+        "time": "10:00",
+        "id": "RL-036",
+        "deviceId": "EL-1214",
+        "title": "离线回报",
+        "status": "已记录",
+        "severity": null
+      },
+      {
+        "key": "audit-05",
+        "time": "09:57",
+        "id": "RL-035",
+        "deviceId": "EL-1207",
+        "title": "风险记录",
+        "status": "已记录",
+        "severity": 2
+      },
+      {
+        "key": "audit-06",
+        "time": "09:53",
+        "id": "RL-034",
+        "deviceId": "EL-1206",
+        "title": "维保到期",
+        "status": "已记录",
+        "severity": 4
+      },
+      {
+        "key": "audit-07",
+        "time": "09:51",
+        "id": "RL-033",
+        "deviceId": "EL-1210",
+        "title": "离线回报",
+        "status": "已记录",
+        "severity": null
+      },
+      {
+        "key": "audit-08",
+        "time": "09:50",
+        "id": "RL-032",
+        "deviceId": "EL-1201",
+        "title": "电源异常",
+        "status": "待核验",
+        "severity": 3
+      },
+      {
+        "key": "audit-09",
+        "time": "09:49",
+        "id": "WX-104",
+        "deviceId": "EL-1203",
+        "title": "设备接管",
+        "status": "已归档",
+        "severity": null
+      },
+      {
+        "key": "audit-10",
+        "time": "09:44",
+        "id": "RL-031",
+        "deviceId": "EL-1203",
+        "title": "人员确认",
+        "status": "待核验",
+        "severity": 1
+      },
+      {
+        "key": "audit-11",
+        "time": "09:39",
+        "id": "RL-031",
+        "deviceId": "EL-1203",
+        "title": "明确接单",
+        "status": "已记录",
+        "severity": 1
+      },
+      {
+        "key": "audit-12",
+        "time": "09:35",
+        "id": "RL-031",
+        "deviceId": "EL-1203",
+        "title": "记录派单",
+        "status": "待接单",
+        "severity": 1
+      },
+      {
+        "key": "audit-13",
+        "time": "09:32",
+        "id": "RL-031",
+        "deviceId": "EL-1203",
+        "title": "困人告警",
+        "status": "已记录",
+        "severity": 1
+      },
+      {
+        "key": "audit-14",
+        "time": "09:27",
+        "id": "RL-030",
+        "deviceId": "EL-1202",
+        "title": "离线回报",
+        "status": "已记录",
+        "severity": null
+      },
+      {
+        "key": "audit-15",
+        "time": "09:22",
+        "id": "RL-029",
+        "deviceId": "EL-1209",
+        "title": "巡检登记",
+        "status": "已记录",
+        "severity": null
+      },
+      {
+        "key": "audit-16",
+        "time": "09:15",
+        "id": "RL-028",
+        "deviceId": "EL-1215",
+        "title": "回执确认",
+        "status": "已记录",
+        "severity": null
+      }
+    ],
+    "analytics": {
+      "current": [
+        [
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          4,
+          3
+        ],
+        [
+          1,
+          3,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          5,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "previous": [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          4,
+          3
+        ],
+        [
+          1,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3,
+          4
+        ]
+      ]
+    }
+  }
+}

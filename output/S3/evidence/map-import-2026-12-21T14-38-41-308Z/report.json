@@ -1,0 +1,34 @@
+{
+  "browser": "160.0.4443.27",
+  "api": [
+    "注册表按 buildingId + floorId 返回 4 层，1F/2F 已发布 v1，3F/4F 待发布",
+    "服务端按扩展名、内容类型和文件签名拒绝不支持的文件",
+    "上传使用幂等键重放，返回同一 importId 与原图版本",
+    "草稿要求归一化坐标、有效点位与同楼层设备绑定；路线状态固定待核验、ETA 为 null",
+    "提交审批与审批分步；值班账号审批被服务端拒绝，地图管理员审批通过",
+    "发布前校验 baseVersion 与管理员身份；相同幂等键重放不重复升版，不同请求内容被拒绝",
+    "导出包含 buildingId、floorId、版本、原图版本、归一化坐标与设备绑定，不产生有效路线或 ETA",
+    "识别失败与点位缺失分别返回 RECOGNITION_FAILED / POINTS_MISSING，并保留手工校对入口",
+    "非法版本冲突拒绝发布；已发布 v1 与基于 v0 的草稿均保留；PDF 校验与固定预览可用",
+    "冲突后管理员复核并重新保存、审批，基于最新版本发布成功",
+    "地图服务未修改 16 台设备与日志契约数据"
+  ],
+  "passed": [
+    "楼宇地图入口可打开 596px 面板；默认目标为 12 号楼 3F；当班告警仍为 4 条",
+    "PDF/PNG 固定样例完成模拟上传进度、分析和坐标配置，进入人工校对",
+    "平面、示意立体与标记共用同一组归一化点位坐标；标记模式可新增并删除手工点位"
+  ],
+  "shots": [
+    "scope.png",
+    "upload-progress.png",
+    "review-plan.png",
+    "review-stereo.png",
+    "review-mark.png",
+    "draft.png",
+    "permission-required.png",
+    "version-conflict.png"
+  ],
+  "errors": [
+    "locator.waitFor: Error: strict mode violation: getByText('已发布 v2') resolved to 2 elements:\n    1) <small>已发布 v2 · 解析器 fixed-sample-v1</small> aka getByText('已发布 v2 · 解析器 fixed-sample-v1')\n    2) <b>已发布 v2</b> aka getByText('已发布 v2', { exact: true })\n\nCall log:\n\u001b[2m  - waiting for getByText('已发布 v2') to be visible\u001b[22m\n\n    at D:\\Documents\\2026春\\RadiLoop\\output\\S3\\check-map.cjs:302:36"
+  ]
+}

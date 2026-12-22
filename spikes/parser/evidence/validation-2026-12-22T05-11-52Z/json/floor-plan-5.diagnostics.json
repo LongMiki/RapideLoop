@@ -1,0 +1,17 @@
+{
+  "fileName": "floor-plan-5.png",
+  "durationSeconds": 2.973,
+  "dimensions": [
+    2336,
+    922
+  ],
+  "sourceKind": "scan",
+  "ocrCount": 14,
+  "wallCount": 468,
+  "spaceCount": 0,
+  "spaceMethod": "marker_watershed",
+  "labelsKeptAsRoomSeeds": [],
+  "elevatorCandidates": [],
+  "status": "points_missing",
+  "overallConfidence": 0.37
+}

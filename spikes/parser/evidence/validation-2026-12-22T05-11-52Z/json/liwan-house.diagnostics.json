@@ -1,0 +1,26 @@
+{
+  "fileName": "liwan-house.png",
+  "durationSeconds": 1.423,
+  "dimensions": [
+    960,
+    720
+  ],
+  "sourceKind": "scan",
+  "ocrCount": 14,
+  "wallCount": 168,
+  "spaceCount": 8,
+  "spaceMethod": "marker_watershed",
+  "labelsKeptAsRoomSeeds": [
+    "Room",
+    "Room",
+    "Room",
+    "Room",
+    "LIWAN",
+    "Room",
+    "Portico",
+    "Portico"
+  ],
+  "elevatorCandidates": [],
+  "status": "points_missing",
+  "overallConfidence": 0.67
+}
