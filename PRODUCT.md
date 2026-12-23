@@ -26,7 +26,7 @@ A **local-first, human-in-the-loop digital-twin operations demo** with a real No
 - Demo identities are `只读访客` / `值班调度` / `地图管理员`, passed as a demo header. The server remains the authority for denial.
 - A reviewer typically opens the monitor, sees the four-level response rail, enters the highest-priority alarm, follows a rescue/verification flow, searches or uses the queue, inspects a device/event, switches plan/3D or floors, then visits the import workspace and the governance pages.
 - The delivery must remain usable with an empty state, a slow/failed read, a denied role, a missing worker or a version conflict; those states are part of the demonstration.
-- Current evidence and upstream constraints live under [`docs/交接/`](docs/交接/) and [`frontend/evidence/`](frontend/evidence/).
+- Current evidence and upstream constraints live under [`docs/交接/`](docs/交接/) and [`frontend/evidence/`](https://github.com/LongMiki/RapideLoop/tree/main/frontend/evidence/).
 
 ## Capabilities and Constraints
 
@@ -47,9 +47,9 @@ A **local-first, human-in-the-loop digital-twin operations demo** with a real No
 
 - [`spikes/shared/twin-contracts.ts`](spikes/shared/twin-contracts.ts) — frozen geometry/focus/URL contracts.
 - [`frontend/public/data/twin-building.json`](frontend/public/data/twin-building.json) — generated 1F/2F approximate geometry (56 walls, 13 spaces, 5 doors, 5 shafts, 5 elevators, 2 staircases per floor).
-- [`frontend/evidence/`](frontend/evidence/) — Phase 1–5, alarm-response, and performance Playwright screenshots and reports.
-- [`worker/evidence/check-report.json`](worker/evidence/check-report.json) — 37,899 golden checks; real scans, vector fixtures and failure cases.
-- [`output/S3/evidence/`](output/S3/evidence/) — legacy API/browser regression and persistence evidence.
+- [`frontend/evidence/`](https://github.com/LongMiki/RapideLoop/tree/main/frontend/evidence/) — End-to-end, alarm-response, and performance Playwright screenshots and reports.
+- [`worker/evidence/check-report.json`](https://github.com/LongMiki/RapideLoop/blob/main/worker/evidence/check-report.json) — 37,899 golden checks; real scans, vector fixtures and failure cases.
+- [`output/S3/evidence/`](https://github.com/LongMiki/RapideLoop/tree/main/output/S3/evidence/) — legacy API/browser regression and persistence evidence.
 - There is no real customer testimonial, live telemetry feed, production database or CAD survey asset; none should be fabricated.
 
 ## Product Principles

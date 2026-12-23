@@ -1,4 +1,4 @@
-# RapideLoop · Phase 5 前端
+# RapideLoop · 前端
 
 这是 RapideLoop GitHub 高保真演示的新运营台前端：Vite + React 19 + TypeScript + R3F/Three.js + Zustand + TanStack Query。它在同一个壳内完成地图、设备、事件、分析、权限、设置，以及从原图到 3F 发布的导入工作区。
 
@@ -111,7 +111,7 @@ npm run check:phase3
 npm run check:phase4
 npm run check:phase5
 npm run check:alert
-# 或依次运行 Phase 1–5 + 告警响应 + Vitest（需要 worker 在线）
+# 或运行全部浏览器验收 + Vitest（需要 worker 在线）
 npm run check:all
 # 前端单元测试
 npm test
@@ -136,12 +136,12 @@ npm run check:worker
 
 最近一次前端证据：
 
-- [Phase 5D 四级告警/救援可视化报告](evidence/alert-response-2026-12-22T14-59-59-105Z/report.json) · [截图目录](evidence/alert-response-2026-12-22T14-59-59-105Z/)
-- [Phase 5 最终视觉/性能报告](evidence/phase5-2026-12-22T14-59-46-687Z/report.json) · [截图目录](evidence/phase5-2026-12-22T14-59-46-687Z/)
-- [Phase 4 新设计下的 worker 导入报告](evidence/phase4-2026-12-22T14-59-14-298Z/report.json) · [截图目录](evidence/phase4-2026-12-22T14-59-14-298Z/)
-- [Phase 3 验收报告](evidence/phase3-2026-12-22T14-59-01-014Z/report.json) · [截图目录](evidence/phase3-2026-12-22T14-59-01-014Z/)
-- [Phase 2 验收报告](evidence/phase2-2026-12-22T14-58-12-054Z/report.json)
-- [Phase 1 验收报告](evidence/phase1-2026-12-22T14-57-27-893Z/report.json)
-- Worker：[check-report.json](../worker/evidence/check-report.json)
+- [告警响应与救援可视化报告](https://github.com/LongMiki/RapideLoop/blob/main/frontend/evidence/alert-response-2026-12-22T14-59-59-105Z/report.json) · [截图目录](https://github.com/LongMiki/RapideLoop/tree/main/frontend/evidence/alert-response-2026-12-22T14-59-59-105Z/)
+- [界面、视觉与性能报告](https://github.com/LongMiki/RapideLoop/blob/main/frontend/evidence/phase5-2026-12-22T14-59-46-687Z/report.json) · [截图目录](https://github.com/LongMiki/RapideLoop/tree/main/frontend/evidence/phase5-2026-12-22T14-59-46-687Z/)
+- [识别、导入与发布报告](https://github.com/LongMiki/RapideLoop/blob/main/frontend/evidence/phase4-2026-12-22T14-59-14-298Z/report.json) · [截图目录](https://github.com/LongMiki/RapideLoop/tree/main/frontend/evidence/phase4-2026-12-22T14-59-14-298Z/)
+- [多楼层与几何验收报告](https://github.com/LongMiki/RapideLoop/blob/main/frontend/evidence/phase3-2026-12-22T14-59-01-014Z/report.json) · [截图目录](https://github.com/LongMiki/RapideLoop/tree/main/frontend/evidence/phase3-2026-12-22T14-59-01-014Z/)
+- [跨组件联动验收报告](https://github.com/LongMiki/RapideLoop/blob/main/frontend/evidence/phase2-2026-12-22T14-58-12-054Z/report.json)
+- [基础地图交互验收报告](https://github.com/LongMiki/RapideLoop/blob/main/frontend/evidence/phase1-2026-12-22T14-57-27-893Z/report.json)
+- Worker：[check-report.json](https://github.com/LongMiki/RapideLoop/blob/main/worker/evidence/check-report.json)
 
-完整实现说明与边界见 [Phase 5D](../docs/交接/19_RapideLoop-Phase5D四级告警与救援可视化.md)、[Phase 5D 设计说明](../docs/设计/Phase5D-告警响应与救援可视化设计说明.md)、[Phase 5C](../docs/交接/18_RapideLoop-Phase5C视觉走查与交付验收.md)、[Phase 5B](../docs/交接/17_RapideLoop-Phase5B设计基准与UI重构.md)、[Phase 5A](../docs/交接/16_RapideLoop-Phase5A持久化实现与验收.md)、[Phase 4](../docs/交接/15_RapideLoop-Phase4通用识别Worker实现与验收.md)、[Phase 3](../docs/交接/14_RapideLoop-Phase3几何与多层实现与验收.md)、[Worker README](../worker/README.md)、[产品真相](../PRODUCT.md)、[设计基准](../DESIGN.md) 和 [前端主 README](../README.md)。
+完整实现说明与边界见 [四级告警与救援可视化](../docs/交接/19_RapideLoop-Phase5D四级告警与救援可视化.md)、[告警响应设计说明](../docs/设计/Phase5D-告警响应与救援可视化设计说明.md)、[视觉走查与交付验收](../docs/交接/18_RapideLoop-Phase5C视觉走查与交付验收.md)、[设计基准与 UI 重构](../docs/交接/17_RapideLoop-Phase5B设计基准与UI重构.md)、[持久化与重启恢复](../docs/交接/16_RapideLoop-Phase5A持久化实现与验收.md)、[通用识别 Worker](../docs/交接/15_RapideLoop-Phase4通用识别Worker实现与验收.md)、[几何与多层](../docs/交接/14_RapideLoop-Phase3几何与多层实现与验收.md)、[Worker README](../worker/README.md)、[产品真相](../PRODUCT.md)、[设计基准](../DESIGN.md) 和 [前端主 README](../README.md)。
