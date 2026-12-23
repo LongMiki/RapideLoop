@@ -169,6 +169,7 @@ cd ..
 - [基础地图交互实现与验收](docs/交接/12_RapideLoop-Phase1实现与验收.md)
 - [技术验证与冻结记录](docs/交接/11_RapideLoop-Phase0技术验证与冻结记录.md)
 - [项目总清单](docs/交接/09_RapideLoop-增量优化与进一步开发总清单.md)
+- [60s 产品介绍片制作文件](docs/宣发/RapideLoop-60s产品介绍片制作文件.md)
 - [Worker 运行、接口、黄金样例说明](worker/README.md)
 - [前端开发与自动化说明](frontend/README.md)
 - [产品真相](PRODUCT.md) · [设计基准](DESIGN.md)
