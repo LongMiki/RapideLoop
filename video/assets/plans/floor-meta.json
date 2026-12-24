@@ -1,0 +1,434 @@
+{
+  "1F": {
+    "name": "1F · 一层",
+    "bounds": {
+      "minU": 0.241528,
+      "maxU": 0.835139,
+      "minV": 0.255185,
+      "maxV": 0.857284
+    },
+    "transform": {
+      "s": 1461.5536647627714,
+      "cx": 0.5383335,
+      "cy": 0.5562345
+    },
+    "labels": [
+      {
+        "text": "西侧连廊",
+        "center": {
+          "u": 0.310354,
+          "v": 0.598123
+        },
+        "kind": "room"
+      },
+      {
+        "text": "5 单元候梯厅",
+        "center": {
+          "u": 0.592576,
+          "v": 0.575556
+        },
+        "kind": "room"
+      },
+      {
+        "text": "入户门厅",
+        "center": {
+          "u": 0.528194,
+          "v": 0.783136
+        },
+        "kind": "room"
+      },
+      {
+        "text": "值班间",
+        "center": {
+          "u": 0.385319,
+          "v": 0.404938
+        },
+        "kind": "room"
+      },
+      {
+        "text": "设备间",
+        "center": {
+          "u": 0.474396,
+          "v": 0.409642
+        },
+        "kind": "room"
+      },
+      {
+        "text": "楼梯间",
+        "center": {
+          "u": 0.7575,
+          "v": 0.404938
+        },
+        "kind": "room"
+      },
+      {
+        "text": "东侧主廊",
+        "center": {
+          "u": 0.734569,
+          "v": 0.601259
+        },
+        "kind": "room"
+      }
+    ],
+    "coordinateSystem": {
+      "normalized": {
+        "origin": "top-left",
+        "uAxis": "right",
+        "vAxis": "down",
+        "uRange": [
+          0,
+          1
+        ],
+        "vRange": [
+          0,
+          1
+        ]
+      },
+      "source": {
+        "widthPx": 1440,
+        "heightPx": 810,
+        "fileName": "figma-12-1F-plan.svg"
+      },
+      "metric": {
+        "scaleKnown": false,
+        "widthMeters": 39.6,
+        "depthMeters": 22.28,
+        "floorElevationMeters": 0,
+        "floorToFloorMeters": 3.2,
+        "wallHeightMeters": 2.8,
+        "slabThicknessMeters": 0.18,
+        "doorHeightMeters": 2.2,
+        "shaftHeightMeters": 3.2
+      }
+    },
+    "devices": [
+      {
+        "id": "EL-1201",
+        "label": "01 号客梯",
+        "center": {
+          "u": 0.34916,
+          "v": 0.512358
+        }
+      },
+      {
+        "id": "EL-1203",
+        "label": "03 号客梯",
+        "center": {
+          "u": 0.613743,
+          "v": 0.504519
+        }
+      },
+      {
+        "id": "EL-1204",
+        "label": "04 号客梯",
+        "center": {
+          "u": 0.396319,
+          "v": 0.48963
+        }
+      },
+      {
+        "id": "EL-1205",
+        "label": "05 号客梯",
+        "center": {
+          "u": 0.50625,
+          "v": 0.57037
+        }
+      }
+    ],
+    "route": {
+      "start": {
+        "u": 0.528194,
+        "v": 0.783136
+      },
+      "waypoint": {
+        "u": 0.592576,
+        "v": 0.575556
+      },
+      "end": {
+        "u": 0.613743,
+        "v": 0.504519
+      }
+    }
+  },
+  "2F": {
+    "name": "2F · 二层",
+    "bounds": {
+      "minU": 0.241528,
+      "maxU": 0.835139,
+      "minV": 0.255185,
+      "maxV": 0.857284
+    },
+    "transform": {
+      "s": 1461.5536647627714,
+      "cx": 0.5383335,
+      "cy": 0.5562345
+    },
+    "labels": [
+      {
+        "text": "西侧连廊",
+        "center": {
+          "u": 0.310354,
+          "v": 0.598123
+        },
+        "kind": "room"
+      },
+      {
+        "text": "2F 客梯厅",
+        "center": {
+          "u": 0.592576,
+          "v": 0.575556
+        },
+        "kind": "room"
+      },
+      {
+        "text": "2F 门厅",
+        "center": {
+          "u": 0.528194,
+          "v": 0.783136
+        },
+        "kind": "room"
+      },
+      {
+        "text": "值班间",
+        "center": {
+          "u": 0.385319,
+          "v": 0.404938
+        },
+        "kind": "room"
+      },
+      {
+        "text": "设备间",
+        "center": {
+          "u": 0.474396,
+          "v": 0.409642
+        },
+        "kind": "room"
+      },
+      {
+        "text": "楼梯间",
+        "center": {
+          "u": 0.7575,
+          "v": 0.404938
+        },
+        "kind": "room"
+      },
+      {
+        "text": "东侧主廊",
+        "center": {
+          "u": 0.734569,
+          "v": 0.601259
+        },
+        "kind": "room"
+      }
+    ],
+    "coordinateSystem": {
+      "normalized": {
+        "origin": "top-left",
+        "uAxis": "right",
+        "vAxis": "down",
+        "uRange": [
+          0,
+          1
+        ],
+        "vRange": [
+          0,
+          1
+        ]
+      },
+      "source": {
+        "widthPx": 1440,
+        "heightPx": 810,
+        "fileName": "figma-12-2F-source.svg"
+      },
+      "metric": {
+        "scaleKnown": false,
+        "widthMeters": 39.6,
+        "depthMeters": 22.28,
+        "floorElevationMeters": 3.2,
+        "floorToFloorMeters": 3.2,
+        "wallHeightMeters": 2.8,
+        "slabThicknessMeters": 0.18,
+        "doorHeightMeters": 2.2,
+        "shaftHeightMeters": 3.2
+      }
+    },
+    "devices": [
+      {
+        "id": "EL-1202",
+        "label": "02 号客梯",
+        "center": {
+          "u": 0.310354,
+          "v": 0.598123
+        }
+      },
+      {
+        "id": "EL-1206",
+        "label": "06 号客梯",
+        "center": {
+          "u": 0.719854,
+          "v": 0.546185
+        }
+      },
+      {
+        "id": "EL-1207",
+        "label": "07 号客梯",
+        "center": {
+          "u": 0.674576,
+          "v": 0.533457
+        }
+      },
+      {
+        "id": "EL-1208",
+        "label": "08 号客梯",
+        "center": {
+          "u": 0.7575,
+          "v": 0.479012
+        }
+      }
+    ]
+  },
+  "3F": {
+    "name": "3F · 三层",
+    "bounds": {
+      "minU": 0.05875,
+      "maxU": 0.941183,
+      "minV": 0.087778,
+      "maxV": 0.980032
+    },
+    "transform": {
+      "s": 986.2662425721824,
+      "cx": 0.4999665,
+      "cy": 0.533905
+    },
+    "labels": [
+      {
+        "text": "12号楼·3F固定样例图",
+        "center": {
+          "u": 0.224062,
+          "v": 0.052778
+        },
+        "kind": "room"
+      },
+      {
+        "text": "示意数据／非真实楼层",
+        "center": {
+          "u": 0.875,
+          "v": 0.072778
+        },
+        "kind": "room"
+      },
+      {
+        "text": "设备间",
+        "center": {
+          "u": 0.382188,
+          "v": 0.193889
+        },
+        "kind": "room"
+      },
+      {
+        "text": "候梯厅北",
+        "center": {
+          "u": 0.674375,
+          "v": 0.193889
+        },
+        "kind": "room"
+      },
+      {
+        "text": "办公区A",
+        "center": {
+          "u": 0.152188,
+          "v": 0.193333
+        },
+        "kind": "room"
+      },
+      {
+        "text": "候梯厅",
+        "center": {
+          "u": 0.555937,
+          "v": 0.565556
+        },
+        "kind": "room"
+      },
+      {
+        "text": "3F公共连廊",
+        "center": {
+          "u": 0.163125,
+          "v": 0.565556
+        },
+        "kind": "room"
+      },
+      {
+        "text": "梯门A",
+        "center": {
+          "u": 0.348438,
+          "v": 0.588889
+        },
+        "kind": "elevator"
+      },
+      {
+        "text": "梯门B",
+        "center": {
+          "u": 0.647813,
+          "v": 0.588889
+        },
+        "kind": "elevator"
+      },
+      {
+        "text": "办公区B",
+        "center": {
+          "u": 0.151875,
+          "v": 0.671667
+        },
+        "kind": "room"
+      },
+      {
+        "text": "会议区",
+        "center": {
+          "u": 0.666562,
+          "v": 0.671667
+        },
+        "kind": "room"
+      },
+      {
+        "text": "5 m (示意)",
+        "center": {
+          "u": 0.347187,
+          "v": 0.945
+        },
+        "kind": "dimension"
+      }
+    ],
+    "coordinateSystem": {
+      "normalized": {
+        "origin": "top-left",
+        "uAxis": "right",
+        "vAxis": "down",
+        "uRange": [
+          0,
+          1
+        ],
+        "vRange": [
+          0,
+          1
+        ]
+      },
+      "source": {
+        "widthPx": 1600,
+        "heightPx": 900,
+        "fileName": "12-3F-normal.png"
+      },
+      "metric": {
+        "scaleKnown": false,
+        "floorElevationMeters": 6.4,
+        "floorToFloorMeters": 3.2,
+        "wallHeightMeters": 3,
+        "slabThicknessMeters": 0.18,
+        "doorHeightMeters": 2.2,
+        "shaftHeightMeters": 3.2,
+        "widthMeters": 39.6,
+        "depthMeters": 22.28
+      }
+    },
+    "devices": []
+  }
+}

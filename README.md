@@ -15,6 +15,7 @@ RapideLoop 是一个已完成、可直接运行的本地优先数字孪生运营
 ## 下载与分发
 
 - **精简运行包**：[GitHub Releases](https://github.com/LongMiki/RapideLoop/releases/latest) 中的 `RapideLoop-v1.0.0-demo.zip`。它包含预构建前端、Node 服务、worker 代码、启动脚本、文档和 MIT 许可证，适合直接发给别人运行；不包含 `frontend/evidence`、`output/S3/evidence`、`worker/evidence` 等历史验收证据。
+- **产品介绍片**：[v1.0.0 Release](https://github.com/LongMiki/RapideLoop/releases/tag/v1.0.0) 中的 `RapideLoop-60s-4K.mp4`（4K 主片）、`RapideLoop-60s-1080p.mp4`（预览）和 `RapideLoop-60s-poster.jpg`（封面）。60 秒、16:9、无旁白；全部 UI 为动效重建，不使用产品部署截图。
 - **完整仓库**：`git clone https://github.com/LongMiki/RapideLoop.git`。完整仓库保留全部验收截图、测试报告、设计证据和原始测试素材；也可以在 GitHub 页面选择 **Code → Download ZIP**。
 - 精简包的启动方式与完整仓库相同，见下方“直接体验”；验收证据链接指向 GitHub 仓库。
 
@@ -170,6 +171,7 @@ cd ..
 - [技术验证与冻结记录](docs/交接/11_RapideLoop-Phase0技术验证与冻结记录.md)
 - [项目总清单](docs/交接/09_RapideLoop-增量优化与进一步开发总清单.md)
 - [60s 产品介绍片制作文件](docs/宣发/RapideLoop-60s产品介绍片制作文件.md)
+- [60s 产品介绍片动效源工程](video/README.md)
 - [Worker 运行、接口、黄金样例说明](worker/README.md)
 - [前端开发与自动化说明](frontend/README.md)
 - [产品真相](PRODUCT.md) · [设计基准](DESIGN.md)
